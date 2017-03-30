@@ -1,6 +1,7 @@
 Welcome to the scoreboard wiki!
 
 * [[Initial Setup]]
+* [[Graphics]]
 * Main Operator Control Panel
   * [[Team/Time]]
   * [[Policies]]
