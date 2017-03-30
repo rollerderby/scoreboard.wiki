@@ -10,3 +10,4 @@ In the majority of setups, a single laptop is used with an attached projector. T
 
 Open the "Main Operator Control Panel" and the "Main Scoreboard" in separate windows. Drag the "Main Scoreboard" window over to the projector, and make it full screen. (Typically `F11`)
 
+The "Main Operator Control Panel" will prompt for an operator name. This is important as any keyboard shortcut that is setup is saved under the operator name.
