@@ -7,5 +7,5 @@ Welcome to the scoreboard wiki!
   * [[ScoreBoard View]]
   * [[Teams]]
   * [[Save/Load]]
-* [[Rule Set Editor]]
+* [[Ruleset Editor]]
 * [[Mobile Device Operator Controls]]
