@@ -1,7 +1,6 @@
 Welcome to the scoreboard wiki!
 
 * [[Initial Setup]]
-* [[Graphics]]
 * Main Operator Control Panel
   * [[Team/Time]]
   * [[Configuring Hotkeys]]
@@ -9,5 +8,6 @@ Welcome to the scoreboard wiki!
   * [[ScoreBoard View]]
   * [[Teams]]
   * [[Save/Load]]
+* [[Graphics]]
 * [[Ruleset Editor]]
 * [[Mobile Device Operator Controls]]
