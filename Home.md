@@ -4,6 +4,7 @@ Welcome to the scoreboard wiki!
 * [[Graphics]]
 * Main Operator Control Panel
   * [[Team/Time]]
+  * [[Configuring Hotkeys]]
   * [[Policies]]
   * [[ScoreBoard View]]
   * [[Teams]]
