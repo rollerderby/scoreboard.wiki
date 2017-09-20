@@ -1,6 +1,7 @@
 Welcome to the scoreboard wiki!
 
 * [[Initial Setup]]
+* [[Quick Start Guide]]
 * Main Operator Control Panel
   * [[Team/Time]]
   * [[Configuring Hotkeys]]
