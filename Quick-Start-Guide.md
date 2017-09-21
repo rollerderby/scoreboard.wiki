@@ -10,9 +10,7 @@ From the same directory, launch the main CRG screen using "start.html." This wil
 
 Drag the scoreboard window to your projector and click in the center of the window to maximize the it.
 
-In the operator control screen, click on the name of the left hand team.  Highlight the name of the team and type in the name for team 1. Repeat on the right side for team 2.
-
-Double check that the period clock is set at 30 minutes and period 1, the jam count is set at 1, and the intermission number is 0. If anything is off, hit the "reset time" button for the corresponding clock.
+In the operator control screen, click on the Save/Load tab.  Press the "Reset scoreboard only" button, and confirm that yes, this is a thing you are prepared to do.  (It's not that big a deal) Select the Team/Time tab to return to the main control panel. Click on the name of the left hand team.  Highlight the name of the team and type in the name for team 1. Repeat on the right side for team 2.
 
 Finally, make sure the "undo" controls, "Un-Start Jam," "Un-Stop Jam," and "UN-Timeout" are visible.  If they are not, click the "Show UNDO controls" button at the top of the screen. 
 
