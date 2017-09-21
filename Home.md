@@ -7,7 +7,7 @@ Welcome to the scoreboard wiki!
   * [[Configuring Hotkeys]]
   * [[Policies]]
   * [[ScoreBoard View]]
-  * [[Teams]]
+  * [[Entering Teams]]
   * [[Save/Load]]
 * [[Graphics]]
 * [[Ruleset Editor]]
