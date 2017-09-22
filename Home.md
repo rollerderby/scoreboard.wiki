@@ -3,7 +3,7 @@ Welcome to the scoreboard wiki!
 * [[Initial Setup]]
 * [[Quick Start Guide]]
 * Main Operator Control Panel
-  * [[Team/Time]]
+  * [[Team/Time (Scoreboard Operation)]]
   * [[Configuring Hotkeys]]
   * [[Policies]]
   * [[ScoreBoard View]]
