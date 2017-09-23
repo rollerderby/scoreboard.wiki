@@ -20,7 +20,7 @@ The scoreboard operator has two critical duties during the game - controlling th
 
 ### Controlling the Clock
 
-Controlling the clock should _always_ be done using the keys at the top of the screen: "Start Jam," "Stop Jam," and "Timeout." Do not use the "start" and "stop" buttons under the individual clocks.
+Controlling the clock should _always_ be done using the buttons at the top of the screen: "Start Jam," "Stop Jam," and "Timeout." Do not use the "start" and "stop" buttons under the individual clocks.
 
 * *Start Jam:* Press this button when the jam timer blows the whistle to start the jam, which should _always_ come after a "five seconds" warning.
 * *Stop Jam:* Press this button on the _fourth_ whistle blown by either the lead jam referee, or (rarely) another referee to end the jam. You do NOT need to press this button if the jam runs to two minutes and is ended by the jam timer.  Just let the scoreboard do its thing in that case.
