@@ -28,7 +28,11 @@ There are experimental versions of the scoreboard available that will run on And
 
 The scoreboard should be unzipped into a folder on the local machine. The user running the software requires write access to this folder. Do not put the scoreboard in a folder that requires administrator privileges to write to unless you intend to run the software as an administrator.
 
+## Web Browser
+
 [Google Chrome](https://www.google.com/chrome/) or its open source parent [Chromium](http://www.chromium.org/) are recommended for running the software. Some known issues may occur when using Mozilla Firefox or Apple Safari. Microsoft Edge and Microsoft Internet Explorer are not recommended.
+
+## Java
 
 Java is required for providing a Java Runtime Environment (JRE) version 1.5.0 or newer. Installing the latest version of Oracle's Java is recommended.
 
