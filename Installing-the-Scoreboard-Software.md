@@ -1,3 +1,6 @@
+This page provides the basics of getting the software installed and running on a standalone computer to provide a functioning scoreboard. Once you follow the instructions on this page, you can go to the [Quick Start Guide to Operating the Scoreboard](https://github.com/rollerderby/scoreboard/wiki/Quick-Start-Guide-to-Operating-the-Scoreboard/) or browse the [rest of the Scoreboard Wiki Topics](https://github.com/rollerderby/scoreboard/wiki/) for more detailed information.
+
+
 The Carolina Roller Derby Scoreboard is a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties. The project is currently hosted on [GitHub](https://github.com/rollerderby/scoreboard) and a mirror is available on [Google Drive](https://drive.google.com/drive/folders/0B5MEhWEBhGKVSTlTZW1mcFdobnM). It is recommended that you check there for the current version before setting up your scoreboard.
 
 (Note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.)
@@ -8,16 +11,16 @@ This page provides the basics of getting the software installed and running on a
 
 Before we get started, these are the best places for help in case you have problems:
 
-The [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and developers.
+* The [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and developers.
 
-A mailing list for users and developers was available on SourceForge (the original location for this project) but it is not currently used. Subscribing is not recommended.
+* A mailing list for users and developers was available on SourceForge (the original location for this project) but it is not currently used. Subscribing is not recommended.
 
-A quick start [Google Document](https://docs.google.com/document/d/1m30n7C1zUHH-ZTarxVBZ3ZE0og9C-kLPnJY7w-odXM8/edit?usp=sharing) including screenshots is available courtesy of Paulie Walnuts .
+* A quick start [Google Document](https://docs.google.com/document/d/1m30n7C1zUHH-ZTarxVBZ3ZE0og9C-kLPnJY7w-odXM8/edit?usp=sharing) including screenshots is available courtesy of Paulie Walnuts .
 
-The Downunder Derby channel on YouTube has also created several helpful [how-to videos](https://www.youtube.com/watch?v=k8lYWrtmTLw&list=PLTKxJCQ9RlGQhKK6eRaviXLvySXWUeUm_).
+* The Downunder Derby channel on YouTube has also created several helpful [how-to videos](https://www.youtube.com/watch?v=k8lYWrtmTLw&list=PLTKxJCQ9RlGQhKK6eRaviXLvySXWUeUm_).
 
 
-HARDWARE REQUIREMENTS
+## Hardware Requirements
 
 Most Apple or Windows computers that have been manufactured in the last ten years should be able to handle the scoreboard well on a standalone setup. In general, a machine with at least a dual-core 64-bit processor and 2 gigabytes of RAM should be sufficient. Using the scoreboard to provide video overlays or in a networked setup that includes a scoreboard assistant or penalty tracker typically requires more computing power.
 
@@ -25,7 +28,7 @@ Chromebooks that have been modified to run Linux distributions have been used to
 
 There are experimental versions of the scoreboard available that will run on Android devices. Contact the developers for more information.
 
-SOFTWARE REQUIREMENTS
+## Software Requirements
 
 The scoreboard should be unzipped into a folder on the local machine. The user running the software requires write access to this folder. Do not put the scoreboard in a folder that requires administrator privileges to write to unless you intend to run the software as an administrator.
 
@@ -39,7 +42,7 @@ Apple users must install the complete [Java Development Kit](http://www.oracle.c
 
 Linux users may already have a JRE from the OpenJDK project installed, if not, OpenJDK can be obtained from [their repositories](http://openjdk.java.net/install/).
 
-SETTING UP THE BOARD
+## Setting up the Scoreboard
 
 Once Chrome and Java are installed, use your file manager to navigate to the scoreboard folder and run the scoreboard background script by double-clicking on it.
 
@@ -56,10 +59,3 @@ In your file manager, open start.html with the recommended browser. You may need
 Assuming that your scoreboard computer is set up with a monitor for the operator and a separate projector, right-click on the second link for Main Scoreboard and choose Open link in new window. Drag the new window with the main scoreboard onto the projector, click inside the window, and press the F11 key to make the window full screen. In the first browser window that you opened on the operator's monitor, click on Main Operator Control Panel.
 
 When the control panel displays, it will ask you for an operator name. Enter your name and click Login. This operator name is used to store your personalized settings such as key controls.
-
-STARTING THE GAME
-
-If you need to get the scoreboard started quickly, simply click the Start Jam button when the first whistle blows. This will start the jam and period clocks.
-
-If teams have been defined in the program and there is time before the game starts, click the Start New Game button. Select both teams and enter the start time in AM/PM format. Click Start Game. The Time To Derby clock will display on the scoreboard and begin counting down.
-
