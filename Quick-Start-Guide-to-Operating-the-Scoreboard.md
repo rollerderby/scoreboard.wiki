@@ -1,6 +1,6 @@
-This page is intended to get you up and running as fast as possible with operating a scoreboard machine that has already been installed, the software is running, and the machine is connected to a second display. For installation instructions, see [Installing the Scoreboard Software](https://github.com/rollerderby/scoreboard/wiki/Installing-the-Scoreboard-Software).
+This page is intended to get you up and running as fast as possible with operating a scoreboard machine that has already had the Caroline Roller Derby Scoreboard software installed, the machine is connected to a second display, the script is running and the start page is open. For instructions on how to get to that point, see [Installing the Scoreboard Software](https://github.com/rollerderby/scoreboard/wiki/Installing-the-Scoreboard-Software).
 
-If you have a scrimmage in ten minutes and just need a basic interface, this quick start guide is your baby. This guide will not allow you to display jammer names on the scoreboard, project penalties, or make toast, but it will allow you to operate the scoreboard during a regulation game of WFTDA roller derby.
+If you have a scrimmage in ten minutes and just need a basic interface, this quick start guide is your baby. This guide will not allow you to display jammer names on the scoreboard, project penalties, or make toast, but it will allow you to operate the timing and score functions of the scoreboard during a regulation game of WFTDA roller derby.
 
 ## Initial Setup
 
@@ -36,4 +36,4 @@ If you need to adjust a number in the top half of the scoreboard, such as timeou
 
 If you need to adjust the value of a clock, use the +1 and -1 buttons on either side of the clock. _Do not_ adjust the value of the period clock except during timeouts.
 
-That's all you need for a basic game.  There's lots more to learn, but this should be enough to make the derby happen.
+That's all you need for a basic game.  There's more to learn, but this should be enough to make the derby happen. For more detailed information about the scoreboard, browse the [rest of the Scoreboard Wiki Topics](https://github.com/rollerderby/scoreboard/wiki/).
