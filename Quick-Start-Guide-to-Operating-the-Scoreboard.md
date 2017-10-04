@@ -1,4 +1,6 @@
-This page is intended to get you up and running as fast as possible with the scoreboard.  If you have a scrimmage in ten minutes and just need a basic interface, this is your baby.  This guide will not allow you to display jammer names on the scoreboard, project penalties, or make toast, but it will allow you to play a regulation game of WFTDA derby.
+This page is intended to get you up and running as fast as possible with operating a scoreboard that has already been set up. For installation instructions, see [Installing the Scoreboard Software](https://github.com/rollerderby/scoreboard/wiki/Installing-the-Scoreboard-Software)
+
+  If you have a scrimmage in ten minutes and just need a basic interface, this is your baby.  This guide will not allow you to display jammer names on the scoreboard, project penalties, or make toast, but it will allow you to play a regulation game of WFTDA derby.
 
 This guide assumes you already have the scoreboard installed and a projector connected to your computer as a second display.
 
