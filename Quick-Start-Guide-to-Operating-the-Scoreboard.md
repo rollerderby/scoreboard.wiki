@@ -1,16 +1,8 @@
-This page is intended to get you up and running as fast as possible with operating a scoreboard that has already been set up. For installation instructions, see [Installing the Scoreboard Software](https://github.com/rollerderby/scoreboard/wiki/Installing-the-Scoreboard-Software)
+This page is intended to get you up and running as fast as possible with operating a scoreboard machine that has already been installed, the software is running, and the machine is connected to a second display. For installation instructions, see [Installing the Scoreboard Software](https://github.com/rollerderby/scoreboard/wiki/Installing-the-Scoreboard-Software).
 
-  If you have a scrimmage in ten minutes and just need a basic interface, this is your baby.  This guide will not allow you to display jammer names on the scoreboard, project penalties, or make toast, but it will allow you to play a regulation game of WFTDA derby.
-
-This guide assumes you already have the scoreboard installed and a projector connected to your computer as a second display.
+If you have a scrimmage in ten minutes and just need a basic interface, this quick start guide is your baby. This guide will not allow you to display jammer names on the scoreboard, project penalties, or make toast, but it will allow you to operate the scoreboard during a regulation game of WFTDA roller derby.
 
 ## Initial Setup
-
-From the directory where you have the scoreboard installed, launch CRG using "scoreboard-Windows.exe", "scoreboard-Linux.sh," or "scoreboard-Mac.app". (Use whichever one seems most likely to work on your computer.) If it doesn't launch immediately, you're likely not in "quick start" territory, sorry.
-
-From the same directory, launch the main CRG screen using "start.html." This will bring up the index page.  From this page, open "Main Scoreboard" in one new window and "Main Operator Control Panel" in another.
-
-Drag the scoreboard window to your projector and click in the center of the window to maximize the it.
 
 In the operator control screen, click on the Save/Load tab.  Press the "Reset scoreboard only" button, and confirm that yes, this is a thing you are prepared to do.  (It's not that big a deal) Select the Team/Time tab to return to the main control panel. Click on the name of the left hand team.  Highlight the name of the team and type in the name for team 1. Repeat on the right side for team 2.
 
