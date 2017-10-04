@@ -1,14 +1,21 @@
-Download the [latest scoreboard package](https://drive.google.com/drive/folders/0B5MEhWEBhGKVSTlTZW1mcFdobnM) and unzip to the folder of your choice. It is recommended that the folder where you install the software does not require administrator privileges to edit, unless you intend to run the scoreboard from an administrator account.
-
-OVERVIEW
-
 The Carolina Roller Derby Scoreboard is a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties. The project is currently hosted on [GitHub](https://github.com/rollerderby/scoreboard) and a mirror is available on [Google Drive](https://drive.google.com/drive/folders/0B5MEhWEBhGKVSTlTZW1mcFdobnM). It is recommended that you check there for the current version before setting up your scoreboard.
 
 (Note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.)
 
-This file provides the basics of getting the software up and running on a standalone computer to provide a functioning scoreboard. Documentation on more advanced procedures is available at this wiki. 
+This page provides the basics of getting the software installed and running on a standalone computer to provide a functioning scoreboard. Once you follow the instructions on this page, you can go to the [Quick Start Guide to Operating the Scoreboard](https://github.com/rollerderby/scoreboard/wiki/Quick-Start-Guide-to-Operating-the-Scoreboard/) or browse the [rest of the Scoreboard Wiki Topics](https://github.com/rollerderby/scoreboard/wiki/) for more detailed information.
 
-An online guide is also provided with the scoreboard. Once the scoreboard is running, click the link that says “the guide” on the right hand side of the start page.
+## Additional Resources
+
+Before we get started, these are the best places for help in case you have problems:
+
+The [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and developers.
+
+A mailing list for users and developers was available on SourceForge (the original location for this project) but it is not currently used. Subscribing is not recommended.
+
+A quick start [Google Document](https://docs.google.com/document/d/1m30n7C1zUHH-ZTarxVBZ3ZE0og9C-kLPnJY7w-odXM8/edit?usp=sharing) including screenshots is available courtesy of Paulie Walnuts .
+
+The Downunder Derby channel on YouTube has also created several helpful [how-to videos](https://www.youtube.com/watch?v=k8lYWrtmTLw&list=PLTKxJCQ9RlGQhKK6eRaviXLvySXWUeUm_).
+
 
 HARDWARE REQUIREMENTS
 
@@ -56,12 +63,3 @@ If you need to get the scoreboard started quickly, simply click the Start Jam bu
 
 If teams have been defined in the program and there is time before the game starts, click the Start New Game button. Select both teams and enter the start time in AM/PM format. Click Start Game. The Time To Derby clock will display on the scoreboard and begin counting down.
 
-FOR MORE INFORMATION
-
-The [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and developers.
-
-A mailing list for users and developers was available on SourceForge (the original location for this project) but it is not currently used. Subscribing is not recommended.
-
-A quick start [Google Document](https://docs.google.com/document/d/1m30n7C1zUHH-ZTarxVBZ3ZE0og9C-kLPnJY7w-odXM8/edit?usp=sharing) including screenshots is available courtesy of Paulie Walnuts .
-
-The Downunder Derby channel on YouTube has also created several helpful [how-to videos](https://www.youtube.com/watch?v=k8lYWrtmTLw&list=PLTKxJCQ9RlGQhKK6eRaviXLvySXWUeUm_).
