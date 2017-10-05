@@ -98,14 +98,14 @@ Each team has a set of controls and displays for that team.  They are identical 
 * **&lt;number of official reviews>** - Can be edited manually as well, however do not do this to indicate a retained official review.  Instead, press...
 * **Retained** - Indicates an official review has been retained.
 * **&lt;Jammer Drop Down>** - Used to select the jammer.  Caution: while this menu is open, none of the other buttons will work.
-* **Box (Jammer)** - Indicates the jammer has gone to the box.  Does not actually do anything else at the moment. Best not to press it, probably.
+* **Box (Jammer)** - Indicates the jammer has gone to the box.  Press again to rescind box status.  If the jammer is still in the box at the end of the jam, their number will be retained for the next jam.
 * **Lost/No/Lead**
   * *Lead* - Indicates that the jammer has gotten lead
   * *No* - Indicates that the jammer is NOT lead
   * *Lost* - Indicates that the jammer has *lost* lead.  At present, there is no functional difference between *Lost* and *No*, although this functionality may be incorporated in the future.
 * **&lt;Pivot Drop Down>** - Used to select the pivot.  Useful for star passes and no other reason at present.
-* **Box (Pivot)** - Indicates the pivot has gone to the box.  Does not do anything useful at present.
-* **Star Pass** - Transfers jammer status from the selected jammer to the selected pivot, if both were entered previously. Note that the numbers in the two drop down menus *will not change*.  You must verify that the jammer has changed on the actual scoreboard. If you are using a video overlay, verify *ahead of time* that this button functions with your overlay.
+* **Box (Pivot)** - Indicates the pivot has gone to the box.  Press again to rescind box status.  If the pivot is still in the box at the end of the jam, their number will be retained for the next jam.  If the jam ends with the pivot in the box after a star pass, this will transfer their number to the "jammer" box.
+* **Star Pass** - Transfers jammer status from the selected jammer to the selected pivot, if both were entered previously. Note that the numbers in the two drop down menus *will not change*.  You must verify that the jammer has changed on the actual scoreboard. If you are using a video overlay, verify *ahead of time* that this button functions properly with your overlay.
 * **No (Star Pass)** - Basically an "Undo" button for star passes.  Press this if it turns out there wasn't a star pass after all.
 
 ### Clock Controls
