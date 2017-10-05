@@ -21,3 +21,4 @@ This wiki is intended as the primary documentation for the CRG Scoreboard packag
   * Information on graphics for use with CRG, such a sponsor banners.
 * **[[Ruleset Editor]]**
 * **[[Mobile Device Operator Controls]]**
+* **[[Scoreboard Video Overlays]]**
