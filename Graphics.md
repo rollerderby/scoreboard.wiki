@@ -2,7 +2,7 @@
 
 Full-screen images should be 1600x1200, or aspect ratio 4:3 (the main scoreboard is fixed at 4:3 ratio and resizes to fit the browser window)
 
-# Sponsor banners
+# Sponsor Banners
 
 Ad images should be 1600x320, or aspect ratio 5:1
 
