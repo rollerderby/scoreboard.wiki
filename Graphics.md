@@ -1,12 +1,19 @@
-Team logos and sponsor banners go in to the images folder.
+# Full-Screen Images
 
-## Sponsor banners
+Full-screen images should be 1600x1200, or aspect ratio 4:3 (the main scoreboard is fixed at 4:3 ratio and resizes to fit the browser window)
+
+# Sponsor banners
+
+Ad images should be 1600x320, or aspect ratio 5:1
+
+Images go in this folder:
 
 `html\images\sponsor_banner`
 
-Sponsor banners should have a ratio of 5:1. For example, if your scoreboard is 800x600, the ideal sponsor banner should be 800 wide by 160 high.
+# Team Logos
 
-## Team Logos
+Team Logo images should be 640x240, or aspect ratio 2.667:1
+
+Images go in this folder:
 
 `html\images\teamlogo`
-
