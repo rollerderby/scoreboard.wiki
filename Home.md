@@ -23,3 +23,5 @@ This wiki is intended as the primary documentation for the CRG Scoreboard packag
 * **[[Mobile Device Operator Controls]]**
 * **[[Scoreboard Video Overlays]]**
 * **[[Penalty Tracking]]**
+* **[[External Links]]**
+  * Links to other sites with information about CRG
