@@ -1,4 +1,4 @@
-This page is intended to get you up and running as fast as possible with operating a scoreboard computer that is in the following state:
+These instructions are intended to get you up and running as fast as possible with operating a scoreboard computer that is in the following state:
 
 * The Carolina Roller Derby Scoreboard software is installed.
 
