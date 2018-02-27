@@ -1,3 +1,5 @@
+For best compatibility use PNG or JPG images!
+
 # Full-Screen Images
 
 Full-screen images should be 1600x1200, or aspect ratio 4:3 (the main scoreboard is fixed at 4:3 ratio and resizes to fit the browser window)
