@@ -1,6 +1,8 @@
 These are instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard. Once you complete them, you can go to the [Quick Start Guide to Operating the Scoreboard](https://github.com/rollerderby/scoreboard/wiki/Quick-Start-Guide-to-Operating-the-Scoreboard/) or browse the topics on the [Scoreboard Wiki Main Page](https://github.com/rollerderby/scoreboard/wiki/) for more detailed information about scoreboard procedures.
 
-The Carolina Roller Derby Scoreboard is a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties. The project is currently hosted on [GitHub](https://github.com/rollerderby/scoreboard) and a mirror is available on [Google Drive](https://drive.google.com/drive/folders/0B5MEhWEBhGKVSTlTZW1mcFdobnM). It is recommended that you check there for the current version before setting up your scoreboard.
+The Carolina Roller Derby Scoreboard is a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
+
+The project is currently hosted on GitHub. You can download the latest version from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/wiki) or the mirror on [Google Drive](https://drive.google.com/drive/folders/0B5MEhWEBhGKVSTlTZW1mcFdobnM). It is recommended that you use the one labeled "Latest release" or "current." The "Pre-release" or "dev" versions are for testing purposes and are not recommended for sanctioned games or tournaments.
 
 (Note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.)
 
