@@ -3,7 +3,7 @@ This wiki is intended as the primary documentation for the CRG Scoreboard packag
 * **[[Installing the Scoreboard Software]]**
   * How to install the scoreboard on your computer.
 * **[[Quick Start Guide to Operating the Scoreboard]]**
-  * How to get up and running with a basic no-frills game.
+  * How to start a game as well as basic information about running the clock and changing the score.
 * **Main Operator Control Panel**
   * **[[Team/Time (Scoreboard Operation)]]**
     * Work flow for a game using the full feature set of the scoreboard.  Descriptions of all the operator controls.
