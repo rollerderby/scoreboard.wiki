@@ -42,7 +42,7 @@ Controlling the clock should _always_ be done using the buttons at the top of th
 
 *Undo buttons*: If you screw up and press Start Jam, Stop Jam, or Timeout by mistake, press the corresponding "Undo" button immediately.  Probably nobody noticed.
 
-You do NOT need to do anything for swoopy whistles blown by the jam timer or referees.
+You do not need to do anything for rolling whistles blown by the jam timer or referees.
 
 ## Updating the Score
 
