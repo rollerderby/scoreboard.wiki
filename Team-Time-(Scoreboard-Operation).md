@@ -1,6 +1,6 @@
 The "Team/Time" tab of the main operator control panel is used for scoreboard control during the game.  The other tabs can be used for data entry or other changes to the appearance or function of the scoreboard, but when derby is going on, this screen is where the scoreboard operator spends their time.
 
-If you haven't already done so, please read the "Quick Start Guide," which covers the basics necessary to make derby happen. This page will outline basic workflow for a scoreboard operator, and then go into detail on all of the individual controls on this screen.
+If you haven't already done so, please read the [Quick Start Guide to Operating the Scoreboard](https://github.com/rollerderby/scoreboard/wiki/Quick-Start-Guide-to-Operating-the-Scoreboard/) which covers the basics necessary to make derby happen. This page will outline basic workflow for a scoreboard operator, and then go into detail on all of the individual controls on this screen.
 
 ## Basic Workflow
 
