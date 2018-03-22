@@ -1,4 +1,8 @@
-The Save/Load page allows you to perform import and export functions as well as reset the state of the scoreboard.
+The Save/Load tab allows you to perform import and export functions as well as reset the state of the scoreboard.
+
+Importing and exporting can be useful if you need to share team data between scoreboard machines for two different leagues easily, as opposed to re-entering the information from scratch.
+
+Also, the data that is exported using the functions on this tab is not version-specific, meaning it can be imported into newer or older releases of the scoreboard. If you are upgrading to the latest release, exporting/importing allows you to use your existing team data without having to re-enter it.
 
 ## Saving (Exporting) Data
 
