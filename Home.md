@@ -1,9 +1,17 @@
-This wiki is intended as the primary documentation for the CRG Scoreboard package.  While this site provides documentation on how to set up and use the software, scoreboard operators should also be familiar with the [Rules of Flat Track Roller Derby](https://rules.wftda.com/) and the [WFTDA Officiating Practices](https://static.wftda.com/officiating/wftda-officiating-procedures.pdf).
+This wiki is intended as the primary documentation for the Carolina Roller Derby Scoreboard, a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
+
+In addition to the wiki topics, the [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and developers.
+
+A mailing list and wiki were available on SourceForge (the original location for this project) but they are not currently used. Subscribing to the SourceForge mailing list and consulting the wiki there is not recommended.
+
+While this site provides documentation on how to set up and use the software, scoreboard operators should also be familiar with the [Rules of Flat Track Roller Derby](https://rules.wftda.com/) and the [WFTDA Officiating Practices](https://static.wftda.com/officiating/wftda-officiating-procedures.pdf).
+
+# Wiki Topics
 
 * **[[Installing the Scoreboard Software]]**
-  * How to install the scoreboard on your computer.
+  * Instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard.
 * **[[Quick Start Guide to Operating the Scoreboard]]**
-  * How to start a game as well as basic information about running the clock and changing the score.
+  * Basic information for to start a game as well as how to run the clock and change the score.
 * **Main Operator Control Panel**
   * **[[Team/Time (Scoreboard Operation)]]**
     * Work flow for a game using the full feature set of the scoreboard.  Descriptions of all the operator controls.
@@ -24,4 +32,4 @@ This wiki is intended as the primary documentation for the CRG Scoreboard packag
 * **[[Scoreboard Video Overlays]]**
 * **[[Penalty Tracking]]**
 * **[[External Links]]**
-  * Links to other sites with information about CRG
+  * Links to other sites with information about CRG Scoreboard.
