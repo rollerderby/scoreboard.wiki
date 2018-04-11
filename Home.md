@@ -6,8 +6,6 @@ A mailing list and wiki were available on SourceForge (the original location for
 
 While this site provides documentation on how to set up and use the software, scoreboard operators should also be familiar with the [Rules of Flat Track Roller Derby](https://rules.wftda.com/) and the [WFTDA Officiating Practices](https://static.wftda.com/officiating/wftda-officiating-procedures.pdf).
 
-# Wiki Topics
-
 * **[[Installing the Scoreboard Software]]**
   * Instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard.
 * **[[Quick Start Guide to Operating the Scoreboard]]**
