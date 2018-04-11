@@ -1,10 +1,6 @@
-These are instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard. Once you complete them, you can go to the [Quick Start Guide to Operating the Scoreboard](https://github.com/rollerderby/scoreboard/wiki/Quick-Start-Guide-to-Operating-the-Scoreboard/) or browse the topics on the [Scoreboard Wiki Main Page](https://github.com/rollerderby/scoreboard/wiki/) for more detailed information about scoreboard procedures.
+These are instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard. Once you complete them, you can go to the [[Quick Start Guide to Operating the Scoreboard]]
 
 The Carolina Roller Derby Scoreboard is a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
-
-The project is currently hosted on GitHub. You can download the latest version from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases/latest) or the mirror on [Google Drive](https://drive.google.com/drive/folders/0B5MEhWEBhGKVSTlTZW1mcFdobnM). It is recommended that you use the one labeled "Latest release" or "current." The "Pre-release" or "dev" versions are for testing purposes and are not recommended for sanctioned games or tournaments.
-
-(Note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.)
 
 # Additional Resources
 
@@ -43,6 +39,12 @@ Java is required for providing a Java Runtime Environment (JRE) version 1.5.0 or
 * Apple users must install the complete [Java Platform (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), which includes the JRE, to run the scoreboard properly.
 
 * Linux users may already have a JRE from the OpenJDK project installed, if not, OpenJDK can be obtained from [their repositories](http://openjdk.java.net/install/).
+
+# Downloading the Scoreboard
+
+The project is currently hosted on GitHub. You can download the latest version from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases). It is recommended that you use the one labeled "Latest release" (green box). The "Pre-release" (orange box) versions are currently in development and testing, and are not recommended for sanctioned games or tournaments.
+
+Please note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.
 
 # Setting up the Scoreboard
 
