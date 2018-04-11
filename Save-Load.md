@@ -29,4 +29,5 @@ To load an XML file onto a new computer, click the "Choose File" button and sele
 ## Reset Scoreboard
 
 **Reset Everything** - Resets CRG scoreboard to its default install state. All team, hotkey, score, and time information will be erased and set back to starting values. This does not erase stored image files.
+
 **Reset Scoreboard Only** - Resets the scoreboard to a default state with all clocks at their starting values and no teams selected. Does not erase or unconfigure hotkeys, and does not erase stored team data. This also does not erase stored image files.
