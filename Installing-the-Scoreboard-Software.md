@@ -42,7 +42,7 @@ Java is required for providing a Java Runtime Environment (JRE) version 1.5.0 or
 
 # Downloading the Scoreboard
 
-The project is currently hosted on GitHub. You can download the latest version from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases). It is recommended that you use the one labeled "Latest release" (green box). The "Pre-release" (orange box) versions are currently in development and testing, and are not recommended for sanctioned games or tournaments.
+The project is currently hosted on GitHub, and ZIP files can be downloaded from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases). It is recommended that you use the version labeled "Latest release" (green box). The "Pre-release" (orange box) versions are currently in development and testing, and are not recommended for sanctioned games or tournaments.
 
 Please note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.
 
