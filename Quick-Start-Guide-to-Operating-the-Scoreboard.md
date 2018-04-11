@@ -54,4 +54,4 @@ If you need to adjust a number in the top half of the scoreboard, such as timeou
 
 If you need to adjust the value of a clock, use the +1 and -1 buttons on either side of the clock. _Do not_ adjust the value of the period clock except during timeouts.
 
-That's all you need for a basic game.  There's more to learn, but this should be enough to make the derby happen. For more detailed information about scoreboard procedures, browse the topics on the [Scoreboard Wiki Main Page](https://github.com/rollerderby/scoreboard/wiki/).
+That's all you need for a basic game. For more detailed information about scoreboard procedures, browse the topics on the [Scoreboard Wiki Main Page](https://github.com/rollerderby/scoreboard/wiki/).
