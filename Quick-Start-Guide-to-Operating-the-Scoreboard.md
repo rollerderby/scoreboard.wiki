@@ -14,23 +14,23 @@ These instructions are intended to get you up and running as fast as possible wi
 
 For instructions on how to accomplish the above, see [[Installing the Scoreboard Software]].
 
-# Initial Setup
+## Initial Setup
 
 In the operator control screen, click on the Save/Load tab.  Press the "Reset scoreboard only" button, and confirm that yes, this is a thing you are prepared to do.  (It's not that big a deal) Select the Team/Time tab to return to the main control panel. Click on the name of the left hand team.  Highlight the name of the team and type in the name for team 1. Repeat on the right side for team 2.
 
 Finally, make sure the "undo" controls, "Un-Start Jam," "Un-Stop Jam," and "UN-Timeout" are visible.  If they are not, click the "Show UNDO controls" button at the top of the screen. 
 
-# Starting the Game
+## Starting the Game
 
 If you need to get the scoreboard started quickly, and you do not need other functions such as the scoreboard assistant or penalty tracking, simply click the Start Jam button when the first whistle blows. This will start the jam and period clocks.
 
 If there is some time before the game starts, click the Start New Game button. Select both teams (if teams are defined) and enter the start time in AM/PM format. Click Start Game. The Time To Derby clock will display on the scoreboard and begin counting down. Note that using the Start Game button is the only way to enable other functionality such the scoreboard assistant and penalty tracking.
 
-# During the Game
+## During the Game
 
 The scoreboard operator has two critical duties during the game - controlling the clock and updating the score.  As long as those two things happen smoothly, everything else is a bonus.
 
-## Controlling the Clock
+### Controlling the Clock
 
 Controlling the clock should _always_ be done using the buttons at the top of the screen: "Start Jam," "Stop Jam," and "Timeout." Do not use the "start" and "stop" buttons under the individual clocks.
 
@@ -44,11 +44,11 @@ Controlling the clock should _always_ be done using the buttons at the top of th
 
 You do not need to do anything for rolling whistles blown by the jam timer or referees.
 
-## Updating the Score
+### Updating the Score
 
 To raise or lower the score for a team, press the "Score +1" or "Score -1" button under the team name.  There is never a need to press the "Jam Score" buttons, so don't.
 
-## Correcting Numbers
+### Correcting Numbers
 
 If you need to adjust a number in the top half of the scoreboard, such as timeouts remaining, just click on it, select the value, and type in the new value followed by "enter."
 
