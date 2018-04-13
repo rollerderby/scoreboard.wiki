@@ -37,7 +37,7 @@ Controlling the clock should always be done using the **Start Jam**, **Stop Jam*
   * If it is an official timeout, do nothing.
   * If it is a team timeout, click the **Timeout** button under the appropriate team.
   * If it is an official review, click the **Off Review** button under the appropriate team. Once the official review is over, if the team has retained their review, click the **Retained** button for that team.
-  * For all types of timeouts, you do not need to do anything when a rolling whistle is blown by the jam timer or referees. Click the **Start Jam** button when the jam timer blows the whistle for the next jam.
+  * For all types of timeouts, you _do not_ need to do anything when a rolling whistle is blown by the jam timer or referees. Click the **Start Jam** button when the jam timer blows the whistle for the next jam.
 
 ### Updating the Score
 
