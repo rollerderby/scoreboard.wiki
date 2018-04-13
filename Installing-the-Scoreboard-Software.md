@@ -2,7 +2,7 @@ These are instructions for getting the software installed and running on a stand
 
 The Carolina Roller Derby Scoreboard is a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
 
-# Hardware Requirements
+## Hardware Requirements
 
 Most Apple or Windows computers that have been manufactured in the last ten years should be able to handle the scoreboard well on a standalone setup. In general, a machine with at least a dual-core 64-bit processor and 2 gigabytes of RAM should be sufficient. Using the scoreboard to provide video overlays or in a networked setup that includes a scoreboard assistant or penalty tracker typically requires more computing power.
 
@@ -10,15 +10,15 @@ Chromebooks that have been modified to run Linux distributions have been used to
 
 There are experimental versions of the scoreboard available that will run on Android devices. Contact the developers for more information.
 
-# Software Requirements
+## Software Requirements
 
 The scoreboard should be unzipped into a folder on the local machine. The user running the software requires write access to this folder. Do not put the scoreboard in a folder that requires administrator privileges to write to unless you intend to run the software as an administrator.
 
-## Web Browser
+### Web Browser
 
 [Google Chrome](https://www.google.com/chrome/) or its open source parent [Chromium](http://www.chromium.org/) are recommended for running the software. Some known issues may occur when using Mozilla Firefox or Apple Safari. Microsoft Edge and Microsoft Internet Explorer are not recommended.
 
-## Java
+### Java
 
 Java is required for providing a Java Runtime Environment (JRE) version 1.5.0 or newer. Installing the latest version of Oracle's Java is recommended.
 
@@ -28,13 +28,13 @@ Java is required for providing a Java Runtime Environment (JRE) version 1.5.0 or
 
 * Linux users may already have a JRE from the OpenJDK project installed, if not, OpenJDK can be obtained from [their repositories](http://openjdk.java.net/install/).
 
-# Downloading the Scoreboard
+## Downloading the Scoreboard
 
 The project is currently hosted on GitHub, and ZIP files can be downloaded from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases). It is recommended that you use the version labeled "Latest release" (green box). The "Pre-release" (orange box) versions are currently in development and testing, and are not recommended for sanctioned games or tournaments.
 
 Please note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.
 
-# Setting up the Scoreboard
+## Setting up the Scoreboard
 
 Once Chrome and Java are installed, use your file manager to navigate to the scoreboard folder and run the scoreboard background script by double-clicking on it.
 
