@@ -1,7 +1,5 @@
 These are instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard. Once you complete them, you can go to the [[Quick Start Guide to Operating the Scoreboard]]
 
-The Carolina Roller Derby Scoreboard is a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
-
 ## Hardware Requirements
 
 Most Apple or Windows computers that have been manufactured in the last ten years should be able to handle the scoreboard well on a standalone setup. In general, a machine with at least a dual-core 64-bit processor and 2 gigabytes of RAM should be sufficient. Using the scoreboard to provide video overlays or in a networked setup that includes a scoreboard assistant or penalty tracker typically requires more computing power.
