@@ -5,3 +5,7 @@ The following pages and videos are not maintained by the CRG development team, a
 * The [Carolina Scoreboard Help Sheet](https://docs.google.com/document/d/1wziR69s7ZPXkmAFDxZdlqT5i6C_8N6XD-HuGofvR2L8) is a guide to getting started as a scoreboard operator, written by Cyber Spice from Spa Town Roller Derby.
 
 * A quick start [Google Document](https://docs.google.com/document/d/1m30n7C1zUHH-ZTarxVBZ3ZE0og9C-kLPnJY7w-odXM8/edit?usp=sharing) including screenshots is available courtesy of Paulie Walnuts.
+
+Other files to help you with CRG Scoreboard are available here:
+
+* A custom slideshow that will display the score and sponsorship banners at halftime is available from Thom Grimes [here](https://drive.google.com/drive/folders/1WEFFtFeMZK4jXdKGRT8gAMR1OqY1ILPT).
