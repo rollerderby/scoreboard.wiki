@@ -6,6 +6,8 @@ The following pages and videos are not maintained by the CRG development team, a
 
 * A quick start [Google Document](https://docs.google.com/document/d/1m30n7C1zUHH-ZTarxVBZ3ZE0og9C-kLPnJY7w-odXM8/edit?usp=sharing) including screenshots is available courtesy of Paulie Walnuts.
 
+* An [overview of running CRG Scoreboard on the Raspberry Pi 3](https://gist.github.com/yetzt/90032ed6cdce613fe588f439628cf298) was written by Sebastian Vollnhals.
+
 Other files to help you with CRG Scoreboard are available here:
 
 * A custom slideshow that will display the score and sponsorship banners at halftime is available from Thom Grimes [here](https://drive.google.com/drive/folders/1WEFFtFeMZK4jXdKGRT8gAMR1OqY1ILPT).
