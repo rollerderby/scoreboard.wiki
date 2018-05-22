@@ -26,7 +26,7 @@ While this site provides documentation on how to set up and use the software, sc
   * **[[Save/Load]]**
     * Saving or loading scoreboard information.
 * **[[Graphics]]**
-  * Information on graphics for use with CRG, such a sponsor banners.
+  * Information on graphics for use with CRG, such as team logos and sponsor banners.
 * **[[Customizing the Scoreboard View Manually]]**
 * **[[Ruleset Editor]]**
 * **[[Mobile Device Operator Controls]]**
