@@ -22,4 +22,4 @@ Images should be copied into this folder:
 
 # Custom Scoreboard View Backgrounds
 
-See [[Customizing the Scoreboard View Manually]]
+See [[Customizing the Scoreboard View Manually]].
