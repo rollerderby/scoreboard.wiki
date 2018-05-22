@@ -19,3 +19,7 @@ Team Logo images should be 640x240, or aspect ratio 2.667:1.
 Images should be copied into this folder:
 
 `html\images\teamlogo`
+
+# Custom Scoreboard View Backgrounds
+
+See [[Customizing the Scoreboard View Manually]]
