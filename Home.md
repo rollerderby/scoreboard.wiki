@@ -31,4 +31,4 @@ While this site provides documentation on how to set up and use the software, sc
 * **[[Penalty Tracking]]**
 * **[[External Links]]**
   * Links to other sites with information about CRG Scoreboard.
-* **[[Building-the-Scoreboard-from-Source]]**
+* **[[Building the Scoreboard from Source]]**
