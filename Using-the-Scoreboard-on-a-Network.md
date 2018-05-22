@@ -1,31 +1,15 @@
-## Multiple computer setup ##
+When the scoreboard background script is launched on a machine, that machine serves up a website. If it is served up on a network, this website can be accessed by other computers, tablets, or mobile phones on that network to do the following:
 
-What you will need:
+* Remotely control the scoreboard using the full control panel or a version scaled down for mobile devices
+* Pick jammers and pivots as the Scoreboard Assistant
+* Track penalties (introduced in 3.9.0, releases 3.9.2 and above include 2018 penalty codes)
+* Display a read-only penalty whiteboard (release 3.9.2 and above)
+* Serve up a video overlay that can be used for online broadcasts
 
-* "Server" (Any computer) running derbyscoreboard
-* Laptop to manage the scoreboard
-    (These may be the same computer)
-* Phones/Tablets/other devices for different NSOs to manage
-* Wireless Access Point or Switch
+Ideally, if you are using the scoreboard to do any the above, using your own router to serve up a private network (as opposed to using the venue's network) tends to improve performance due to reduced network congestion. Using Ethernet connections instead of wireless ones can also help reduce delays. Make sure that the network is password-protected so that fans/skaters/etc. aren't able to connect to the network and tamper with the scoreboard.
 
-Nice to have:
+Make sure that your scoreboard server machine has enough CPU cores and RAM if you plan on connecting multiple devices to it. In general, the more computing power, the better.
 
-* Mice for all laptops used
-* A UPS (Uninterruptable Power Supply) on any computer without a battery built in
-* A spare router or server! (in case the magic smoke comes out)
+Once the scoreboard background script has been launched and start.html is open in the browser (see the Setting up the Scoreboard section in [[Installing the Scoreboard Software]]), the IP address for the scoreboard website will be displayed on the start page in the format `http://192.168.x.x:8000/`. In release 3.9.0 this will be on the lower right hand side of the page. In releases 3.9.2 and above this will be in a box on the right labeled INFO.
 
-## Server setup ##
-
-This computer should have derbyscoreboard set up following the [Single computer setup] guide.
-
-Connect your "server" computer to the network and note it's internal IP address. This will typically be 192.168.x.x. For the other computers/devices, connect them to the same network and point their web browsers to `http://192.168.x.x:8000/` (replacing the x's with the server's IP address).  Note that if you somehow try to run 'start.html' it _will not work_, as that explicitly assumes you're running it on the local machine. Type the address in with the :8000.
-
-## Networking ##
-
-In order to use the mobile website or a second laptop, you'll have to set up a local network (wireless if you intend to use a smartphone, wired or wireless for just multiple computers). It's highly recommended that you *don't* use a rink's/venue's public wifi. (For a number of reasons - congestion and security being the leading two)
-
-be sure to use WPA2 in order to ensure that fans/skaters/etc aren't able to connect to the network and tamper with the scoreboard.
-
-You should find documentation specific to the operating system of your device(s) for instructions on configuring the networks.
-
-Note that most Wireless Access Points have a 'DHCP Server' option - if it does, you should turn that on, as that will then authoritatively assign network addresses to all the computers on the network.  If you're using a purely cabled network, then you'll need to either manually assign IP addresses to all the computers.
+On the device you wish to connect to the scoreboard server, connect to the network that the server is on. Open a browser and navigate to the IP address on the server's start page (`http://192.168.x.x:8000/`). A copy of the start page will be displayed. From there, select the function that you want to perform.
