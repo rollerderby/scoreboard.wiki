@@ -2,12 +2,12 @@ An image called scoreboard.jpg is used as a CSS gradient for the background of t
 
 Edit `html/views/scoreboard.css` file and comment out this section:
 
-`     #sbDiv {`
-       `background: #222222;`
-       `background: -moz-linear-gradient(top, #000000, #222222 50%, #777777 100%);`
-       `background: -webkit-gradient(linear, 0 0, 0 100%, from(#000000),`
-     `color-stop(50%, #222222), color-stop(100%, #777777));`
-     `}`
+     #sbDiv {
+       background: #222222;
+       background: -moz-linear-gradient(top, #000000, #222222 50%, #777777 100%);
+       background: -webkit-gradient(linear, 0 0, 0 100%, from(#000000),
+     color-stop(50%, #222222), color-stop(100%, #777777));
+     }
 
 After the edit, it should look like this:
 
