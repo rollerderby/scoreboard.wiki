@@ -11,20 +11,20 @@ Edit `html/views/scoreboard.css` file and comment out this section:
 
 After the edit, it should look like this:
 
-`     /*`
-     `#sbDiv {`
-       `background: #222222;`
-       `background: -moz-linear-gradient(top, #000000, #222222 50%, #777777 100%);`
-       `background: -webkit-gradient(linear, 0 0, 0 100%, from(#000000),`
-     `color-stop(50%, #222222), color-stop(100%, #777777));`
-     `}`
-     `*/`
+     /*
+     #sbDiv {
+       background: #222222;
+       background: -moz-linear-gradient(top, #000000, #222222 50%, #777777 100%);
+       background: -webkit-gradient(linear, 0 0, 0 100%, from(#000000),
+     color-stop(50%, #222222), color-stop(100%, #777777));
+     }
+     */
 
 Add this underneath, replacing YOURIMAGE.JPG with your image file name:
 
-`     #sbDiv {`
-       `background-image: url("/images/fullscreen/YOURIMAGE.JPG");`
-       `background-size: 100% 100%;`
-     `}`
+     #sbDiv {
+       background-image: url("/images/fullscreen/YOURIMAGE.JPG");
+       background-size: cover;
+     }
 
 Note that the CSS "background-size" property may not be well supported in all browsers, especially in older Firefox releases. In this case you may have to use the "-moz-background-size" property in addition (or instead).
