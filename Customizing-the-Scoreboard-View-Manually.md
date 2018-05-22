@@ -1,6 +1,6 @@
 An image called scoreboard.jpg is used as a CSS gradient for the background of the scoreboard display. If you want to change the background to a specific image, you'll need to make some changes to the CSS.
 
-Edit `html/views/scoreboard.css` file and comment out this section:
+Edit `html\views\scoreboard.css` file and comment out this section:
 
      #sbDiv {
        background: #222222;
