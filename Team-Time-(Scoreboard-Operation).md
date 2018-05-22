@@ -7,7 +7,7 @@ If you haven't already done so, please read the [Quick Start Guide to Operating 
 ### Before the Game (Starting a New Game)
 * Set up your hotkeys if you are using them. ([[Configuring Hotkeys]]) Best practice is to *always* define hotkeys for "Start Jam", "Stop Jam," and "Timeout," even if you intend to use the mouse for all other functions.
 
-     *From 3.9.3-alpha* the "Stop Jam" button has been renamed "Stop Jam/TO".
+     *From 3.9.3-alpha:* the "Stop Jam" button has been renamed "Stop Jam/TO".
 * Assuming the teams are already entered in the scoreboard (see [[Entering Teams]] for more information on this), select "Start New Game"
 * Select Team 1 and Team 2 from the dropdown lists.  Team 1 is typically the home team or higher seed.
 * Select the ruleset, if you have defined one other than WFTDA Standard using the [[Ruleset Editor]].
@@ -17,7 +17,7 @@ If you haven't already done so, please read the [Quick Start Guide to Operating 
 * Make sure the scorekeepers are sitting on the correct sides of the scoreboard.
 * Before the first jam starts, go through the "During Lineup" steps for the first jam.
 
-     *from version 3.9.3-alpha:* (optional) If you want to display the lineup clock for the initial lineup, press the "Stop Jam/TO" button at the rolling whistle.
+     *From 3.9.3-alpha:* (optional) If you want to display the lineup clock for the initial lineup, press the "Stop Jam/TO" button at the rolling whistle.
 
 ### During Lineup
 * First, always verify the total score with each scorekeeper.  Keeping the score accurate is your first priority at this point - verify it after every jam.
@@ -36,21 +36,21 @@ If you haven't already done so, please read the [Quick Start Guide to Operating 
   * Decide that this is not the most important thing on your plate right now and leave it until you have time.  This is sometimes the best choice, and there's no shame in it whatsoever.
 * When a ref signals the end of the jam, press the "Stop Jam" button on the fourth whistle.
 
-   *From 3.9.3-alpha* the "Stop Jam" button has been renamed "Stop Jam/TO".
+   *From 3.9.3-alpha:* the "Stop Jam" button has been renamed "Stop Jam/TO".
 * Do *not* press the "Stop Jam" button if the jam is called off by the Jam Timer after two minutes - it's unnecessary.
 
-   *From 3.9.3-alpha* the "Stop Jam" button has been renamed "Stop Jam/TO".
+   *From 3.9.3-alpha:* the "Stop Jam" button has been renamed "Stop Jam/TO".
 
 ### During a Timeout
 * Always press the "Timeout" button at the upper right to start a timeout.
 * Once the clock has started, *then* determine the type of timeout. Usually the fastest way to get this information is from the jam timer.
 * If the timeout is an official timeout, no further action is required to indicate this.
 
-   *from version 3.9.3-alpha:* Press the "Timeout" button again to set the timeout mode to official timeout.
+   *From 3.9.3-alpha:* Press the "Timeout" button again to set the timeout mode to official timeout.
 * If the timeout is a team timeout or an official review, select the "Timeout" or "Off Review" button in the section for the appropriate team.
 * When the jam timer blows the rolling whistle to end the timeout, don't press any buttons, just get ready for the next jam.  If you have not already run through the "Lineup" checklist, do so now.
 
-   *from version 3.9.3-alpha:* *optional* If you want to display the lineup clock after the timeout, press the "Stop Jam/TO" button at the rolling whistle.
+   *From 3.9.3-alpha:* *optional* If you want to display the lineup clock after the timeout, press the "Stop Jam/TO" button at the rolling whistle.
 * When the jam timer starts the jam, press the "Start Jam" button to resume the clocks.
 
 ### End of a Period / Game
@@ -88,10 +88,10 @@ This is a description of all the keys on the main operator panel, moving from to
 * **Un-Start Jam** - Press this if you accidentally start the jam early - it puts the scoreboard where it would have been if you hadn't pressed the button.  (In other words, if you press the "Start Jam" button with 10 seconds on the lineup clock, and then press "Un-Start" jam 3 seconds later, the lineup clock will display 13 seconds, not jump back to 10.)
 * **Stop Jam** - Ends the jam.  Try to synchronize this with the *fourth* whistle by the lead jam ref. You do not need to press this if the jam timer ends the jam after two minutes - the jam will automatically end and the lineup clock will start.
 
-   *From 3.9.3-alpha* the "Stop Jam" button has been renamed "Stop Jam/TO".
+   *From 3.9.3-alpha:* the "Stop Jam" button has been renamed "Stop Jam/TO".
 * **Un-Stop Jam** - Press this if you accidentally stop the jam early.  This button returns the scoreboard to the state it would have been in if you hadn't pressed the button.  It is your best friend in noisy venues, or with penalty heavy games.
 
-   *From 3.9.3-alpha* the "Un-Stop Jam" button has been renamed "Un-Stop Jam/TO".
+   *From 3.9.3-alpha:* the "Un-Stop Jam" button has been renamed "Un-Stop Jam/TO".
 * **Timeout** - Calls a timeout.  Try to synchronize it with the timeout whistle.  If the refs call a timeout without blowing a whistle, use your best judgement, and check in with the jam timer to fix the period clock. Then yell at the refs later.
 * **Un-Timeout** - Press this if you press the timeout button by mistake.
 
@@ -132,7 +132,7 @@ Each team has a set of controls and displays for that team.  They are identical 
 
 There are five individual clocks - Period, Jam, Lineup, Timeout, and Intermission.  In most circumstances, you will not manually adjust the controls for *any* of these clocks.  The one exception is the period clock during timeouts, which you will adjust as directed by the jam timer. As the controls are the same for each clock, they will be described here once only, from top to bottom.
 
-   *From 3.9.3-alpha* the "Start", "Stop", "Set", and "Reset Time" buttons are only available in the popup.
+   *From 3.9.3-alpha:* the "Start", "Stop", "Set", and "Reset Time" buttons are only available in the popup.
 
 * **&lt;Clock Name>** - Self explanatory
 * **-1 / &lt;counter> / +1** - The -/+ 1 keys cecrement and increment the number for the selected item, while clicking the number allows you to edit it directly. The period and jam numbers have their usual meanings.  Note that the jam number displayed between jams is the number for the *previous* jam.  The numbers for timeout and lineup are essentially meaningless. The Intermission number indicates the following states when the intermission clock is running:
