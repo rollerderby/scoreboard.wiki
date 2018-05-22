@@ -10,6 +10,7 @@ While this site provides documentation on how to set up and use the software, sc
   * Instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard.
 * **[[Quick Start Guide to Operating the Scoreboard]]**
   * Basic information for how to start a game as well as running the clock and changing the score.
+* **[[Using the Scoreboard on a Network]]**
 * **Main Operator Control Panel**
   * **[[Team/Time (Scoreboard Operation)]]**
     * Work flow for a game using the full feature set of the scoreboard.  Descriptions of all the operator controls.
