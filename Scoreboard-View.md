@@ -29,19 +29,21 @@ Details on customizing each type of screen are below.
 
 ### Image
 
-This option allows you to select a static image.  CRG comes preloaded with an image of an American flag, but you can add whatever images you like to the list.  To add images, start from the directory where you launched the scoreboard, and navigate to /html/images/fullscreen. In the same directory with the American flag image, drop whatever other images you would like to display.
+This option allows you to select a static image.  CRG comes preloaded with an image of an American flag, but you can add whatever images you like to the list.  To add images, start from the directory where you launched the scoreboard, and navigate to `html/images/fullscreen/`. In the same directory with the American flag image, drop whatever other images you would like to display.
 
-Once you have your image in the correct directory, select the file from the "Image View" dropdown.  
+Once you have your image in the correct directory, select the file from the "Image View" dropdown.
+
+If you are comfortable with editing CSS files, you can also change the background of the scoreboard manually. See [[Customizing the Scoreboard View Manually]].
 
 ### Video
 
-This option allows you to select a video, which will be automatically looped.  CRG comes preloaded with a video of an American flag.  To add videos, start from the directory where you launched the scoreboard, and navigate to /html/videos/fullscreen.  Be sure to test whether your video displays properly well ahead of time.
+This option allows you to select a video, which will be automatically looped.  CRG comes preloaded with a video of an American flag.  To add videos, start from the directory where you launched the scoreboard, and navigate to `html/images/fullscreen/`.  Be sure to test whether your video displays properly well ahead of time.
 
 Once you have your video in the correct directory, select the file from the "Video View" dropdown.
 
 ### Custom Page
 
-You may write your own custom HTML pages for display on the scoreboard.  Instructions on how to do so are beyond the scope of this guide. Starting from the directory where you launched the scoreboard, they should be placed in /html/customhtml/fullscreen.
+You may write your own custom HTML pages for display on the scoreboard.  Instructions on how to do so are beyond the scope of this guide. Starting from the directory where you launched the scoreboard, they should be placed in `html/customhtml/fullscreen/`.
 
 Once you have your page in the correct directory, select the file from the "Custom Page" dropdown.
 
