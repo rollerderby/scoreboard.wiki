@@ -7,7 +7,7 @@ These instructions are intended to get you up and running as fast as possible wi
 * The Main Scoreboard page is on the second display, and the Main Operator Control Panel is on the primary display.
 * The operator is logged in to the control panel.
 
-For instructions on how to accomplish the above, see [[Installing the Scoreboard Software]].
+For instructions on how to accomplish this, see [[Installing the Scoreboard Software]].
 
 ## Initial Setup
 
