@@ -132,6 +132,36 @@ Team includes both the team itself, and also the skaters and other related infor
 }
 ```
 
+## ScoreBoard.Settings
+
+Various settings of the scoreboard, largely from the View tab of the Operator controls. These will vary over time as internals change.
+
+```
+{
+  "state": {
+    "ScoreBoard.Setting(ScoreBoard.Preview_BackgroundStyle)": "",
+    "ScoreBoard.Setting(ScoreBoard.View_BoxStyle)": "box_flat",
+    "ScoreBoard.Setting(ScoreBoard.View_HideJamTotals)": "false",
+    "ScoreBoard.Setting(ScoreBoard.View_Video)": "/videos/fullscreen/American Flag.webm",
+    "ScoreBoard.Setting(ScoreBoard.Preview_SidePadding)": "0",
+    "ScoreBoard.Setting(ScoreBoard.Preview_HideJamTotals)": "false",
+    "ScoreBoard.Setting(ScoreBoard.Preview_BoxStyle)": "box_flat",
+    "ScoreBoard.Setting(ScoreBoard.View_CurrentView)": "scoreboard",
+    "ScoreBoard.Setting(ScoreBoard.View_BackgroundStyle)": "",
+    "ScoreBoard.Setting(ScoreBoard.View_Image)": "/images/fullscreen/American Flag.jpg",
+    "ScoreBoard.Setting(ScoreBoard.View_SidePadding)": "0",
+    "ScoreBoard.Setting(ScoreBoard.Preview_Image)": "/images/fullscreen/American Flag.jpg",
+    "ScoreBoard.Setting(ScoreBoard.View_SwapTeams)": "false",
+    "ScoreBoard.Setting(ScoreBoard.Preview_SwapTeams)": "false",
+    "ScoreBoard.Setting(ScoreBoard.View_CustomHtml)": "/customhtml/fullscreen/example.html",
+    "ScoreBoard.Setting(ScoreBoard.Intermission.Intermission)": "Intermission",
+    "ScoreBoard.Setting(ScoreBoard.Preview_Video)": "/videos/fullscreen/American Flag.webm",
+    "ScoreBoard.Setting(ScoreBoard.Preview_CustomHtml)": "/customhtml/fullscreen/example.html"
+
+  }
+}
+```
+
 ## Custom
 
 See https:// github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
