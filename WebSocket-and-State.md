@@ -51,9 +51,16 @@ Set allows the browser to store state. This is used in the overlays to remember 
 
 The `key` must start with `Custom.`, and values can be any string. `null` is also valid, which will delete the given key. If a WS client was registered for `Custom.Overlay.Mode`, it would be informed about the above value.
 
-# Events
+# State
+
+State entries are all dotted strings, sometimes with parameters 
+
+## Scoreboard
+
+Almost everything of interest is 
 
 
 ## Custom
 
-See 
+See https://github.com/rollerderby/scoreboard/wiki/WebSocket-Events#set
+
