@@ -163,5 +163,5 @@ Various settings of the scoreboard, largely from the View tab of the Operator co
 
 ## Custom
 
-See https:// github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
+See https://github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
 
