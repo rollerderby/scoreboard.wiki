@@ -58,16 +58,16 @@ The `key` must start with `Custom.`, and values can be any string. `null` is als
 
 State entries are all dotted strings, sometimes with parameters. `Scoreboard.Clock(Jam)` would cover just the jam clock, whereas `Scoreboard.Clock` covers all clocks.
 
-## Scoreboard
+## ScoreBoard
 
-Almost everything of interest is under `Scoreboard`.
+Almost everything of interest is under `ScoreBoard`.
 
-### Scoreboard.Clock(Name)
+### ScoreBoard.Clock(Name)
 
 The clocks including their number (e.g. it is jam 5) and time.
 
 ```
-{"stateID":400,"state": 
+{"state": 
   {
     "ScoreBoard.Clock(Jam).Time":120000,
     "ScoreBoard.Clock(Jam).MaximumNumber":999,
@@ -82,8 +82,57 @@ The clocks including their number (e.g. it is jam 5) and time.
   }
 }
 ```
+## ScoreBoard.Team
+
+Team includes both the team itself, and also the skaters and other related information.
+
+```
+{
+  "stateID": 400,
+  "state": {
+    # Team name and details.
+    "ScoreBoard.Team(2).Name": "White",
+    "ScoreBoard.Team(2).Logo": "",
+
+    # Are the various positions in the box?
+    # Jammer is the jammer at the start of the jam.
+    "ScoreBoard.Team(2).Position(Jammer).PenaltyBox": false,
+    "ScoreBoard.Team(2).Position(Pivot).PenaltyBox": false
+    "ScoreBoard.Team(2).Position(Blocker1).PenaltyBox": false,
+    "ScoreBoard.Team(2).Position(Blocker2).PenaltyBox": false,
+    "ScoreBoard.Team(2).Position(Blocker3).PenaltyBox": false,
+
+    # How many TO/ORs the team has remaining.
+    "ScoreBoard.Team(2).Timeouts": 3,
+    "ScoreBoard.Team(2).OfficialReviews": 1,
+    "ScoreBoard.Team(2).RetainedOfficialReview": false,
+    # Are we currently in a timeout for this team?
+    "ScoreBoard.Team(2).InTimeout": false,
+    "ScoreBoard.Team(2).InOfficialReview": false,
+
+
+    "ScoreBoard.Team(2).Score": 0,        # Total score
+    "ScoreBoard.Team(2).LastScore": 0,    # Score at the end of the last jam
+    "ScoreBoard.Team(2).LeadJammer": "NoLead",   # NoLead/Lead/LostLead
+    "ScoreBoard.Team(2).JamScore": 0,      # Score for this jam
+    "ScoreBoard.Team(2).StarPass": false,  # Has there been a star pass?
+
+    # A skater who is currently not skating.
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Name": "",
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Number": "45",
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Flags": "",
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Position": "Bench",
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).PenaltyBox": false,
+    # Penalty for this skater.
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Id": "0f8317f2-108d-445b-8d85-f4243ae7c437",
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Period": 1,
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Jam": 1,
+    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Code": "F",
+  }
+}
+```
 
 ## Custom
 
-See https://github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
+See https:// github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
 
