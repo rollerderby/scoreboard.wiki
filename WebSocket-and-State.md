@@ -88,7 +88,6 @@ Team includes both the team itself, and also the skaters and other related infor
 
 ```
 {
-  "stateID": 400,
   "state": {
     # Team name and details.
     "ScoreBoard.Team(2).Name": "White",
