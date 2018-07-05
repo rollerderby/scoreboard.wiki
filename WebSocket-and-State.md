@@ -1,4 +1,4 @@
-CRG exposes WebSocket endpoint at ws://localhost:8000/WS/, which is used by screens such as penalty tracking and the overlays. This page documents it.
+CRG exposes WebSocket endpoint at ws://localhost:8000/WS/, which is used by screens such as penalty tracking and the overlays to gain access to and change CRG state. This page documents it.
 
 # Actions
 
@@ -9,7 +9,10 @@ Actions are send by the browser, and look like `{"action": "Action Name", ...}`.
 The register action specifies state that the client is interested in knowing and getting updates on. These are provided as paths, which represent subtrees of events. For example:
 
 ```
-{"action":"Register","paths":["ScoreBoard.Team(1).Skater","ScoreBoard.Team(2).Skater",""ScoreBoard.Clock(Jam).Number"]}
+{
+  "action":"Register",
+  "paths":["ScoreBoard.Team(1).Skater","ScoreBoard.Team(2).Skater",""ScoreBoard.Clock(Jam).Number"]
+}
 ```
 
 would register the skaters on both teams and the jam number.
@@ -53,14 +56,34 @@ The `key` must start with `Custom.`, and values can be any string. `null` is als
 
 # State
 
-State entries are all dotted strings, sometimes with parameters 
+State entries are all dotted strings, sometimes with parameters. `Scoreboard.Clock(Jam)` would cover just the jam clock, whereas `Scoreboard.Clock` covers all clocks.
 
 ## Scoreboard
 
-Almost everything of interest is 
+Almost everything of interest is under `Scoreboard`.
 
+### Scoreboard.Clock(Name)
+
+The clocks including their number (e.g. it is jam 5) and time.
+
+```
+{"stateID":400,"state": 
+  {
+    "ScoreBoard.Clock(Jam).Time":120000,
+    "ScoreBoard.Clock(Jam).MaximumNumber":999,
+    "ScoreBoard.Clock(Jam).Name":"Jam",
+    "ScoreBoard.Clock(Jam).Direction":true,
+    "ScoreBoard.Clock(Jam).InvertedTime":0,
+    "ScoreBoard.Clock(Jam).Number":1,
+    "ScoreBoard.Clock(Jam).MaximumTime":120000,
+    "ScoreBoard.Clock(Jam).MinimumTime":0,
+    "ScoreBoard.Clock(Jam).MinimumNumber":1,
+    "ScoreBoard.Clock(Jam).Running":false
+  }
+}
+```
 
 ## Custom
 
-See https://github.com/rollerderby/scoreboard/wiki/WebSocket-Events#set
+See https://github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
 
