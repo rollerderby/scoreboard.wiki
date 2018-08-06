@@ -2,8 +2,8 @@ When the scoreboard background script is launched on a machine, that machine ser
 
 * Remotely control the scoreboard using the full control panel or a version scaled down for mobile devices
 * Pick jammers and pivots as the Scoreboard Assistant
-* Track penalties (introduced in 3.9.0, releases 3.9.2 and above include 2018 penalty codes)
-* Display a read-only penalty whiteboard (release 3.9.2 and above)
+* Track penalties (introduced in 3.9.1, releases 3.9.2 and above include 2018 penalty codes)
+* Display a read-only penalty whiteboard (releases 3.9.2 and above)
 * Serve up a video overlay that can be used for online broadcasts
 
 Ideally, if you are using the scoreboard to do any the above, using your own router to serve up a private network (as opposed to using the venue's network) tends to improve performance due to reduced network congestion. Using Ethernet connections instead of wireless ones can also help reduce delays. Make sure that the network is password-protected so that fans/skaters/etc. aren't able to connect to the network and tamper with the scoreboard.
