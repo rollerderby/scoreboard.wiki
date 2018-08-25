@@ -60,7 +60,24 @@ State entries are all dotted strings, sometimes with parameters. `Scoreboard.Clo
 
 ## ScoreBoard
 
-Almost everything of interest is under `ScoreBoard`.
+Almost everything of interest is under `ScoreBoard`. There a few top level ScoreBoard settings:
+
+{"state": 
+  {
+    "ScoreBoard.InOvertime": false,
+    "ScoreBoard.InPeriod": false,
+    "ScoreBoard.OfficialReview": false,
+    //  Is the score final?
+    "ScoreBoard.OfficialScore": false,
+
+    // Empty string, 1, 2 or O (for Official - i.e. official timeout.)
+    "ScoreBoard.TimeoutOwner": "",
+
+    // Which ruleset is in use.
+    "ScoreBoard.Ruleset": "00000000-0000-0000-0000-000000000000",
+
+  }
+}
 
 ### ScoreBoard.Clock(Name)
 
