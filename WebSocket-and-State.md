@@ -180,6 +180,54 @@ Various settings of the scoreboard, largely from the View tab of the Operator co
 }
 ```
 
+
+## ScoreBoard.Stats
+
+These are per jam stats, which are updated both during and after a jam as appropriate.
+
+```
+{
+  "state" : {
+    // This jam lasted about 39 seconds.
+    "ScoreBoard.Stats.Period(1).Jam(1).JamClockElapsedEnd" : 39200,
+    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockElapsedEnd" : 39200,
+    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockElapsedStart" : 0,
+    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockWalltimeEnd" : 1535219111641,
+    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockWalltimeStart" : 1535219072449,
+
+    // Team 1 scored no points, didn't get lead, had a star pass, and the 
+    // skater who started as the pivot ended the jam in the box.
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).JamScore" : 0,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).LeadJammer" : "NoLead",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).OfficialReviews" : 1,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(4371296a-9d43-48fe-86a0-9437071ccbcc).Id" : "4371296a-9d43-48fe-86a0-9437071ccbcc",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(4371296a-9d43-48fe-86a0-9437071ccbcc).PenaltyBox" : false,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(4371296a-9d43-48fe-86a0-9437071ccbcc).Position" : "Jammer",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(f9d3bd1a-675f-48f4-bbc8-3884ba276e9f).Id" : "f9d3bd1a-675f-48f4-bbc8-3884ba276e9f",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(f9d3bd1a-675f-48f4-bbc8-3884ba276e9f).PenaltyBox" : true,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(f9d3bd1a-675f-48f4-bbc8-3884ba276e9f).Position" : "Pivot",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).StarPass" : true,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Timeouts" : 3,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).TotalScore" : 0,
+
+    // Team 2 scored 9 points and got lead.
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).JamScore" : 9,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).LeadJammer" : "Lead",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).OfficialReviews" : 1,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(16487d8b-be89-4c07-9645-44aea696b89b).Id" : "16487d8b-be89-4c07-9645-44aea696b89b",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(16487d8b-be89-4c07-9645-44aea696b89b).PenaltyBox" : false,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(16487d8b-be89-4c07-9645-44aea696b89b).Position" : "Jammer",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(5b524621-d04d-4892-9e45-09722125c707).Id" : "5b524621-d04d-4892-9e45-09722125c707",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(5b524621-d04d-4892-9e45-09722125c707).PenaltyBox" : false,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(5b524621-d04d-4892-9e45-09722125c707).Position" : "Pivot",
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).StarPass" : false,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Timeouts" : 3,
+    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).TotalScore" : 9
+  }
+}
+```
+
+
 ## Custom
 
 See https://github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
