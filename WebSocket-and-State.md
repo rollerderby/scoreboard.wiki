@@ -101,6 +101,23 @@ The clocks including their number (e.g. it is jam 5) and time.
   }
 }
 ```
+
+
+## ScoreBoard.PenaltyCode
+
+The loaded penalty codes.
+
+```
+{
+  "state" : {
+    "ScoreBoard.PenaltyCode.?" : "Unknown",
+    "ScoreBoard.PenaltyCode.A" : "High Block",
+    "ScoreBoard.PenaltyCode.B" : "Back Block",
+    "ScoreBoard.PenaltyCode.C" : "Illegal Contact,Illegal Assist,OOP Block,Early/Late Hit"
+  }
+}
+```
+
 ## ScoreBoard.Team
 
 Team includes both the team itself, and also the skaters and other related information.
