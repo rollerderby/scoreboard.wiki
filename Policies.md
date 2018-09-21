@@ -1,3 +1,5 @@
+**Note:** As of version 3.9.5 Policies have been removed and the respective settings have been moved to the ruleset.
+
 Policies are certain behaviors of the scoreboard which can be customized.  In almost all cases, the default values are to be preferred, but there may be situations where some of these would need to be adjusted.  If you are using other means of accessing the scoreboard information (video overlay, mobile operator controls, etc.) it is recommended to test the effect of altering a policy ahead of time.
 
 **Clock Sync** - (Default - enabled) Forces all clocks to change in synch.  This provides a smoother appearance but possibly less accurate timekeeping.  Since the maximum error is only half a second, forced synchronization is usually to be desired, as it provides a less confusing experience for the audience and participants.
