@@ -49,10 +49,12 @@ If the code is null then the given penalty is deleted. This requires either that
 Set allows the browser to store state. This is used in the overlays to remember which client-side options were set. For example:
 
 ```
-{"action":"Set","key":"Custom.Overlay.Mode","value":"green"}
+{"action":"Set","key":"ScoreBoard.FrontendSettings.Custom.Overlay.Mode","value":"green"}
 ```
 
-The `key` must start with `Custom.`, and values can be any string. `null` is also valid, which will delete the given key. If a WS client was registered for `Custom.Overlay.Mode`, it would be informed about the above value.
+The `key` must start with `ScoreBoard.FrontendSettings.`, and values can be any string. `null` is also valid, which will delete the given key. If a WS client was registered for `ScoreBoard.FrontendSettings.Custom.Overlay.Mode`, it would be informed about the above value.
+
+The `ScoreBoard.FrontendSettings.Custom` prefix is for 3rd party use, by code that isn't part of the core scoreboard such as custom screens.
 
 # State
 
@@ -245,7 +247,7 @@ These are per jam stats, which are updated both during and after a jam as approp
 ```
 
 
-## Custom
+## ScoreBoard.FrontendSettings
 
 See https://github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
 
