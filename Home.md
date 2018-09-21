@@ -17,10 +17,8 @@ While this site provides documentation on how to set up and use the software, sc
     * Work flow for a game using the full feature set of the scoreboard.  Descriptions of all the operator controls.
   * **[[Configuring Hotkeys]]**
     * How to configure shortcut keys.
-  * **[[Policies]]**
-    * Adjusting the scoreboard behavior.
   * **[[ScoreBoard View]]**
-    * Displaying non-scoreboard information from CRG.
+    * Adjusting display settings or displaying non-scoreboard information from CRG.
   * **[[Entering Teams]]**
     * Storing team information in the scoreboard.
   * **[[Save/Load]]**
