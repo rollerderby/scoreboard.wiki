@@ -1,6 +1,6 @@
-### This page is currently work in progress as CRG 4 is still in development
-
 The biggest change in CRG 4 is that CRG now collects all the data needed for a WFTDA statsbook. This necessitated a few changes to existing workflows and added a bunch of new interfaces. This page will give an overview of these changes and link to additional resources, where necessary.
+
+Any usage questions are best posted on the [Derby Scoreboard](https://www.facebook.com/groups/derbyscoreboard/) FaceBook group. There is also a [set of training videos](https://www.youtube.com/playlist?list=PLWi76Bd9Lfof46zUSEdZY7vrsF7WA6NxK) that can help you get started with this version.
 
 # Screen organization
 
@@ -18,7 +18,7 @@ The biggest change in CRG 4 is that CRG now collects all the data needed for a W
 ## Scoreboard Operator
 ![SBO_new](https://user-images.githubusercontent.com/34135287/68148245-dc8ea500-ff3b-11e9-980f-149669c5e1e4.png)
 ### Clock Controls
-* The Start Jam, Stop Jam, and Timeout buttons now have dynamic labels that indicate what they will start/stop if pressed right now. (The label will read "--" when a button is not currently active.
+* The Start Jam, Stop Jam, and Timeout buttons now have dynamic labels that indicate what they will start/stop if pressed right now. (The label will read "---" when a button is not currently active.
 * The Undo buttons have been merged into a single button that also has a dynamic label.
   * If the "Enable Replace on Undo" option a the top of the tab is enabled, pressing Undo will allow you to replace the undone button press with a different button press. The scoreboard will then set the clocks as if that button had been pressed a the time of the replaced button press. This can be useful if a Jam start is turned into a timeout call or if the game went right into a timeout after a jam and the SBO didn't realize until after the button was pressed.
 ![Replace](https://user-images.githubusercontent.com/34135287/68149600-6e97ad00-ff3e-11e9-9653-1e24fe1744dd.png)
@@ -59,7 +59,7 @@ At the bottom of the operator screen you will find the score sheets for either t
 ## Penalty Tracker
 ![PT](https://user-images.githubusercontent.com/34135287/68148661-b9182a00-ff3c-11e9-930b-a7443cd9ba45.png)
 * You can now add a penalty by tapping on the skater's number as well as by tapping on an empty cell.
-* The numbers of skaters in the current lineup are highlighted in green, with different shades of green indicating Jammer, Pivot, and Blockers.
+* The numbers of the skaters in the current lineup are highlighted in green, with different shades of green indicating Jammer, Pivot, and Blockers.
 * Penalties that have not yet been served are highlighted in bright blue, Penalties for which the Skater is in the box right now are highlighted in green.
 * When entering a Penalty that has already been fully served, you can mark it as such in the enter/edit popup.
 ![PT_popup](https://user-images.githubusercontent.com/34135287/68148369-2aa3a880-ff3c-11e9-9fcd-9d93419d65e4.png)
@@ -96,7 +96,6 @@ The PLT screen combines the elements of the LT screen and of the respective team
 # Post Game
 * On the "Game Data" subtab of the Up/Download tab/screen you can download the game data for all games recorded on this instance of CRG (and not deleted subsequently).
   * Files ending in P1.json contain data from the first period only, files ending in P2 contain both (or the first two) periods. Accordingly for higher numbers, if you had games with more periods.
-  * There is currently a bug that causes changes to game data that are made after the score is declared final to not be written to the games data file. To work around this, you can briefly unset the final score flag once all sheeets are finalized.
-  * The json files can be converted into a WFTDA statsbook using Adam Smasher's "CRG to Statsbook" tool, which you can download from https://github.com/AdamSmasherDerby/CRG-To-Statsbook/releases
+  * The json files can be converted into a WFTDA statsbook using Adam Smasher's [CRG to Statsbook](https://github.com/AdamSmasherDerby/CRG-To-Statsbook/releases) tool.
 * Alternatively, CRG provides a "Copy to Statsbook" screen, which contains just those parts of each sheet that have to be entered into the statsbook.
   * Note that the Statsbook contains a lot of formulas and is very fragile when pasting data in the wrong way. Use this screen at your own risk.
