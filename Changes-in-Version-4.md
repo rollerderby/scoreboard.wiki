@@ -97,5 +97,6 @@ The PLT screen combines the elements of the LT screen and of the respective team
 * On the "Game Data" subtab of the Up/Download tab/screen you can download the game data for all games recorded on this instance of CRG (and not deleted subsequently).
   * Files ending in P1.json contain data from the first period only, files ending in P2 contain both (or the first two) periods. Accordingly for higher numbers, if you had games with more periods.
   * The json files can be converted into a WFTDA statsbook using Adam Smasher's [CRG to Statsbook](https://github.com/AdamSmasherDerby/CRG-To-Statsbook/releases) tool.
+  * Be aware that the final period's file will by updated with changes to game data up until the next Start New Game.
 * Alternatively, CRG provides a "Copy to Statsbook" screen, which contains just those parts of each sheet that have to be entered into the statsbook.
   * Note that the Statsbook contains a lot of formulas and is very fragile when pasting data in the wrong way. Use this screen at your own risk.
