@@ -1,3 +1,11 @@
+***
+***
+
+## **Most of the info on this wiki still refers to version 3.x of CRG. If you are looking for infos on CRG 4 head to [[Changes in Version 4]]**
+
+***
+***
+
 This wiki is the primary documentation for the Carolina Roller Derby Scoreboard, a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
 
 In addition to the wiki topics, the [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and developers.
