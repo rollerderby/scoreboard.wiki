@@ -48,8 +48,10 @@ At the bottom of the operator screen you will find the score sheets for either t
 * Clicking a Jammer number field opens a popup in which you can change the skater. (In an SP row this will edit the original Pivot.)
 * Clicking on the Lead/Lost/Call/Inj-boxes allows you to mark/unmark them. This will not influence other marks (except for the Inj-boxes on both teams being linked), allowing you to correctly enter unusual events like simultaneous Jammer and Injury calloffs.
 * Clicking the scoring trip or NI boxes allows you to edit the corresponding trip (NI corresponds to the initial trip or first trip of an overtime jam):
-![SK_popup](https://user-images.githubusercontent.com/34135287/68148336-12338e00-ff3c-11e9-91c9-0f85c633a487.png)
-  * In order to change the points for a scoring trip, click on the trip, change the points and close the window.
+
+    ![SK_popup](https://user-images.githubusercontent.com/34135287/68148336-12338e00-ff3c-11e9-91c9-0f85c633a487.png)
+
+  * In order to change the points for a scoring trip, click on the trip, change the points and close the window. Note that you can enter an arbitrarily large number of points. (This may be useful if you want to set a specific score.)
   * In order to remove a trip, click on it and click remove.
   * in order to insert a trip at the end, click at the corresponding empty box, enter points and close the window.
   * In order to insert a trip in the middle or at the beginning (e.g. if you forgot to mark the end of the initial trip at the time), click at the place where the new trip should be, click "Insert Before" and close the window. (Note that the popup will not switch to the new trip. In order to enter points for the new trip, you have to close it and edit the new trip separately.)
