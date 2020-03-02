@@ -1,3 +1,7 @@
+This page has been updated for CRG 4.
+
+***
+
 These are instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard. If you have already done this, see [[Quick Start Guide to Operating the Scoreboard]].
 
 ## Hardware Requirements
@@ -38,9 +42,9 @@ Once Chrome and Java are installed, use your file manager to navigate to the sco
 
 * Windows users: Run scoreboard-Windows.exe to start the script.
 
-* Apple users: Run scoreboard-Mac.app to start the script. If you are unable to start it, you may have to download and run the [startscoreboard-mac.zip package](https://drive.google.com/file/d/0B2fZmT3bqA9oS25KNHphZjFFcWs/view?fref=gc&dti=480408282040949) to get the scoreboard started.
+* Apple users: Run scoreboard.sh to start the script. (If clicking doesn't work, try pressing command+i (or right click on the file and select "Get info"). In the new info dialog in section "open with" select Terminal.app. (If it's not listed, choose other and navigate to /Applications/Utilities/Terminal.app.)
 
-* Linux users: Run scoreboard-Linux.sh to start the script. If you are unable to start it, you may have to allow script files to be executable as programs.
+* Linux users: Run scoreboard.sh to start the script. If you are unable to start it, you may have to allow script files to be executable as programs.
 
 Once it starts successfully, the scoreboard script will open a new window and display a series of status messages. You must keep this script running in order for the scoreboard to function, so do not close the window. You may minimize the window without effect.
 
