@@ -3,6 +3,7 @@
 
 ## **Most of the info on this wiki still refers to version 3.x of CRG. If you are looking for infos on CRG 4 head to [[Changes in Version 4]]**
 
+Pages that have been updated for Version 4 have a note at the beginning of the page.
 ***
 ***
 
