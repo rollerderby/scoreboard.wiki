@@ -97,9 +97,9 @@ The WS.Register command takes two arguments.  The first is the channel or channe
 
 "v" is the value that the channel has changed to. In this case, the period clock value.
 
-So all the code inside the curly brackets will execute any time one of the monitored channels changes. What are we DOING with this information? In this case, we are changing a value on our web page!  $("#clock) is a selector in the jQuery add-on to javascript.  It means to do SOMETHING to every single element in the page with the id "clock". (Of which there better be only one.) It can also be used to search for GROUPS of items and change them all at once, but we're not going to do that here.
+So all the code inside the curly brackets will execute any time one of the monitored channels changes. What are we DOING with this information? In this case, we are changing a value on our web page!  $("#clock") is a selector in the jQuery add-on to javascript.  It means to do SOMETHING to every single element in the page with the id "clock". (There should be only one.) It can also be used to search for GROUPS of items and change them all at once, but we're not going to do that here.
 
-The aspect of "clock" we want to change is the value of the html contained within it, so we use the statement $("#clock).html(v) to change the value of the clock to v, which is the period time. Start your scoreboard program running, open the operator console and start the jam, then open "example.html" in your web browser.  You should see a rapidly changing number that makes _no sense at all!_
+The aspect of "clock" we want to change is the value of the html contained within it, so we use the statement $("#clock").html(v) to change the value of the clock to v, which is the period time. Start your scoreboard program running, open the operator console and start the jam, then open "example.html" in your web browser.  You should see a rapidly changing number that makes _no sense at all!_
 
 Oh right - the scoreboard stores the clock value in milliseconds.  Try this:
 
@@ -114,6 +114,8 @@ That little bit of extra code should convert the time value to something human b
 
 In order to use our screen to CHANGE something, we need a control of some sort.  How about a button?  Everyone likes buttons!
 
+Let's add a button that will start a new jam, and another one which will call a timeout.  That way, we'll be able to see the effect on the period clock. 
+
 ### example.html
 ```HTML
 <body>
@@ -123,7 +125,7 @@ In order to use our screen to CHANGE something, we need a control of some sort. 
 </body>
 ```
 
-Let's add a button that will start a new jam, and another one which will call a timeout.  That way, we'll be able to see the effect on the period clock.  Right now, these buttons don't DO anything, because we haven't attached any code to them.
+Right now, these buttons don't DO anything, because we haven't attached any code to them.
 
 ### example.js
 ```javascript
