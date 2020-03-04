@@ -1,8 +1,13 @@
+This page has been updated for Version 4
+***
+
 # Configuring Hotkeys
 
 CRG Scoreboard allows to you assign keys to commands in the main operator screen.  For example, you
 can assign the "g" key to start the jam, or "f" to add one point to the team on the left.  Any button
 visible on the main operator screen can be assigned a hotkey.
+
+Jammer and Pivot selection buttons can also be assigned hotkeys. These will be remembered, if the same stored team is assigned to the same side of the scoreboard later on.
 
 Each operator can set their own hotkeys, which will be retained on the local computer only.  Setting hotkeys
 on one server does NOT configure them on another, and a hard reset of the scoreboard will delete saved
@@ -50,21 +55,14 @@ To change configurations for a different operator:
 is not always possible for the scoreboard to override the default behavior.  Unexpected consequences can result
 when both the scoreboard and the OS attempt to react to a spacebar press.
 
-2. It is not a good idea to assign the number keys as hotkeys; it is likely those will be needed to enter
-actual numbers at some point.
+2. Hotkeys are case sensitive - "a" and "A" are different hotkeys, and may be assigned to different action.
+One common use for this feature is to assign lower case keys to "Score +1" and "Trip +1" and the corresponding upper case keys to the inverse actions "Score -1" and "Trip -1".
 
-3. Likewise, the colon key (:) should probably not be assigned as a hotkey for the same reason.
-
-4. Hotkeys are case sensitive - "a" and "A" are different hotkeys, and may be assigned to different action.
-One common use for this feature is to assign lower case keys to timing commands like "Start Jam" and the upper case
-of the same keys to the corresponding "Undo" commands. (For example, if "a" is assigned to "Start Jam", "A" would
-be assigned to "Unstart Jam.")
-
-4. In normal operation, the intended method of starting and stoping the clock is *always* to use
+3. In normal operation, the intended method of starting and stoping the clock is *always* to use
 the commands at the top of the screen: "Start Jam," "Stop Jam," and "Timeout."  While the clocks can be manually
 started and stopped using the keys at the bottom of the screen, this should only be used in special cases,
 and with careful testing ahead of time.  It is not guaranteed that using the bottom keys to control the clocks
 will work properly in all cases and in all views.
 
-5. In a situation with multiple operators using the same computer, *always* log out and log back in as a different
+4. In a situation with multiple operators using the same computer, *always* log out and log back in as a different
 user before changing hotkeys.  It is impolite and confusing to redefine the hotkeys for another operator.
