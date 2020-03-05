@@ -1,5 +1,3 @@
-This page has been updated for CRG 4.
-***
 When the scoreboard background script is launched on a machine, that machine serves up a website. If it is served up on a network, this website can be accessed by other computers, tablets, or mobile phones on that network to do the following:
 
 * Remotely control the scoreboard using the full control panel or a version scaled down for mobile devices
