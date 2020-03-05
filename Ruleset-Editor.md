@@ -1,6 +1,3 @@
-This page has been updated for Version 4
-***
-
 The Ruleset Editor allows you to set up a collection of rules to be used repeatedly.  For example - if you are having a tournament with 25 minute, 1 period games, you could define a ruleset with those values.  Then, instead of having to reset each value manually every time you start a new game during the tournament, you would simply select the ruleset from the drop down menu.
 
 CRG comes with one predefined ruleset: "WFTDA Sanctioned."  This ruleset is protected, and cannot be edited or deleted. Starting with CRG 4.1 there are some more predefined and protected rulesets.
