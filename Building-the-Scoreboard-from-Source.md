@@ -1,6 +1,3 @@
-This page has been updated for version 4
-***
-
 Packages you will need installed (on a Debian/Ubuntu system - there are probably similar names for other platforms) are:
 
 * default-jre
