@@ -1,6 +1,3 @@
-This page has been updated for Version 4
-***
-
 # Scoreboard Settings
 
 The "Scoreboard Settings" tab on the main operator screen is used to change the appearance of the scoreboard, and also to display videos and images without leaving CRG scoreboard.
