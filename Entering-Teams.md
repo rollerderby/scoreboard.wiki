@@ -1,6 +1,12 @@
 # Entering Teams
 
-In order to display jammer names or team logos on the scoreboard, or use the penalty tracking functionality, each team must be entered ahead of time.  This also allows for the storage of team data, such as colors and alternate names, for easy retrieval later.
+In order to display jammer names or team logos on the scoreboard, or use the stats tracking functionality, each team must be entered ahead of time.  This also allows for the storage of team data, such as colors and alternate names, for easy retrieval later.
+
+## Stored Teams vs. Current Teams
+
+CRG distinguishes between stored teams and current teams. There are exactly 2 current teams - named "Current Team 1" and "Current Team 2". Any other team listed on the teams page is a stored team. When you "Start New Game" you select two stored teams (or the same one twice) and they are copied into the current teams. Any changes to the stored team after this point do not affect the game in progress. On the other hand changes to the current teams affect the game in progress but do not affect the stored teams.
+
+## Adding a new team
 
 There are several steps to adding a new team:
 * Creating the team record (This is the only required step)
@@ -9,31 +15,34 @@ There are several steps to adding a new team:
 * Entering alternate names
 * Selecting team colors
 
-## Creating a Team Record
+### Creating a Team Record
 
-First, click the drop down menu at the upper right and verify that the team you are planning to enter is not already in the scoreboard.  If they already appear in the list, select them from the menu and edit their information directly.  (There may be valid reasons why you would want two versions of the same team in the scoreboard.  If that's what you want, go right ahead, just make sure to give the two versions different names.)
+First, click the drop down menu at the upper left and verify that the team you are planning to enter is not already in the scoreboard.  If they already appear in the list, select them from the menu and edit their information directly.  (There may be valid reasons why you would want two versions of the same team in the scoreboard.  If that's what you want, go right ahead, just make sure to give the two versions different names.)
 
-If the team is not already in the scoreboard, type a name for the team in the box at upper right and click "New Team."  _Do NOT_ immediately start editing data at this point... you won't be editing the team you just named!  Instead, go to the drop down menu at the upper left.  The name you just entered will now be in the list.  Select that name. _Now_ you can start editing!
+If the team is not already in the scoreboard, type a name for the team in the box at upper right and click "New Team."  
 
-## Entering a Team Roster
+### Entering a Team Roster
 
 * Make SURE the drop down at the upper left displays the name of the team you wish to edit!
-* To enter new skaters: In the blank boxes under "Skaters" enter the name and number of each skater.  If you like, you can also use the "Flag" dropdown to assign categories other than "Skater" such as "Captain" or "Alt."  These flags do not at present do anything, so it's probably not worth the effort. Once you've entered the data, either click "Add Skater" or just hit "Enter." (You can use "Tab" to jump from the "Name" to the "Number" field, and so never have to take your hands off the keyboard.)
-* If you made a small mistake, and wish to correct the name or number for a skater on the roster, just select the information and correct it.  If you made a BIG mistake and want to remove a skater entirely, click "Remove" next to their line. *Note:* If a game is already in progress, editing this list will _not_ change the information for the team loaded into the scoreboard - it will _only_ change the stored record which will be loaded next time. To correct information mid-game, edit the "Current Team 1" or "Current Team 2." (See below.)
 
-## Selecting a Team Logo
+1. If you have the roster in electronic format as a table with columns "Number" and "Name", e.g. in the IGRF part of a WFTDA statsbook, you can simply copy that table and paste it into the "Number" input field.
+
+2. To enter skaters manually: In the blank boxes under "Skaters" enter the name and number of each skater. Once you've entered the data, either click "Add Skater" or just hit "Enter." (You can use "Tab" to jump from the "Number" to the "Name" field, and so never have to take your hands off the keyboard.)
+
+* If there is a small mistake and you wish to correct the name or number for a skater on the roster, just select the information and correct it. If you want to remove a skater entirely, click "Remove" next to their line. (*Note*: You can also mark skaters as "Not Skating". See "Charter vs. Roster" below for details.)
+
+### Selecting a Team Logo
 
 * Make SURE the drop down at the upper left displays the name of the team you wish to select a logo for!
 * Starting from the directory where you launched the scoreboard, team logos should be placed in html/images/teamlogo subdirectory.  A warning: black images with a transparent background will look _weird_ on the scoreboard.
 * Once you have placed the files in the correct directory, just select the image from the dropdown list just to the right of the team name.
 * Carefully consider whether you wish to use team logos at all - if they are not easily recognizable from a distance, it may be better to leave them out entirely in favor of having the team name displayed larger.
 
-## Entering Alternate Names
+### Entering Alternate Names
 
 * Make SURE the drop down at the upper left displays the name of the team you wish to select alternate names for! (See a pattern here? This is a super common mistake.)
 * Click the "Alternate Names" button and a popup window will appear.
 * For each alternate name you wish to define, select the type from the drop down list, type the name, and then click "Add."  You may define separate names to be used:
-  * For the mobile operator controls
   * For the main operator controls
   * For the video overlay
   * For the main scoreboard
@@ -41,12 +50,11 @@ If the team is not already in the scoreboard, type a name for the team in the bo
 * If you don't know why you need a separate name for one of these use cases, you probably don't.
 * It is usually better for the main scoreboard name to be shorter, rather than longer.  It is much harder to read "North Texas Derby Revolution Fightin' Unicorns" from a distance than "Unicorns" or "North Texas."
 
-## Entering Team Colors
+### Entering Team Colors
 
 * Make SURE the drop down at the upper left displays the name of the team you wish to select colors for.  (Seriously, we mean it.)
 * Click the "Colors" button
 * There are several items for which you can define team colors:
-  * For the mobile operator controls
   * For the main operator controls
   * For the video overlay
   * For the main scoreboard
@@ -60,8 +68,11 @@ If the team is not already in the scoreboard, type a name for the team in the bo
 * Make _doubly_ sure the team you want to get rid of is selected in the dropdown menu at upper left.
 * Click the "Remove Team" button, and confirm that you wish to do this.
 
-## To Edit Team Information Mid-Game
+## Charter vs. Roster
 
-* Editing stored team information in the middle of a game will NOT change information already loaded into the scoreboard! The operator's list of jammers will not update, nor will the information on the penalty tracking or other screens.
-* If you do discover an error mid-game that needs to be corrected, select "Current Team 1" or "Current Team 2" from the dropdown at upper left.  These two teams are _special!_  They represent the information currently stored in the scoreboard.  As such, they will be erased and overwritten every time a new game is started!
-* If you need to fix something mid game, edit the appropriate "Current Team".  However, this information will _not_ be retained the next time a new game is started, so don't forget to update it on the original team record once you have time.
+Teams from the home league or any team at a tournament may skate several games with slightly different rosters. In this case you can enter the complete charter once and trim it down for individual games without having to delete the information for the skaters siting out. This can also be useful when teams are allowed to sub in alternates shortly before game start. You can do this on the stored team before "Start New Game" (e.g. as a GTO or Games data manager at a tournament) or on Current Team 1/2 after "Start New Game".
+
+* Make sure the drop down at the upper left displays the name of the team you wish to select the inactive skaters for.
+* For each skater that is not skating select "Not Skating" in the "Flags" dropdown.
+* Make sure that the Skaters that are skating are listed as "Skater" (or "Captain" or "Alt Captain" but not "Bench Alt Captain")
+* Use the number of skaters skating above the column for a plausibility check.
