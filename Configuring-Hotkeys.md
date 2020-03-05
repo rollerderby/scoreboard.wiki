@@ -1,6 +1,3 @@
-This page has been updated for Version 4
-***
-
 # Configuring Hotkeys
 
 CRG Scoreboard allows to you assign keys to commands in the main operator screen.  For example, you
