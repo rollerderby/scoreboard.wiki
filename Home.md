@@ -1,10 +1,7 @@
 ***
-***
+Most of the info on this wiki has been updated for version 4 of CRG. But if you are looking for a collection of all the changes on one page, head to [[Changes in Version 4]]
 
-## **Most of the info on this wiki still refers to version 3.x of CRG. If you are looking for infos on CRG 4 head to [[Changes in Version 4]]**
-
-Pages that have been updated for Version 4 have a note at the beginning of the page.
-***
+Pages that have not been updated for Version 4 should have a note at the beginning of the page.
 ***
 
 This wiki is the primary documentation for the Carolina Roller Derby Scoreboard, a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
@@ -36,6 +33,7 @@ While this site provides documentation on how to set up and use the software, sc
     * Saving or loading scoreboard information.
 * **[[Penalty Tracking]]**
 * **[[Lineup Tracking]]**
+* The **Penalty Lineup Tracking** interface combines the PT and LT inputs for one team on a single screen. See those pages for info how to operate it.
 * **[[Graphics]]**
   * Information on graphics for use with CRG, such as team logos and sponsor banners.
 * **[[Mobile Device Operator Controls]]**
