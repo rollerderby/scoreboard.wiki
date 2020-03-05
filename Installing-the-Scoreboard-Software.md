@@ -1,7 +1,3 @@
-This page has been updated for CRG 4.
-
-***
-
 These are instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard. If you have already done this, see [[Quick Start Guide to Operating the Scoreboard]].
 
 ## Hardware Requirements
