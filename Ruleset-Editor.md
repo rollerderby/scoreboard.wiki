@@ -11,7 +11,7 @@ To create a new ruleset, simply type a name for the ruleset in the "Name" box an
 
 ## Editing a Ruleset
 
-Make sure that the ruleset you wish to edit is displayed at the top right under the "Cancel/Update/Delete" buttons. Check the boxes next to each parameter you wish to alter from its default value.  Enter the new value, and then select "Update" at the top of the screen when you have made all of your changes. You can get som e more explanation what each value means by hovering over the value.
+Make sure that the ruleset you wish to edit is displayed at the top right under the "Cancel/Update/Delete" buttons. Check the boxes next to each parameter you wish to alter from its default value.  Enter the new value, and then select "Update" at the top of the screen when you have made all of your changes. You can get some more explanation what each value means by hovering over the value.
 
 If you wish to return a value to the default value from the parent ruleset, uncheck it and hit "Update" again.
 
