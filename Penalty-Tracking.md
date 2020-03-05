@@ -1,6 +1,3 @@
-This page has been updated for Version 4
-***
-
 For penalty tracking tablets with about 10" screen diagonal and a 1080 resolution generally work quite well.
 
 ## Basic procedure
