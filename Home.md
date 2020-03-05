@@ -26,19 +26,20 @@ While this site provides documentation on how to set up and use the software, sc
     * Work flow for a game using the full feature set of the scoreboard.  Descriptions of all the operator controls.
   * **[[Configuring Hotkeys]]**
     * How to configure shortcut keys.
-  * **[[ScoreBoard View]]**
+  * **[[Ruleset Editor]]**
+    * Settings that affect the internal behaviour of the socreboard.
+  * **[[ScoreBoard Settings]]**
     * Adjusting display settings or displaying non-scoreboard information from CRG.
   * **[[Entering Teams]]**
     * Storing team information in the scoreboard.
-  * **[[Save/Load]]**
+  * **[[Up / Download]]**
     * Saving or loading scoreboard information.
+* **[[Penalty Tracking]]**
+* **[[Lineup Tracking]]**
 * **[[Graphics]]**
   * Information on graphics for use with CRG, such as team logos and sponsor banners.
-* **[[Customizing the Scoreboard View Manually]]**
-* **[[Ruleset Editor]]**
 * **[[Mobile Device Operator Controls]]**
 * **[[Scoreboard Video Overlays]]**
-* **[[Penalty Tracking]]**
 * **[[External Links]]**
   * Links to other sites with information about CRG Scoreboard.
 * **[[Building the Scoreboard from Source]]**
