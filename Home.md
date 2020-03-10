@@ -6,7 +6,7 @@ Pages that have not been updated for Version 4 should have a note at the beginni
 
 This wiki is the primary documentation for the Carolina Roller Derby Scoreboard, a browser-based scoreboard solution that also provides overlays for video production and the ability to track penalties.
 
-In addition to the wiki topics, the [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and developers.
+In addition to the wiki topics, the [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users and some of the developers.
 
 A mailing list and wiki were available on SourceForge (the original location for this project) but they are not currently used. Subscribing to the SourceForge mailing list and consulting the wiki there is not recommended.
 
