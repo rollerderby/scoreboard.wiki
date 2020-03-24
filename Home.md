@@ -40,4 +40,7 @@ While this site provides documentation on how to set up and use the software, sc
 * **[[Scoreboard Video Overlays]]**
 * **[[External Links]]**
   * Links to other sites with information about CRG Scoreboard.
-* **[[Building the Scoreboard from Source]]**
+* **Developer Information** 
+  * **[[Building the Scoreboard from Source]]**
+  * **[[Custom Screen Creation Tutorial]]**
+  * **[[WebSocket Commands]]**
