@@ -1,5 +1,141 @@
-This page still refers to CRG 3.9.x
-***
+CRG uses the WebSocket protocol to allow frontend screens to set or retrieve information in the backend state. This page will document the basic syntax of the commands used for this purpose.
+
+In order to use these commands, the following scripts must be loaded.  This will usually be via a "script" command in the HTML file.
+
+```
+/external/jquery/jquery.js
+/json/core.js
+```
+Note that as JavaScript commands, all of the WS.* commands are case sensitive.  WS.Register() will work, ws.register() will not.
+
+## Initialization
+
+To initialize a connection with the server, the script must contain the following two lines.  No parameters are required.  If these two commands are NOT called, any attempt to query the state will return "undefined".
+
+```javascript
+WS.Connect();
+WS.AutoRegister();
+```
+
+## Registering Channels
+
+The WS.Register() command is used to establish a listener for a given channel or set of channels. In order to access a value within the backend state, a corresponding "Register" command must be executed first.
+
+### WS.Register( "_channel_" );
+
+Simply registers the channel for listening.  
+
+```javascript
+WS.Register( "ScoreBoard.Clock(Period).Time");
+```
+
+### WS.Register( [ "_channel1_", "_channel2_", "_channel3_" ]);
+
+Registers a group of channels.
+
+```javascript
+WS.Register( ["ScoreBoard.Clock(Period).Time", 
+              "ScoreBoard.Clock(Jam).Time"
+            ]);
+```
+### WS.Register( "_channel_", function( _key_ , _value_ ) { _callback function_ });
+
+Registers a channel for listening and sets a callback function which is executed every time the value of the channel changes.  For example, this could be used to update a scoreboard display every time a score value changes:
+
+```javascript
+WS.Register( "ScoreBoard.Team(1).Score", function(k, v) {
+    updateScore(k,v);
+})
+```
+
+This example would call the "update score" function each time team 1's score changed. The first variable, usually called "k" or "key", passes the name of the channel that was updated.  The second variable, usually called "v" or "value", passes the value the channel was changed to. The key and value will be passed into the function using whatever names are declared in the "function" definition.
+
+In this example, if Team 1's score changed to 33, the following command would be executed:
+
+```javascript
+updateScore( "ScoreBoard.Team(1).Score", 33);
+```
+
+### WS.Register( [ "_channel1_", "_channel2_", "_channel3_" ], function( _key_, _value_) { _callback function_ });
+
+Registers a listener to execute the same callback function if ANY of the channels in the list change.
+
+```javascript
+WS.Register([ "ScoreBoard.Clock(Period).Running",
+              "ScoreBoard.Clock(Jam).Running",
+              "ScoreBoard.Clock(Intermission).Running"
+            ], function(k,v) {
+                manageClocks(k,v);
+            });
+```
+
+The "k" or "key" parameter is used here to allow the callback function to determine which channel changed to trigger execution of the function.
+
+### Child Properties
+
+Any properties which are children of a registered channel can also be accessed without a further registration.  For example,
+
+```javascript
+WS.Register( "ScoreBoard.Team(1).Skater");
+```
+
+will allow the script to access the property "ScoreBoard.Team(1).Skater.Number".
+
+### Wildcards
+
+An asterisk may be used as a wildcard for values in parentheses.
+
+```javascript
+WS.Register( "ScoreBoard.Team(*).Name");
+```
+
+will allow the script to acces either "ScoreBoard.Team(1).Name" or "ScoreBoard.Team(2).Name".  To get the value of the wildcard, access it via the key variable as shown:
+
+```javascript
+WS.Register( "ScoreBoard.Team(*).Score", function(k,v) {
+    updateScore(k,v);
+});
+
+function updateScore(k,v){
+    var team = k.Team;
+}
+```
+
+The variable "team" now contains the value of the wildcard.  Remember that javascript is case sensitive!  "k.team" would not have worked in this case.
+
+## Get State Values
+
+Once a channel is registered, its value can be retrieved.  This includes from functions that are NOT callback functions for the channel. This is accompished via the WS.state() command.
+
+WS.state[ _channel_ ]
+
+This returns the value of a registered channel. It returns _undefined_ for unregistered channels. It also returns _undefined_ if the WS.Connect() and WS.AutoRegister() commands have not been issued.  Note the capitalization and use of square brackets rather than parentheses.
+
+Example:
+
+```javascript
+WS.Register( "ScoreBoard.Team(1).Score");
+
+manageScore(k, v) {
+    var score = WS.state["ScoreBoard.Team(1).Score"];
+}
+```
+
+## Set State Values
+
+Values in the state can be set using the WS.Set() command.
+
+WS.Set( _channel_, _value_ );
+
+Channels do NOT need to be registered in advance to use the WS.Set command.
+
+Example:
+```javascript
+WS.Set("ScoreBoard.Team(1).Score", 44);
+```
+This will set the value of team 1's score to 44.
+
+# Legacy Information (The information below applies to CRG 3.9, although some may still be valid)
 
 CRG exposes a WebSocket endpoint at ws://localhost:8000/WS/, which is used by screens such as penalty tracking and the overlays to gain access to and change CRG state. This page documents it.
 
