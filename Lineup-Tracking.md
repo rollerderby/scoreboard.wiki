@@ -87,7 +87,7 @@ The screen is divided into two parts:
 
 The paperwork is designed like the lineup tracker paperwork from the WFTDA statsbook. The only exceptions are that the three box trip cells corresposnding to a fielding are merged into a single box and that the order of the rows is reversed.
 
-* *Jam number* - The number of the Jam, SP, or SP*. Not that SP rows belong to the jam below.
+* *Jam number* - The number of the Jam, SP, or SP*. Note that SP rows belong to the jam below.
 * *No Pivot* - Indicates if a team didn't field a pivot. Press to toggle (in non-SP rows).
 * *Positions* - Indicates which skater was fielded in the given position/jam.
 * *Box Trips* - Indicates any box trips by the associated skater during the jam. Pressing this or the position field opens a popup:
