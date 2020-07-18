@@ -13,3 +13,4 @@ The following pages and videos are not maintained by the CRG development team, a
 Other files to help you with CRG Scoreboard are available here:
 
 * A custom slideshow that will display the score and sponsorship banners at halftime is available from Thom Grimes [here](https://drive.google.com/drive/folders/1WEFFtFeMZK4jXdKGRT8gAMR1OqY1ILPT).
+* (Version 4.0) Official Sounding wrote an app that [plays jam timer signals](https://github.com/official-sounding/crg-jamtimer) based on the state of a CRG instance.
