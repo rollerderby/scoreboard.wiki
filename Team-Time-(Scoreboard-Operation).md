@@ -16,7 +16,7 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 ![Screenshot_20200304_114937](https://user-images.githubusercontent.com/34135287/75872331-3d58bc00-5e0e-11ea-99d0-24a8b2bc789a.png)
 
 * The team controls that are used to enter what's currently happening in terms of points and timeouts.
-![Screenshot_20200304_115139](https://user-images.githubusercontent.com/34135287/75872484-86a90b80-5e0e-11ea-8cf2-f5dba4ac9086.png)
+![Screenshot_20200718_215300](https://user-images.githubusercontent.com/34135287/87861076-217c2f80-c943-11ea-845b-79287a1c4b93.png)
 
 * The clock details that display the state of the various clocks and can be used to correct clock values and data on jams, periods, and timeouts.
 ![Screenshot_20200304_115403](https://user-images.githubusercontent.com/34135287/75872675-e1426780-5e0e-11ea-8d57-a250a213061b.png)
@@ -50,12 +50,12 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 ### During a Jam
 * Be ready to stop the clock at any moment.  Keep one hand near your "Stop Jam" hotkey at all times.  (You did define a "Stop Jam" hotkey, right?)
 * When lead is signaled, press the "Lead" button for the appropriate team. If lead is later lost, press the "Lost" buttons for that team. (Lost is automatically marked when a star pass or a penalty for the lead jammer are entered. In this case pressing the button will undo the marking.)
-  * If the lead jammer gets stuck in the pack after being awarded lead status, press the "Trip -1" button.
-* When a jammer finishes their initial trip without being given lead at the same time (no matter if lead has been assigned before or not) press the "Trip +1" button.
-* When points are awarded, press the "Score +1" button for the appropriate team the corresponding number of times or set the score directly using the "1" to "4" buttons in the row below. If you enter points while the jam is running, the scoreboard will automatically advance to the next scoring trip after a few seconds. In case of a 0 point scoring trip you can press "Trip +1" to manually advance the trip.
+  * If the lead jammer gets stuck in the pack after being awarded lead status, press the "Remove Trip" button.
+* When a jammer finishes their initial trip without being given lead at the same time (no matter if lead has been assigned before or not) press the "Add Trip" button.
+* When points are awarded, press the "Points +1" button for the appropriate team the corresponding number of times or set the score directly using the "1" to "4" buttons in the row below. If you enter points while the jam is running, the scoreboard will automatically advance to the next scoring trip after a few seconds. In case of a 0 point scoring trip you can press "Add Trip" to manually advance the trip.
 * If a star pass occurs, press the "Star Pass" button. If you haven't entered a pivot before, you can do so now. (Note that you still select the skater with the Pivot buttons even though they are now a jammer.)
 * When a ref or the jam timer signals the end of the jam, press the "Stop Jam" button on the fourth whistle.
-* If you need to add or remove a trailing 0 point scoring trip, you can press "Trip +1" resp. "Trip -1".
+* If you need to add or remove a trailing 0 point scoring trip, you can press "Add Trip" resp. "Remove Trip".
 
 ### During a Timeout
 * Always press the "Timeout" button at the upper row to start a timeout.
@@ -113,9 +113,9 @@ Each team has a set of controls and displays for that team.  They are identical 
 * **Team Name** - If you click on the team name, you are presented with two fields: "Team Name," and "Alternate Name."
   * *Team Name* - Editing this field will change the name of the team displayed on the scoreboard, video overlay, and anywhere else that you did not specifically define an alternate name.
   * *Alternate Name* - If you defined an Alternate Name for the operator while [[Entering Teams]], it will be displayed here.  This name will be displayed even if you change the "Team Name" field.  So if you defined "Dave" as the alternate name for the operator, but type "Sam" in the "Team Name" field, the scoreboard will say "Sam," and your controls will still say "Dave." Note that the PT and LT screens will also display the alternate name.
-* **Score +1 / Score -1** - Raises or lowers the score in the current scoring trip by one point. If you need to change the score for a previous trip, this is most easily done on the SK sheet.
-* **Trip +1 / Trip -1** - Adds a new scoring trip or removes the current scoring trip and returns to the previous one. (Note that removing a trip will remove any points already entered for that trip.)
-* **1 / 2 / 3 / 4** - Sets the score for the current scoring trip to the given value. Particularly useful if defined as hotkeys.
+* **Points +1 / Points -1** - Raises or lowers the score in the current scoring trip by one point. If you need to change the score for a previous trip, this is most easily done on the SK sheet.
+* **Add Trip / Remove Trip** - Adds a new scoring trip or removes the current scoring trip and returns to the previous one. (Note that removing a trip will remove any points already entered for that trip.)
+* **0 / 1 / 2 / 3 / 4** - Sets the score for the current scoring trip to the given value. Particularly useful if defined as hotkeys.
 * **Team TO** - Declares a team timeout.  While you *can* press this to stop the period clock, it's generally easier to use the larger timeout button at the top to do so, then press this button to indicate that the stoppage is a team timeout for this team. This button will be highlighted if we are currently in a team timeout for this team.
 * **&lt;number of timeouts>** - This is the number of timeouts a team retains. By clicking it you will get apopup that allows you to edit the set of timeouts. (Explained below in the clock controls section.)
 * **Off Review** - Declares an official review. Everything above about a team timeout applies.
@@ -128,7 +128,7 @@ Each team has a set of controls and displays for that team.  They are identical 
   * *Lost* - Indicates that the jammer has *lost* lead or the eligibility to get lead.
   * *Call* - Indicates that the jammer has called off the jam. Is automatically marked if a jam ends after less than 2 minutes and the jammer was lead. If you press this during a jam, the jam will be stopped.
   * *Inj* - Indicates that the jam was called for injury. This is synced between both teams and will unset "Call" (and vie versa). In the rare event that a lead jammer calloff and an injury calloff happened at the same time, you can mark both boxes in the SK-sheet. If you press this during a jam, the jam will be stopped.
-  * *NI* - Indicates that the jammer is still on their initial trip (or never completed it if the jam is over). When active pressing it has the same effect as "Trip +1". During the first scoring trip it has the same effect as "Trip -1". During later trips, pressing it has no effect.
+  * *NI* - Indicates that the jammer is still on their initial trip (or never completed it if the jam is over). When active pressing it has the same effect as "Add Trip". During the first scoring trip it has the same effect as "Remove Trip". During later trips, pressing it has no effect.
 * **&lt;Jammer Number Buttons>** - Used to select the jammer.
 * **Box (Jammer)** (Not available when lineup tracking is used in CRG 4.1 and later) - Indicates the jammer has gone to the box.  Press again to rescind box status.  If the jammer is still in the box at the end of the jam, their number will be retained for the next jam.
 * **&lt;Pivot Number Buttons>** - Used to select the pivot.
