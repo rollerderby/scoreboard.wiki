@@ -1,6 +1,6 @@
 The "Team/Time" tab of the main operator control panel is used for scoreboard control during the game.  The other tabs can be used for data entry or other changes to the appearance or function of the scoreboard, but when derby is going on, this screen is where the scoreboard operator spends their time.
 
-If you haven't already done so, please read the [Quick Start Guide to Operating the Scoreboard](https://github.com/rollerderby/scoreboard/wiki/Quick-Start-Guide-to-Operating-the-Scoreboard/) which covers the basics necessary to make derby happen. This page will outline basic workflow for a scoreboard operator, and then go into detail on all of the individual controls on this screen.
+This page will outline basic workflow for a scoreboard operator, and then go into detail on all of the individual controls on this screen.
 
 ## Screen Layout
 
@@ -32,9 +32,9 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 * Assuming the teams are already entered in the scoreboard (see [[Entering Teams]] for more information on this), select "Start New Game"
 * Select Team 1 and Team 2 from the dropdown lists.  Team 1 is typically the home team or higher seed.
 * Select the ruleset, if you have defined one other than WFTDA Standard using the [[Ruleset Editor]].
-* Enter the start time of the game.  Note that this will only work properly if the clock on the computer is also set correctly.
+* If you want a "Time to Derby" countdown enter the start time of the game.  Note that this will only work properly if the clock on the computer is also set correctly.
 * Select "Start Game."
-* The "Time to Derby" clock will begin running immediately.
+* The "Time to Derby" clock will begin running immediately, if you entered a start time.
 * Make sure the scorekeepers are sitting on the correct sides of the scoreboard.
 * Before the first jam starts, go through the "During Lineup" steps for the first jam.
 
@@ -42,7 +42,7 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 
 ### During Lineup
 * First, always verify the total score with each scorekeeper.  Keeping the score accurate is your first priority at this point - verify it after every jam.
-* Second, if you are entering jammers, select them with the "Jammer" buttons for each team.
+* Second, if you are entering jammers, select them with the "Jammer" buttons for each team. (If your crew is using CRG lineup tracking, you should leave this to the LT unless the two of you agreed on you helping with this ahead of the game.)
 * If you have time, you may also enter the pivots with the "Pivot" buttons.  You can also do this after the jam has started. (Or you can skip this step - it's not required, it just makes star passes easier.)
 * During the lineup period, keep a finger near the "Timeout" button so you can stop the clock quickly if needed. (If *you* call a timeout, don't forget to stop the clock!)
 * When the jam timer whistles the start of the next jam, start the jam by pressing the "Start Jam" button.
@@ -50,11 +50,12 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 ### During a Jam
 * Be ready to stop the clock at any moment.  Keep one hand near your "Stop Jam" hotkey at all times.  (You did define a "Stop Jam" hotkey, right?)
 * When lead is signaled, press the "Lead" button for the appropriate team. If lead is later lost, press the "Lost" buttons for that team. (Lost is automatically marked when a star pass or a penalty for the lead jammer are entered. In this case pressing the button will undo the marking.)
-  * If the lead jammer gets stuck in the pack after being awarded lead status, press the "Remove Trip" button.
-* When a jammer finishes their initial trip without being given lead at the same time (no matter if lead has been assigned before or not) press the "Add Trip" button.
-* When points are awarded, press the "Points +1" button for the appropriate team the corresponding number of times or set the score directly using the "1" to "4" buttons in the row below. If you enter points while the jam is running, the scoreboard will automatically advance to the next scoring trip after a few seconds. In case of a 0 point scoring trip you can press "Add Trip" to manually advance the trip.
+  * If the lead jammer gets reabsorbed by the pack still on their initial trip after being awarded lead status, press the "Remove Trip" button.
+* When a jammer finishes their initial trip without being given lead at the same time (i.e. either they have not been given lead at all or you pressed "Remove Trip" after they got stuck in the pack) press the "Add Trip" button.
+* When a JR signals the points for a scoring trip, press the according one out of the "0" to "4" buttons. If you do this while the jam is running, the scoreboard will automatically advance to the next scoring trip after a few seconds. Alternatively you can press the "Points +1" button for the appropriate team the corresponding number of times (which also triggers trip advancement during a jam) or press "Add Trip" for a 0 point trip.
 * If a star pass occurs, press the "Star Pass" button. If you haven't entered a pivot before, you can do so now. (Note that you still select the skater with the Pivot buttons even though they are now a jammer.)
 * When a ref or the jam timer signals the end of the jam, press the "Stop Jam" button on the fourth whistle.
+* When the jam did not end with either a lead jammer calloff or after 2 minutes (illegal calloff by non-lead jammer, injury, etc.) use the "Call" and "Inj" buttons to adjust the markings in the paperwork.
 * If you need to add or remove a trailing 0 point scoring trip, you can press "Add Trip" resp. "Remove Trip".
 
 ### During a Timeout
@@ -62,6 +63,7 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 * Once the clock has started, *then* determine the type of timeout. Usually the fastest way to get this information is from the jam timer.
 * If the timeout is an official timeout, press the "Official TO" button in the middle of the screen.
 * If the timeout is a team timeout or an official review, select the "Team TO" or "Off Review" button in the section for the appropriate team. The button should highlight to indicate the selcted type of timeout. (If you change the type of timeout the number of available timeouts will be automatically corrected.)
+* If the timeout is an official review and you are signalled that the review was retained, press the "Retained" button for the appropriate team. (You can still do this after the timeout has ended. The button will always refer to the mmost recent OR of the team if that OR was in the current period.)
 * When there are multiple timeouts back to back press the "New Timeout" button (same one you used to initially start the timeout) to end the first timeout and start a new one. The jam timer or a referee should be marking the approriate time with a timeout whistle signal.
 * When the jam timer blows the rolling whistle to end the timeout, press the "End Timeout" button. If you have not already run through the "Lineup" checklist, do so now.
 * When the jam timer starts the jam, press the "Start Jam" button to resume the clocks.
@@ -74,6 +76,70 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 * There are two "End of Game" special cases:
   * If the officials determine a timeout was called before the time ran out, press the "Timeout Before Period End" button and enter the remaining time on the clock, then behave like a normal timeout.
   * If overtime is warranted, press the "Overtime" button and enter the amount of lineup time, then press "Start Overtime Lineup Clock" to start the lineup.  (Note that different head officials have different preferences for the amount of time before starting the lineup for overtime.  Fortunately, this doesn't happen very often.)
+
+## Less Common Situations
+
+### Points corrections for past Scoring trips
+
+* In the SK sheet click on the trip you want to change.
+* In the popup change the score either with the up/down buttons or by entering the new score directly.
+* Close the popup.
+* If you need to change multiple trips in the same jam, you can use the "Previous" and "Next" button to switch trips without closing and reopening the popup.
+
+### Inserting a missed scoring trip (and possibly clearing NI)
+
+* In the SK sheet click on the cell where the missing trip should be.
+* If the trip is to be inserted in the middle of the jam, click "Insert Trip". (Do NOT click "Insert Trip" when inserting at the end of the jam.)
+* Adjust the points for the inserted trip.
+* If an SP happened during this trip, press the "After SP" button. (If an SP happened during a prior trip, this should already be set.)
+* Close the popup.
+
+### Removing an erroneuosly entered scoring trip (and possibly setting NI)
+
+* Click on the trip you want to remove.
+* Click on "Remove Trip".
+
+### Adding a missed Jam (= increasing the jam number)
+
+* In the jam clock section click on the jam number.
+* Identify the place where the missing jam should go and click the corresponding "Insert Before" button.
+* Close the popup.
+
+### Removing a Jam recorded in error (= decreasing the jam number)
+
+* In the jam clock section click on the jam number.
+* Find the surplus jam in the list and click the corresponding "Delete" button
+* Close the popup.
+
+### Adjusting the type of a past timeout (Adjusting timeout/OR numbers 1)
+
+* Click on the number in the timeout clock section or either of the TTO or OR counts.
+* Find the relevant timeout and in the "Type" dropdown select the correct type.
+* If the timeout was a retained OR, clcik the "Retained" button.
+* Close the popup.
+
+### Adding a missed timeout (Adjusting timeout/OR numbers 2)
+
+* Click on the number in the timeout clock section or either of the TTO or OR counts.
+* In the bottom row in the period dropdown select, which period the timeout should be added to.
+* Click "Add Timeout". This will add a timeout at the end of the selected period. (If it is not the current period, the new timout might not be at the bottom of the list.)
+* In the newly added line adjust after which jam the timeout occured and which type it was using the corresponding dropdowns. Select "Retained" if appropriate.
+* Close the popup.
+
+### Removing a timeout recorded in error (Adjusting timeout/OR numbers 3)
+
+* Click on the number in the timeout clock section or either of the TTO or OR counts.
+* Find the relevant timeout in the list and click "Delete".
+* Close the popup.
+
+### Fixing Lost/Lead/Call/Inj markings for past jams
+
+* In the paperwork section click on any of these markings in order to toggle it.
+
+### Fixing the Jammer for past jams
+
+* In the SK sheet click on the jammer field you want to change.
+* In the dropdown that appears select the correct Jammer.
 
 ## Controls
 
