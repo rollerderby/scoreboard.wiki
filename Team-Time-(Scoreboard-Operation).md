@@ -141,9 +141,21 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 * In the SK sheet click on the jammer field you want to change.
 * In the dropdown that appears select the correct Jammer.
 
-## Controls
+### Setting up a specific game state
 
-In most cases, the workflow description above should suffice for nearly all games.  Using other keys should generally be reserved for special cases, or if something has gone wrong. Use your best judgement.
+(e.g. if your primary scoreboard computer broke down and you need to bring in a spare mid-game
+* Click "Start New Game".
+* In the popup select teams and ruleset as usual. Leave the start time empty.
+* Click "Start Mid-Game"
+* Fill in the fields with the values for your game state.
+* Click "Start Game".
+* The scoreboard will start in an official timeout with the values set as entered.
+
+Notes:
+* The stats for the skipped part will obviously be wrong. But the stats for the remaining part should be usable. If you have game data files for both parts of a game, converting them to statsbooks separately should give you files that you can merge together in your spreadsheet program.
+* There is currently no shortcut for getting penalties added in bulk.
+
+## Controls
 
 This is a description of all the keys on the main operator panel, moving from top to bottom, and left to right.
 
