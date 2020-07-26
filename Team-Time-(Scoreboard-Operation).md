@@ -49,9 +49,12 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 
 ### During a Jam
 * Be ready to stop the clock at any moment.  Keep one hand near your "Stop Jam" hotkey at all times.  (You did define a "Stop Jam" hotkey, right?)
-* When lead is signaled, press the "Lead" button for the appropriate team. If lead is later lost, press the "Lost" buttons for that team. (Lost is automatically marked when a star pass or a penalty for the lead jammer are entered. In this case pressing the button will undo the marking.)
+* When lead is signaled, press the "Lead" button for the appropriate team.
   * If the lead jammer gets reabsorbed by the pack still on their initial trip after being awarded lead status, press the "Remove Trip" button.
 * When a jammer finishes their initial trip without being given lead at the same time (i.e. either they have not been given lead at all or you pressed "Remove Trip" after they got stuck in the pack) press the "Add Trip" button.
+* Most of the time when a Jammer loses lead or the eligibility to become lead jammer, the scoreboard will mark lost automatically. You'll have to mark it manually, when
+  * the Jammer takes off their helmet cover without passing the star or
+  * the Jammer is penalized and your crew is not tracking penalties via CRG.
 * When a JR signals the points for a scoring trip, press the according one out of the "0" to "4" buttons. If you do this while the jam is running, the scoreboard will automatically advance to the next scoring trip after a few seconds. Alternatively you can press the "Points +1" button for the appropriate team the corresponding number of times (which also triggers trip advancement during a jam) or press "Add Trip" for a 0 point trip.
 * If a star pass occurs, press the "Star Pass" button. If you haven't entered a pivot before, you can do so now. (Note that you still select the skater with the Pivot buttons even though they are now a jammer.)
 * When a ref or the jam timer signals the end of the jam, press the "Stop Jam" button on the fourth whistle.
@@ -140,6 +143,24 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 
 * In the SK sheet click on the jammer field you want to change.
 * In the dropdown that appears select the correct Jammer.
+
+### Adding a Star pass to a past jam or moving a star pass to an eariler trip
+
+* In the SK sheet click on the scoring trip (or the NI box for the initial trip) during which the star pass occured.
+* In the popup activate the "After SP" button.
+* Close the popup.
+
+### Removing a star pass from a past jam
+
+* In the SK sheet click on the last scoring trip for the jam (or the NI box if there was no scoring trip).
+* In the popup deactivate the "After SP" button.
+* Close the popup.
+
+### Moving a star pass to a later trip
+
+* In the SK sheet click on the last scoring trip before the star pass (or the NI box if the star pass occured during the first scoring trip).
+* In the popup deactivate the "After SP" button.
+* Close the popup.
 
 ### Setting up a specific game state
 
