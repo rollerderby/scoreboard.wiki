@@ -102,6 +102,10 @@ The Team/Time tab is split into several sections. Top to bottom these are:
 * Click on the trip you want to remove.
 * Click on "Remove Trip".
 
+### Recording a jammer who gets reabsorbed into an already completed trip (or a -1 trip from the initial trip)
+
+This is not tracked by the software. Just make a mental note that nothing has to be recorded the next time the jammer emerges from the pack.
+
 ### Adding a missed Jam (= increasing the jam number)
 
 * In the jam clock section click on the jam number.
