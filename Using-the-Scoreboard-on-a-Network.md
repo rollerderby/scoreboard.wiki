@@ -34,9 +34,9 @@ The buttons at the top allow you to filter the list of devices.
 * When *Active* is enabled all currently active devices will be displayed.
 * When *Inactive* is enabled all currently inactive devices will be displayed.
 
-The selections are cumulative, e.g. in the screenshots all devices that either have a comment or have written are shown. Selecting *Active* and *Inactive* together will always show all devices known to the scoreboard.
+The selections are cumulative, e.g. in the screenshot all devices that either have a comment or have written are shown. Selecting *Active* and *Inactive* together will always show all devices known to the scoreboard.
 
-Right above the table you can toggle if new devices should be given wirte access.
+Right above the table you can toggle if new devices should be given write access and if clients running on the same computer as the CRG backend should always have write access.
 
 The columns in the table have the following meaning:
 
@@ -51,16 +51,16 @@ The columns in the table have the following meaning:
 
 ### Notes on device identification
 
-* Devices are identified via browser cookies. That means if the browser is configured to discard cookies on close or cookies are deleted manually, closing and reopening the browser will cause the scoreboard to treat the device as a new one. The same happens when a different browser on the same physical device is used. (The old entry will however still be listed as an inactive device, as the software has no way of knwing that the cookie has been deleted.) This can cause unwanted changes in the access state for physical devices:
+* Devices are identified via browser cookies. That means if the browser is configured to discard cookies on close or cookies are deleted manually, closing and reopening the browser will cause the scoreboard to treat the device as a new one. The same happens when a different browser on the same physical device is used. (The old entry will however still be listed as an inactive device, as the software has no way of knowing that the cookie has been deleted.) This can cause unwanted changes in the access state for physical devices:
 
-  * When new devices are set to read only mode a device with write access might lose this status after closing and reopening the browser. If this happens to all the devices with read access in parallel (e.g. over night at a multi day event), this will cause you to be locked out of the scoreboard. Thus it is recommended that you verify ahead of setting the default to read only that at least one device will be reidentified after closing and reopening the browser.
+  * When new devices are set to read only mode a device with write access might lose this status after closing and reopening the browser. If this happens to all the devices with read access in parallel (e.g. over night at a multi day event), this will cause you to be locked out of the scoreboard. If you can open a browser on the computer running the scoreboard server, the easiest way to avoid this is to allow local devices to always write. If this is not an option due to your setup, it is recommended that you verify ahead of setting the default to read only that at least one device will be reidentified after closing and reopening the browser.
   * When new devices are set to read/write mode a read only device can gain write access by deleting cookies. Thus this configuration is only useful to protect against people accidentally changing the scoreboard. If you worry about people intentionally modifying data, you should deny write access for new devices at least from game start until all stats have been extracted.
 
 * Any device will be removed from the scoreboard's list of devices after it has been inactive for 15 days.
 
 ### Recommended procedure for setting up devices in the venue when using access control:
 
-1. Connect ythe browser on the device running the server and verify that it is recognized as the same device after closing and reopening the browser.
+1. Connect the browser on the device running the server and verify that either local devices can always write or that the browser is recognized as the same device after closing and reopening the browser.
 2. Set the default mode for new devices to read only and set any device that's already connected and that you haven't identified as one that should write to read only as well.
 3. For each additional device
     1. Connect the device to the scoreboard and open the start page.
