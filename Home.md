@@ -24,7 +24,7 @@ While this site provides documentation on how to set up and use the software, sc
   * **[[Configuring Hotkeys]]**
     * How to configure shortcut keys.
   * **[[Ruleset Editor]]**
-    * Settings that affect the internal behaviour of the socreboard.
+    * Settings that affect the internal behaviour of the scoreboard.
   * **[[ScoreBoard Settings]]**
     * Adjusting display settings or displaying non-scoreboard information from CRG.
   * **[[Entering Teams]]**
