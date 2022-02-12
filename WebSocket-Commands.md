@@ -1,12 +1,19 @@
-CRG uses the WebSocket protocol to allow frontend screens to set or retrieve information in the backend state. This page will document the basic syntax of the commands used for this purpose.
+# Javascript library
 
-In order to use these commands, the following scripts must be loaded.  This will usually be via a "script" command in the HTML file.
+CRG comes with a bundled library to allow frontend screens to set or retrieve information in the backend state via the Websocket protocol. This page will document the basic syntax of the commands used for this purpose.
 
-```
+If you can't use this library, e.g. because you are using a different language, see the section on the low level Websocket commands below.
+
+In order to use the library, the following scripts must be loaded.  This will usually be via a `<script>` command in the HTML file.
+
+For a list of available channels see [[WebSocket Channels]].
+
+```javascript
 /external/jquery/jquery.js
 /json/core.js
 ```
-Note that as JavaScript commands, all of the WS.* commands are case sensitive.  WS.Register() will work, ws.register() will not.
+
+Note that as JavaScript commands, all of the `WS.*` commands are case sensitive.  `WS.Register()` will work, `ws.register()` will not.
 
 ## Initialization
 
@@ -19,7 +26,7 @@ WS.AutoRegister();
 
 ## Registering Channels
 
-The WS.Register() command is used to establish a listener for a given channel or set of channels. In order to access a value within the backend state, a corresponding "Register" command must be executed first.
+The `WS.Register()` command is used to establish a listener for a given channel or set of channels. In order to access a value within the backend state, a corresponding `Register` command must be executed first.
 
 ### WS.Register( "_channel_" );
 
@@ -38,22 +45,23 @@ WS.Register( ["ScoreBoard.Clock(Period).Time",
               "ScoreBoard.Clock(Jam).Time"
             ]);
 ```
+
 ### WS.Register( "_channel_", function( _key_ , _value_ ) { _callback function_ });
 
 Registers a channel for listening and sets a callback function which is executed every time the value of the channel changes.  For example, this could be used to update a scoreboard display every time a score value changes:
 
 ```javascript
-WS.Register( "ScoreBoard.Team(1).Score", function(k, v) {
+WS.Register( "ScoreBoard.Period(1).Jam(13).TeamJam(2).Score", function(k, v) {
     updateScore(k,v);
 })
 ```
 
-This example would call the "update score" function each time team 1's score changed. The first variable, usually called "k" or "key", passes the name of the channel that was updated.  The second variable, usually called "v" or "value", passes the value the channel was changed to. The key and value will be passed into the function using whatever names are declared in the "function" definition.
+This example would call the `update score` function each time team 1's score changed. The first variable, usually called `k` or `key`, passes the name of the channel that was updated.  The second variable, usually called `v` or `value`, passes the value the channel was changed to. The key and value will be passed into the function using whatever names are declared in the "function" definition.
 
-In this example, if Team 1's score changed to 33, the following command would be executed:
+In this example, if Team 2's jam score in Period 1 Jam 13 changed to 3, the following command would be executed:
 
 ```javascript
-updateScore( "ScoreBoard.Team(1).Score", 33);
+updateScore( "ScoreBoard.Period(1).Jam(13).TeamJam(2).Score", 3);
 ```
 
 ### WS.Register( [ "_channel1_", "_channel2_", "_channel3_" ], function( _key_, _value_) { _callback function_ });
@@ -69,7 +77,7 @@ WS.Register([ "ScoreBoard.Clock(Period).Running",
             });
 ```
 
-The "k" or "key" parameter is used here to allow the callback function to determine which channel changed to trigger execution of the function.
+The `k` or `key` parameter is used here to allow the callback function to determine which channel changed to trigger execution of the function.
 
 ### Child Properties
 
@@ -79,7 +87,7 @@ Any properties which are children of a registered channel can also be accessed w
 WS.Register( "ScoreBoard.Team(1).Skater");
 ```
 
-will allow the script to access the property "ScoreBoard.Team(1).Skater.Number".
+will allow the script to access the property `ScoreBoard.Team(1).Skater.Number`.
 
 ### Wildcards
 
@@ -89,27 +97,50 @@ An asterisk may be used as a wildcard for values in parentheses.
 WS.Register( "ScoreBoard.Team(*).Name");
 ```
 
-will allow the script to acces either "ScoreBoard.Team(1).Name" or "ScoreBoard.Team(2).Name".  To get the value of the wildcard, access it via the key variable as shown:
+will allow the script to acces either `ScoreBoard.Team(1).Name` or `ScoreBoard.Team(2).Name`.
+
+### Enriched keys
+
+If you register multiple keys, keys with wildcards or keys with child properties to a callback function, you will commonly have to access parts of the key in your callback funtion. In order to do so without lots of string parsing, you can access these parts via the key variable as shown:
 
 ```javascript
-WS.Register( "ScoreBoard.Team(*).Score", function(k,v) {
-    updateScore(k,v);
+WS.Register( "ScoreBoard.Team(*).Skater(*)", function(k,v) {
+    updateSkater(k,v);
 });
 
-function updateScore(k,v){
+function updateSkater(k,v){
     var team = k.Team;
+    var skater = k.Skater;
+    var penalty = k.Penalty;
 }
 ```
 
-The variable "team" now contains the value of the wildcard.  Remember that javascript is case sensitive!  "k.team" would not have worked in this case.
+The variable `team` now contains the value of the first wildcard, the variable `skater` contains the value of the second wildcard. If the update concerns a penalty, `penalty` will contain the id of the penalty otherwise it will be undefined.
+
+`k.field` will contain the part of the key after the last period and `k.parts` will contain an array of all the parts separated by periods without the parentheses and their content. So `parts[0]` will be `ScoreBoard`, `part[1]` will be `'Team'`, `part[2]` will be `'Skater'` and `part[3]`, and following will vary between updates.
+
+As an example, for the key `ScoreBoard.Team(1).Skater(abcdefg).Penalty(2).Code` the values accessible through the enriched key `k` would be:
+
+- `k.ScoreBoard`: `''`
+- `k.Team`: `'1'`
+- `k.Skater`: `'abcdefg'`
+- `k.Penalty`: `'2'`
+- `k.Code`: `''`
+- `k.field`: `Code`
+- `k.parts`: `['ScoreBoard', 'Team', 'Skater', 'Penalty', 'Code']`
+
+Note that the ids will always be returned as strings, even if they represent a numeric value.
+And remember that javascript is case sensitive! `k.team` would not have worked in this case nor would `k.Field` have.
 
 ## Get State Values
 
-Once a channel is registered, its value can be retrieved.  This includes from functions that are NOT callback functions for the channel. This is accompished via the WS.state() command.
+Once a channel is registered, its value can be retrieved.  This includes from functions that are NOT callback functions for the channel. This is accompished via the `WS.state()` command.
 
+```javascript
 WS.state[ _channel_ ]
+```
 
-This returns the value of a registered channel. It returns _undefined_ for unregistered channels. It also returns _undefined_ if the WS.Connect() and WS.AutoRegister() commands have not been issued.  Note the capitalization and use of square brackets rather than parentheses.
+This returns the value of a registered channel. It returns `undefined` for unregistered channels. It also returns `undefined` if the `WS.Connect()` and `WS.AutoRegister()` commands have not been issued.  Note the capitalization and use of square brackets rather than parentheses.
 
 Example:
 
@@ -123,270 +154,150 @@ manageScore(k, v) {
 
 ## Set State Values
 
-Values in the state can be set using the WS.Set() command.
+Values in the state can be set using the `WS.Set()` command.
 
+```javascript
 WS.Set( _channel_, _value_ );
+```
 
-Channels do NOT need to be registered in advance to use the WS.Set command.
+Channels do NOT need to be registered in advance to use the `WS.Set()` command.
 
 Example:
+
 ```javascript
-WS.Set("ScoreBoard.Team(1).Score", 44);
+WS.Set("ScoreBoard.Team(1).TripScore", 4);
 ```
-This will set the value of team 1's score to 44.
 
-# Legacy Information (The information below applies to CRG 3.9, although some may still be valid)
+This will set the score for team 1's current scoring trip to 4 (and update all dependent values like the team's jam score and total score).
 
-CRG exposes a WebSocket endpoint at ws://localhost:8000/WS/, which is used by screens such as penalty tracking and the overlays to gain access to and change CRG state. This page documents it.
+Note that you can only set one channel at a time and have to give the full channel name. Wildcards will NOT work.
 
-# Actions
+### Change State Value
 
-Actions are send by the browser, and look like `{"action": "Action Name", ...}`.
+For channels with numeric values you can also use `WS.Set()` to change the value by some amount instead of setting it directly.
 
-## Register
+Example:
+
+```javascript
+WS.Set("ScoreBoard.Team(1).TripScore", -1, 'change');
+```
+
+This will reduce the score of team 1's current scorint trip by 1 (and also update all dependent values).
+
+### Commands
+
+There are also some channels that do not have values but are used to issue commands. These commands are executed by setting their value to true. For example:
+
+```javascript
+WS.Set('ScoreBoard.StartJam', true);
+```
+
+# Low level Websocket interface
+
+CRG exposes a WebSocket endpoint at `ws://localhost:8000/WS/`, which is used to gain access to and change CRG state. This section documents it.
+
+## Actions
+
+Actions are sent by the browser, and look like `{"action": "Action Name", ...}`.
+
+### Register
 
 The register action specifies state that the client is interested in knowing and getting updates on. These are provided as paths, which represent subtrees of events. For example:
 
-```
+```json
 {
-  "action":"Register",
-  "paths":["ScoreBoard.Team(1).Skater","ScoreBoard.Team(2).Skater",""ScoreBoard.Clock(Jam).Number"]
+  "action": "Register",
+  "paths": [
+    "ScoreBoard.Team(*).Skater",
+    "ScoreBoard.Clock(Jam).Number"
+  ]
 }
 ```
 
 would register the skaters on both teams and the jam number.
 
-All existing state will be dumped, and updates will be provided as the state changes.
+Registrations are cumulative - adding a new path does not cancel prior registrations. On registration each registered channel will get an initaial update and further updates will be provided as the state of the channel changes.
 
-## Ping
+### Set
 
-The ping action returns a pong response. This is intended as a heartbeat/keepalive to prevent quiet connections getting closed. Clients are recommended to use this every 30s.
+Set allows the browser to store state. For example:
 
-## Penalty
-
-Penalty creates, updates, or edits a penalty. For example:
-
-```
-{"action":"Penalty",
-  "data":{
-    "teamId":1,
-    "skaterId":"16d1ac9b-2f8a-4f11-984f-2472f4864c9d",
-    "penaltyId":null,
-    "period":"1",
-    "jam":"1",
-    "code":"A",
-    "fo_exp":false
-  }
-}
-```
-Creates a penalty with code `A` on the 1st team in the first jam and period. This penalty is not for the foul out expulsion field.
-
-If the code is null then the given penalty is deleted. This requires either that a `penaltyId` is provided or `fo_exp` is true.
-
-## Set
-
-Set allows the browser to store state. This is used in the overlays to remember which client-side options were set. For example:
-
-```
-{"action":"Set","key":"ScoreBoard.FrontendSettings.Custom.Overlay.Mode","value":"green"}
-```
-
-The `key` must start with `ScoreBoard.FrontendSettings.`, and values can be any string. `null` is also valid, which will delete the given key. If a WS client was registered for `ScoreBoard.FrontendSettings.Custom.Overlay.Mode`, it would be informed about the above value.
-
-The `ScoreBoard.FrontendSettings.Custom` prefix is for 3rd party use, by code that isn't part of the core scoreboard such as custom screens.
-
-# State
-
-State entries are all dotted strings, sometimes with parameters. `Scoreboard.Clock(Jam)` would cover just the jam clock, whereas `Scoreboard.Clock` covers all clocks.
-
-## ScoreBoard
-
-Almost everything of interest is under `ScoreBoard`. There a few top level ScoreBoard settings:
-
-```
-{"state": 
-  {
-    "ScoreBoard.InOvertime": false,
-    "ScoreBoard.InPeriod": false,
-    "ScoreBoard.OfficialReview": false,
-    //  Is the score final?
-    "ScoreBoard.OfficialScore": false,
-
-    // Empty string, 1, 2 or O (for Official - i.e. official timeout.)
-    "ScoreBoard.TimeoutOwner": "",
-
-    // Which ruleset is in use.
-    "ScoreBoard.Ruleset": "00000000-0000-0000-0000-000000000000"
-
-  }
-}
-```
-
-### ScoreBoard.Clock(Name)
-
-The clocks including their number (e.g. it is jam 5) and time.
-
-```
-{"state": 
-  {
-    "ScoreBoard.Clock(Jam).Time":120000,
-    "ScoreBoard.Clock(Jam).MaximumNumber":999,
-    "ScoreBoard.Clock(Jam).Name":"Jam",
-    "ScoreBoard.Clock(Jam).Direction":true,
-    "ScoreBoard.Clock(Jam).InvertedTime":0,
-    "ScoreBoard.Clock(Jam).Number":1,
-    "ScoreBoard.Clock(Jam).MaximumTime":120000,
-    "ScoreBoard.Clock(Jam).MinimumTime":0,
-    "ScoreBoard.Clock(Jam).MinimumNumber":1,
-    "ScoreBoard.Clock(Jam).Running":false
-  }
-}
-```
-
-
-## ScoreBoard.PenaltyCode
-
-The loaded penalty codes.
-
-```
+```json
 {
-  "state" : {
-    "ScoreBoard.PenaltyCode.?" : "Unknown",
-    "ScoreBoard.PenaltyCode.A" : "High Block",
-    "ScoreBoard.PenaltyCode.B" : "Back Block",
-    "ScoreBoard.PenaltyCode.C" : "Illegal Contact,Illegal Assist,OOP Block,Early/Late Hit"
+  "action": "Set",
+  "key": "ScoreBoard.Team(1).TripScore",
+  "value": -1,
+  "flag": "change"
+}
+```
+
+The `key` must be the full name of a channel, and values must be valid for the given channel or the literal `null` which will clear/delete the given element. If the backend doesn't know the channel or the value is invalid for the given channel, an error will be recorded on the backend's output.
+
+Valid `flag`s are `change` and `reset`. `change` can be used for any numerical value and will cause the element to be changed by the given value instead of set to it. `reset` currently only has an effect for the time on a clock which will be reset it to its initial value.
+
+If the value changes and a WS client (includng the one sending the request) is registered for `ScoreBoard.CurrentGame.Team(1).Score`, it will be informed about the new value. If the command does not result in a changed value for any reason no notifications will be sent out.
+
+### StartNewGame
+
+This action is used to start a new ad-hoc game. It looks like:
+
+```json
+{
+  "action": "StartNewGame",
+  "data": {
+    "Team1": _PreparedTeamId_,
+    "Team2": _PreparedTeamId_,
+    "Ruleset": _RulesetId_,
+    "IntermissionClock": _number_,
+    "Advance": true|false,
+    "TO1": _number_,
+    "TO2": _number_,
+    "OR1": _number_,
+    "OR2": _number_,
+    "Points1": _number_,
+    "Points2": _number_,
+    "Period": _number_,
+    "Jam": _number_,
+    "PeriodClock": _number_
   }
 }
 ```
 
-## ScoreBoard.Team
+The fields after `Advance` are only evaluated if the latter is set to `true`. In that case they are used to fast forward the game to a given state.
 
-Team includes both the team itself, and also the skaters and other related information.
+### Ping
 
+The ping action returns a pong response. This is intended as a heartbeat/keepalive to prevent quiet connections getting closed. Clients are recommended to use this every 30s. It usually looks like:
+
+```json
+{ "action": "Ping" }
 ```
+
+## state
+
+State is sent by the backend and will contain a set of channel-value pairs informing the frontend about changed values. For example:
+
+```json
 {
   "state": {
-    # Team name and details.
-    "ScoreBoard.Team(2).Name": "White",
-    "ScoreBoard.Team(2).Logo": "",
-
-    # Are the various positions in the box?
-    # Jammer is the jammer at the start of the jam.
-    "ScoreBoard.Team(2).Position(Jammer).PenaltyBox": false,
-    "ScoreBoard.Team(2).Position(Pivot).PenaltyBox": false
-    "ScoreBoard.Team(2).Position(Blocker1).PenaltyBox": false,
-    "ScoreBoard.Team(2).Position(Blocker2).PenaltyBox": false,
-    "ScoreBoard.Team(2).Position(Blocker3).PenaltyBox": false,
-
-    # How many TO/ORs the team has remaining.
-    "ScoreBoard.Team(2).Timeouts": 3,
-    "ScoreBoard.Team(2).OfficialReviews": 1,
-    "ScoreBoard.Team(2).RetainedOfficialReview": false,
-    # Are we currently in a timeout for this team?
-    "ScoreBoard.Team(2).InTimeout": false,
-    "ScoreBoard.Team(2).InOfficialReview": false,
-
-
-    "ScoreBoard.Team(2).Score": 0,        # Total score
-    "ScoreBoard.Team(2).LastScore": 0,    # Score at the end of the last jam
-    "ScoreBoard.Team(2).LeadJammer": "NoLead",   # NoLead/Lead/LostLead
-    "ScoreBoard.Team(2).JamScore": 0,      # Score for this jam
-    "ScoreBoard.Team(2).StarPass": false,  # Has there been a star pass?
-
-    # A skater who is currently not skating.
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Name": "",
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Number": "45",
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Flags": "",
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Position": "Bench",
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).PenaltyBox": false,
-    # Penalty for this skater.
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Id": "0f8317f2-108d-445b-8d85-f4243ae7c437",
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Period": 1,
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Jam": 1,
-    "ScoreBoard.Team(2).Skater(8c975447-d95a-4c2b-8fe8-3073981f8b6e).Penalty(1).Code": "F",
+    "ScoreBoard.Settings.Setting(ScoreBoard.Clock.Sync)": "true",
+    "ScoreBoard.Settings.Setting(ScoreBoard.ClockAfterTimeout)": "Lineup",
   }
 }
 ```
 
-## ScoreBoard.Settings
+## Pong
 
-Various settings of the scoreboard, largely from the View tab of the Operator controls. These will vary over time as internals change.
+A pong is sent by the backend as reply to a ping. It looks like:
 
-```
-{
-  "state": {
-    "ScoreBoard.Setting(ScoreBoard.Preview_BackgroundStyle)": "",
-    "ScoreBoard.Setting(ScoreBoard.View_BoxStyle)": "box_flat",
-    "ScoreBoard.Setting(ScoreBoard.View_HideJamTotals)": "false",
-    "ScoreBoard.Setting(ScoreBoard.View_Video)": "/videos/fullscreen/American Flag.webm",
-    "ScoreBoard.Setting(ScoreBoard.Preview_SidePadding)": "0",
-    "ScoreBoard.Setting(ScoreBoard.Preview_HideJamTotals)": "false",
-    "ScoreBoard.Setting(ScoreBoard.Preview_BoxStyle)": "box_flat",
-    "ScoreBoard.Setting(ScoreBoard.View_CurrentView)": "scoreboard",
-    "ScoreBoard.Setting(ScoreBoard.View_BackgroundStyle)": "",
-    "ScoreBoard.Setting(ScoreBoard.View_Image)": "/images/fullscreen/American Flag.jpg",
-    "ScoreBoard.Setting(ScoreBoard.View_SidePadding)": "0",
-    "ScoreBoard.Setting(ScoreBoard.Preview_Image)": "/images/fullscreen/American Flag.jpg",
-    "ScoreBoard.Setting(ScoreBoard.View_SwapTeams)": "false",
-    "ScoreBoard.Setting(ScoreBoard.Preview_SwapTeams)": "false",
-    "ScoreBoard.Setting(ScoreBoard.View_CustomHtml)": "/customhtml/fullscreen/example.html",
-    "ScoreBoard.Setting(ScoreBoard.Intermission.Intermission)": "Intermission",
-    "ScoreBoard.Setting(ScoreBoard.Preview_Video)": "/videos/fullscreen/American Flag.webm",
-    "ScoreBoard.Setting(ScoreBoard.Preview_CustomHtml)": "/customhtml/fullscreen/example.html"
-
-  }
-}
+```json
+{ "Pong": "" }
 ```
 
+## error
 
-## ScoreBoard.Stats
+An error is sent by the backend if a command contained a wrong action. It looks like:
 
-These are per jam stats, which are updated both during and after a jam as appropriate.
-
+```json
+{ "error": _errorMessage_ }
 ```
-{
-  "state" : {
-    // This jam lasted about 39 seconds.
-    "ScoreBoard.Stats.Period(1).Jam(1).JamClockElapsedEnd" : 39200,
-    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockElapsedEnd" : 39200,
-    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockElapsedStart" : 0,
-    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockWalltimeEnd" : 1535219111641,
-    "ScoreBoard.Stats.Period(1).Jam(1).PeriodClockWalltimeStart" : 1535219072449,
-
-    // Team 1 scored no points, didn't get lead, had a star pass, and the 
-    // skater who started as the pivot ended the jam in the box.
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).JamScore" : 0,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).LeadJammer" : "NoLead",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).OfficialReviews" : 1,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(4371296a-9d43-48fe-86a0-9437071ccbcc).Id" : "4371296a-9d43-48fe-86a0-9437071ccbcc",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(4371296a-9d43-48fe-86a0-9437071ccbcc).PenaltyBox" : false,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(4371296a-9d43-48fe-86a0-9437071ccbcc).Position" : "Jammer",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(f9d3bd1a-675f-48f4-bbc8-3884ba276e9f).Id" : "f9d3bd1a-675f-48f4-bbc8-3884ba276e9f",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(f9d3bd1a-675f-48f4-bbc8-3884ba276e9f).PenaltyBox" : true,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Skater(f9d3bd1a-675f-48f4-bbc8-3884ba276e9f).Position" : "Pivot",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).StarPass" : true,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).Timeouts" : 3,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(1).TotalScore" : 0,
-
-    // Team 2 scored 9 points and got lead.
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).JamScore" : 9,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).LeadJammer" : "Lead",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).OfficialReviews" : 1,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(16487d8b-be89-4c07-9645-44aea696b89b).Id" : "16487d8b-be89-4c07-9645-44aea696b89b",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(16487d8b-be89-4c07-9645-44aea696b89b).PenaltyBox" : false,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(16487d8b-be89-4c07-9645-44aea696b89b).Position" : "Jammer",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(5b524621-d04d-4892-9e45-09722125c707).Id" : "5b524621-d04d-4892-9e45-09722125c707",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(5b524621-d04d-4892-9e45-09722125c707).PenaltyBox" : false,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Skater(5b524621-d04d-4892-9e45-09722125c707).Position" : "Pivot",
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).StarPass" : false,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).Timeouts" : 3,
-    "ScoreBoard.Stats.Period(1).Jam(1).Team(2).TotalScore" : 9
-  }
-}
-```
-
-
-## ScoreBoard.FrontendSettings
-
-See https://github.com/rollerderby/scoreboard/wiki/WebSocket-and-State#set
-
