@@ -21,7 +21,7 @@ This gives an overview of all the channels/keys used in the WS communication bet
 - [Elements in `ScoreBoard.Rulesets.RuleDefinition(*)`](#elements-in-scoreboardrulesetsruledefinition)
 - [Elements in `ScoreBoard.Rulesets.Ruleset(*)`](#elements-in-scoreboardrulesetsruleset)
 - [Elements in `ScoreBoard.Settings`](#elements-in-scoreboardsettings)
-- [Elements in `ScoreBoard.Settings.Setting(Overlay.Interactive.*)`](#ScoreBoardSettingsSettingOverlayInteractive))
+- [Elements in `ScoreBoard.Settings.Setting(Overlay.Interactive.*)`](#elements-in-ScoreBoard.Settings.Setting(Overlay.Interactive.*))
 - [Elements in `ScoreBoard.Twitter`](#elements-in-scoreboardtwitter)
 - [Elements in `ScoreBoard.Twitter.ConditionalTweet(*)`](#elements-in-scoreboardtwitterconditionaltweet)
 - [Elements in `ScoreBoard.Twitter.FormatSpecifier(*)`](#elements-in-scoreboardtwitterformatspecifier)
@@ -516,7 +516,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `Setting(_id_)` | string     | yes      |            |                     |
 
 
-## Elements in `ScoreBoardSettingsSettingOverlayInteractive`
+## Elements in `ScoreBoard.Settings.Setting(Overlay.Interactive.*)`
 | Name            | Value Type | Writable | Versions   | Notes               |
 | --------------- | ---------- | -------- | ---------- | ------------------- |
 | `Clock`            | string     | Yes| from 4.1.1 | "On" show the Clock, "" empty to Show OFF |
