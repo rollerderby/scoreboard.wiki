@@ -21,6 +21,7 @@ This gives an overview of all the channels/keys used in the WS communication bet
 - [Elements in `ScoreBoard.Rulesets.RuleDefinition(*)`](#elements-in-scoreboardrulesetsruledefinition)
 - [Elements in `ScoreBoard.Rulesets.Ruleset(*)`](#elements-in-scoreboardrulesetsruleset)
 - [Elements in `ScoreBoard.Settings`](#elements-in-scoreboardsettings)
+- [Elements in `ScoreBoard.Settings.Setting(Overlay.Interactive.*)`](#elements-in-scoreboardsettingsOverlayInteractive)
 - [Elements in `ScoreBoard.Twitter`](#elements-in-scoreboardtwitter)
 - [Elements in `ScoreBoard.Twitter.ConditionalTweet(*)`](#elements-in-scoreboardtwitterconditionaltweet)
 - [Elements in `ScoreBoard.Twitter.FormatSpecifier(*)`](#elements-in-scoreboardtwitterformatspecifier)
@@ -513,6 +514,18 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `Id`            | string     | no       | from 4.1.1 | always empty string |
 | `Readonly`      | bool       | no       | from 4.1.1 |                     |
 | `Setting(_id_)` | string     | yes      |            |                     |
+
+
+## Elements in `scoreboardsettingsOverlayInteractive`
+| Name            | Value Type | Writable | Versions   | Notes               |
+| --------------- | ---------- | -------- | ---------- | ------------------- |
+| `Clock`            | string     | Yes| from 4.1.1 | "On" show the Clock, "" empty to Show OFF |
+| `Score`            | string     | Yes| from 4.1.1 | "On" show the Score, "" empty to Show OFF |
+| `ShowJammers`            | string     | Yes| from 4.1.1 | "On" show the Jammers, "" empty to Show OFF |
+| `Panel`      | string     | Yes| from 4.1.1 |   PPJBox, RosterTeam1, RosterTeam2, PenaltyTeam1, PenaltyTeam2, LowerThird, Upcoming, "" empty to Show OFF                  |
+
+
+
 
 ## Elements in `ScoreBoard.Twitter`
 
