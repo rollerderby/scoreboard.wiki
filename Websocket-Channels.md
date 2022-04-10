@@ -524,8 +524,20 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `ShowJammers`            | string     | Yes| from 4.1.1 | "On" show the Jammers, "" empty to Show OFF |
 | `Panel`      | string     | Yes| from 4.1.1 |   PPJBox, RosterTeam1, RosterTeam2, PenaltyTeam1, PenaltyTeam2, LowerThird, Upcoming, "" empty to Show OFF                  |
 
+Here is an exemple of WS request to show Roster of T1 :
+
+_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Panel)","value":"RosterTeam1","flag":""}_
+
+Show Off :
+_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Panel)","value":"","flag":""}_
 
 
+Here is an exemple of WS request to show ON the Clock :
+
+_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Clock)","value":"On","flag":""}_
+
+Show OFF the Clock :
+_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Clock)","value":"","flag":""}_
 
 ## Elements in `ScoreBoard.Twitter`
 
