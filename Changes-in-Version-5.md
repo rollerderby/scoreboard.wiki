@@ -1,4 +1,4 @@
-The biggest change in CRG 5 is that CRG now allows preparing games ahead of time and post-processing after the display has moved to the next game. This neccessitated a substantial redesign of out-of-game procedures and internal data structures. In-game operation was not altered significantly.
+The biggest change in CRG 5 is that CRG now allows preparing games ahead of time and post-processing after the display has moved to the next game. This necessitated a substantial redesign of out-of-game procedures and internal data structures. In-game operation was not altered significantly.
 
 # Update procedure
 
@@ -14,8 +14,11 @@ CRG 5 can import CRG 4 data files and autosaves. However, it is still recommende
 
 ## Scoreboard Operator
 
+* CRG now supports WFTDA rules on late score changes: If a jam's score is changed after the end of the following Jam (or its start in the last 2 minutes of the game) a corresponding OS offset will be added to the jam.
+  * Offset values and reasons can be edited, added, and removed by clicking on the jam score.
+  * This behavior can be disabled in the ruleset.
 * The "Team/Time" tab has been renamed to "Controls".
-* The "Teams" and "Rulesets" tab now only allow editing teams and ruleset for the current game. "Up/Donwload" has been removed and tabs to edit IGRF data and sheets have been added. See the section on data management below for a description of these tabs.
+* The "Teams" and "Rulesets" tab now only allow editing teams and ruleset for the current game. "Up/Download" has been removed and tabs to edit IGRF data and sheets have been added. See the section on data management below for a description of these tabs.
 * A button to set (and check) Auto End Jam has been added to the button list at the top of the operator screen. When it is disabled (which is recommended) and the Jam clock has run down the "Stop Jam" button will turn orange to notify the operator that the jam is still marked as ongoing. (Very) early notice: The Auto End Jam setting will be disabled by default in CRG 6.
 * Another early notice: Replace on Undo will be enabled by default in CRG 6.
 * The "Start New Game" dialog allows selecting a previously prepared or a partially run game in addition to setting one up ad-hoc.
@@ -53,8 +56,8 @@ When a new game is started, Operator and (P)(L)T screens do not automatically sw
 * When deleting games, the corresponding game data files (both JSON and statsbook) will not be deleted.
   * This implies it is safe to delete a game after you completed the statsbook as you can reimport the corresponding JSON file should the need for any adjustments arise.
   * Having many games residing in the scoreboard causes notable slowdown on startup and screen load. Thus it is recommended to clean up the previous event's games when setting up for a new one.
-  * When you delete the current game (the one on the main display), a new game with two unnamed teams will be created as there always has to be a current game for technichal reasons.
-* When deleting teams or rulesets you can only reimport them if you explicitly dowloaded a data file containing them.
+  * When you delete the current game (the one on the main display), a new game with two unnamed teams will be created as there always has to be a current game for technical reasons.
+* When deleting teams or rulesets you can only reimport them if you explicitly downloaded a data file containing them.
   * Slowdown from a large number of teams or rulesets is not expected to happen, so cleanups for these can be done a lot more lenient than for games.
   * When fewer than 2 teams are present on startup a "Black" and a "White" team are automatically created.
 
@@ -80,7 +83,7 @@ This tab allows you to edit all the data found on the IGRF (except for teams) an
   * If the game has run its full length this will simply mark the score as official. (So you don't have to load the game into the main display if the SBO forgot to do so.)
   * If the game has not run its full length this will mark the game as having ended prematurely and allow you to enter/edit the reason below the event/venue information.
     * You can only mark a game as having ended prematurely when it is in a timeout or intermission.
-    * You can undo this by unmarking "Offical Score" on the main game controls (if the game is the currently active one).
+    * You can undo this by unmarking "Official Score" on the main game controls (if the game is the currently active one).
 * The buttons below the game name allow generating and downloading the game data JSON and statsbook files.
   * Before the score is official the JSON file will be updated whenever a jam or timeout ends. Afterwards it will be updated on every change (except clock ticks) until the first time it is manually updated using the "Update" button on the IGRF tab.
   * After the first manual update the json file is only updated when "Update" is pressed again. It is recommended to do a manual update once you are done processing the sheets to protect the data file from accidental changes.
@@ -105,7 +108,7 @@ Each team can either be a "Custom Team" or linked to one of the stored teams.
 * When a team is linked to a stored team, there is a button to toggle data sync between this team and the stored team. When this is active any changes made here are copied to the stored team and vice versa.
   * If more per-game teams are connected to the same stored team with sync active, changes are copied to/from them as well.
   * Alternate names, colors, and skater flags are only copied on initial load but not synced.
-  * For uniform colors, new colors added to the stored team are added to the dropdown here but nothing is transfered the other way.
+  * For uniform colors, new colors added to the stored team are added to the dropdown here but nothing is transferred the other way.
   * When the game starts, sync is automatically disabled. You can reenable it if needed afterwards but it is recommended to disable it again once the change you want to sync has been made.
 * For custom teams there is a button that allows storing them. After clicking you get a popup where you can select a team to merge this team with or the option to store it as a new team.
 * Before the game has started you can load in a stored team by selecting it in the dropdown. This will replace all team data and also activate data sync.
@@ -130,7 +133,7 @@ The various places in the scoreboard will then use the following names (when mul
 * Main display: `scoreboard` alternate name, display name
 * Stream Overlay: `overlay` alternate name, display name
 * Penalty Whiteboard: `scoreboard` alternate name, uniform color, display name
-* Operator Screeen, (P)(L)T input screens: `operator` alternate name, uniform color, display name
+* Operator Screen, (P)(L)T input screens: `operator` alternate name, uniform color, display name
 * Twitter %t1n, %t2n: display name
 * Twitter %t1Nt, %t2Nt: `twitter` alternate name, initials
 * Data Management screen: full name
@@ -175,7 +178,7 @@ This screen is the edit portion of the old rulesets management screen. Fields to
 
 ## Defaults
 
-The defaults are no longer configured via a file but have been incorporated into the code. This ensures that anything is configured even when starting with an incomplete autosave (e.g. after upgrading).
+The defaults are no longer configured via a file but have been incorporated into the code. This ensures that everything is configured even when starting with an incomplete autosave (e.g. after upgrading).
 
 ## JSON/WS changes
 
