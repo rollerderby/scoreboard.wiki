@@ -1,4 +1,4 @@
-This gives an overview of all the channels/keys used in the WS communication between backend and frontend and in exported JSON files.
+This gives an overview of all the channels/keys used in the WS communication between backend and frontend and in exported JSON files. For documentation on how to use them see [[WebSocket Commands]].
 
 - [Elements in `ScoreBoard`](#elements-in-scoreboard)
 - [Elements in `ScoreBoard.Game(*)` and `ScoreBoard.CurrentGame`](#elements-in-scoreboardgame-and-scoreboardcurrentgame)
@@ -21,7 +21,7 @@ This gives an overview of all the channels/keys used in the WS communication bet
 - [Elements in `ScoreBoard.Rulesets.RuleDefinition(*)`](#elements-in-scoreboardrulesetsruledefinition)
 - [Elements in `ScoreBoard.Rulesets.Ruleset(*)`](#elements-in-scoreboardrulesetsruleset)
 - [Elements in `ScoreBoard.Settings`](#elements-in-scoreboardsettings)
-- [Elements in `ScoreBoard.Settings.Setting(Overlay.Interactive.*)`](#elements-in-ScoreBoard.Settings.Setting(Overlay.Interactive.*))
+  - [Setting Ids used by CRG](#setting-ids-used-by-crg)
 - [Elements in `ScoreBoard.Twitter`](#elements-in-scoreboardtwitter)
 - [Elements in `ScoreBoard.Twitter.ConditionalTweet(*)`](#elements-in-scoreboardtwitterconditionaltweet)
 - [Elements in `ScoreBoard.Twitter.FormatSpecifier(*)`](#elements-in-scoreboardtwitterformatspecifier)
@@ -515,29 +515,56 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `Readonly`      | bool       | no       | from 4.1.1 |                     |
 | `Setting(_id_)` | string     | yes      |            |                     |
 
+### Setting Ids used by CRG
 
-## Elements in `ScoreBoard.Settings.Setting(Overlay.Interactive.*)`
-| Name            | Value Type | Writable | Versions   | Notes               |
-| --------------- | ---------- | -------- | ---------- | ------------------- |
-| `Clock`            | string     | Yes| from 4.1.1 | "On" show the Clock, "" empty to Show OFF |
-| `Score`            | string     | Yes| from 4.1.1 | "On" show the Score, "" empty to Show OFF |
-| `ShowJammers`            | string     | Yes| from 4.1.1 | "On" show the Jammers, "" empty to Show OFF |
-| `Panel`      | string     | Yes| from 4.1.1 |   PPJBox, RosterTeam1, RosterTeam2, PenaltyTeam1, PenaltyTeam2, LowerThird, Upcoming, "" empty to Show OFF                  |
-
-Here is an exemple of Low Level WS request to show Roster of T1 :
-
-_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Panel)","value":"RosterTeam1","flag":""}_
-
-Show Off :
-_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Panel)","value":"","flag":""}_
-
-
-Here is an exemple of Low Level WS request to show ON the Clock :
-
-_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Clock)","value":"On","flag":""}_
-
-Show OFF the Clock :
-_{"action":"Set","key":"ScoreBoard.Settings.Setting(Overlay.Interactive.Clock)","value":"","flag":""}_
+| Id                                             | Values                                                                                                  | Versions     | Notes                                                          |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------ | -------------------------------------------------------------- |
+| `Overlay.Interactive.BackgroundColor`          | color name or color value                                                                               |              | default: `transparent`                                         |
+| `Overlay.Interactive.Clock`                    | `On`, `Off`                                                                                             |              | default: `On`                                                  |
+| `Overlay.Interactive.LowerThird.Line1`         | text                                                                                                    |              | default: empty                                                 |
+| `Overlay.Interactive.LowerThird.Line2`         | text                                                                                                    |              | default: empty                                                 |
+| `Overlay.Interactive.LowerThird.Style`         | `ColourDefault`, `ColourTeam1`, `ColourTeam2`                                                           |              | default: `ColourDefault`                                       |
+| `Overlay.Interactive.Panel`                    | empty, `PPJBox`, `RosterTeam1`, `RosterTeam2`, `PenaltyTeam1`, `PenaltyTeam2`, `LowerThird`, `Upcoming` |              | default: empty                                                 |
+| `Overlay.Interactive.Score`                    | `On`, `Off`                                                                                             |              | default: `On`                                                  |
+| `Overlay.Interactive.ShowJammers`              | `On`, `Off`                                                                                             |              | default: `On`                                                  |
+| `Overlay.Interactive.ShowLineups`              | `On`, `Off`                                                                                             | from 5.0     | default: `On`                                                  |
+| `Overlay.Interactive.ShowAllNames`             | `On`, `Off`                                                                                             | from 5.0     | default: `Off`                                                 |
+| `ScoreBoard.AutoStart`                         | empty, `Jam`, `Timeout`                                                                                 | from 5.0     | default: empty                                                 |
+| `ScoreBoard.AutoStartBuffer`                   | time                                                                                                    | from 5.0     | default: `0:02`                                                |
+| `ScoreBoard.AutoEndJam`                        | `true`, `false`                                                                                         | from 5.0     | default: `true` (will change in 6.0)                           |
+| `ScoreBoard.AutoEndTTO`                        | `true`, `false`                                                                                         | from 5.0     | default: `false`                                               |
+| `ScoreBoard.ClockAfterTimeout`                 | `Lineup`, `Timeout`                                                                                     |              | default: `Lineup`                                              |
+| `ScoreBoard.Clock.Sync`                        | `true`, `false`                                                                                         |              | default: `true`                                                |
+| `ScoreBoard.Game.DefaultNameFormat`            | format string                                                                                           | from 5.0     | default: `%G %d %1 vs. %2 (%s: %S)`                            |
+| `ScoreBoard.Intermission.PreGame`              | text                                                                                                    |              | default: `Time To Derby`                                       |
+| `ScoreBoard.Intermission.Intermission`         | text                                                                                                    |              | default: `Intermission`                                        |
+| `ScoreBoard.Intermission.Unofficial`           | text                                                                                                    |              | default: `Unofficial Score`                                    |
+| `ScoreBoard.Intermission.Official`             | text                                                                                                    |              | default: `Final Score`                                         |
+| `ScoreBoard.Penalties.ForceServed`             | `true`, `false`                                                                                         | before 4.1.1 | default: `false`                                               |
+| `ScoreBoard.Penalties.UseLT`                   | `true`, `false`                                                                                         | from 4.1.1   | default: `false`                                               |
+| `ScoreBoard.Stats.InputFile`                   | path                                                                                                    | from 5.0     | default: empty                                                 |
+| `ScoreBoard.Operator_Default.StartStopButtons` | `true`, `false`                                                                                         |              | default: `false`                                               |
+| `ScoreBoard.Operator_Default.TabBar`           | `true`, `false`                                                                                         |              | default: `true`                                                |
+| `ScoreBoard.Operator_Default.ReplaceButton`    | `true`, `false`                                                                                         |              | default: `false` (will change in 6.0)                          |
+| `ScoreBoard.Operator__*.StartStopButtons`      | `true`, `false`                                                                                         |              | default: `false`                                               |
+| `ScoreBoard.Operator__*.TabBar`                | `true`, `false`                                                                                         |              | default: `true`                                                |
+| `ScoreBoard.Operator__*.ReplaceButton`         | `true`, `false`                                                                                         |              | default: `false`  (will change in 6.0)                         |
+| `ScoreBoard.Preview_BoxStyle`                  | empty, `box_flat`, `box_flat_bright`                                                                    |              | default: `box_flat_bright`                                     |
+| `ScoreBoard.Preview_CurrentView`               | `scoreboard`, `whiteboard`, `image`, `video`, `html`                                                    |              | default: `scoreboard`                                          |
+| `ScoreBoard.Preview_CustomHtml`                | path                                                                                                    |              | default: `/customhtml/fullscreen/example.html`                 |
+| `ScoreBoard.Preview_Image`                     | path                                                                                                    |              | default: `/images/fullscreen/test-image.png` (changed in 5.0)  |
+| `ScoreBoard.Preview_HideLogos`                 | `true`, `false`                                                                                         |              | default: `false`                                               |
+| `ScoreBoard.Preview_SidePadding`               | empty or number (in %)                                                                                  |              | default: empty                                                 |
+| `ScoreBoard.Preview_SwapTeams`                 | `true`, `false`                                                                                         |              | default: `false`                                               |
+| `ScoreBoard.Preview_Video`                     | path                                                                                                    |              | default: `/videos/fullscreen/test-video.webm` (changed in 5.0) |
+| `ScoreBoard.View_BoxStyle`                     | empty, `box_flat`, `box_flat_bright`                                                                    |              | default: `box_flat_bright`                                     |
+| `ScoreBoard.View_CurrentView`                  | `scoreboard`, `whiteboard`, `image`, `video`, `html`                                                    |              | default: `scoreboard`                                          |
+| `ScoreBoard.View_CustomHtml`                   | path                                                                                                    |              | default: `/customhtml/fullscreen/example.html`                 |
+| `ScoreBoard.View_HideLogos`                    | `true`, `false`                                                                                         |              | default: `false`                                               |
+| `ScoreBoard.View_Image`                        | path                                                                                                    |              | default: `/images/fullscreen/test-image.png` (changed in 5.0)  |
+| `ScoreBoard.View_SidePadding`                  | empty or number (in %)                                                                                  |              | default: empty                                                 |
+| `ScoreBoard.View_SwapTeams`                    | `true`, `false`                                                                                         |              | default: `false`                                               |
+| `ScoreBoard.View_Video`                        | path                                                                                                    |              | default: `/videos/fullscreen/test-video.webm` (changed in 5.0) |
 
 ## Elements in `ScoreBoard.Twitter`
 
