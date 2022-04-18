@@ -2,7 +2,7 @@
 
 CRG comes with a bundled library to allow frontend screens to set or retrieve information in the backend state via the Websocket protocol. This page will document the basic syntax of the commands used for this purpose.
 
-If you can't use this library, e.g. because you are using a different language, see the section on the low level Websocket commands below.
+If you can't use this library, e.g. because you are using a different programming language, see the section on the low level Websocket commands below.
 
 In order to use the library, the following scripts must be loaded.  This will usually be via a `<script>` command in the HTML file.
 
@@ -33,7 +33,7 @@ The `WS.Register()` command is used to establish a listener for a given channel 
 Simply registers the channel for listening.  
 
 ```javascript
-WS.Register( "ScoreBoard.Clock(Period).Time");
+WS.Register( "ScoreBoard.CurrentGame.Clock(Period).Time");
 ```
 
 ### WS.Register( [ "_channel1_", "_channel2_", "_channel3_" ]);
@@ -41,8 +41,8 @@ WS.Register( "ScoreBoard.Clock(Period).Time");
 Registers a group of channels.
 
 ```javascript
-WS.Register( ["ScoreBoard.Clock(Period).Time", 
-              "ScoreBoard.Clock(Jam).Time"
+WS.Register( ["ScoreBoard.CurrentGame.Clock(Period).Time", 
+              "ScoreBoard.CurrentGame.Clock(Jam).Time"
             ]);
 ```
 
@@ -51,17 +51,17 @@ WS.Register( ["ScoreBoard.Clock(Period).Time",
 Registers a channel for listening and sets a callback function which is executed every time the value of the channel changes.  For example, this could be used to update a scoreboard display every time a score value changes:
 
 ```javascript
-WS.Register( "ScoreBoard.Period(1).Jam(13).TeamJam(2).Score", function(k, v) {
+WS.Register( "ScoreBoard.CurrentGame.Period(1).Jam(13).TeamJam(2).Score", function(k, v) {
     updateScore(k,v);
 })
 ```
 
-This example would call the `update score` function each time team 1's score changed. The first variable, usually called `k` or `key`, passes the name of the channel that was updated.  The second variable, usually called `v` or `value`, passes the value the channel was changed to. The key and value will be passed into the function using whatever names are declared in the "function" definition.
+This example would call the `updateScore` function each time team 1's score changed. The first variable, usually called `k` or `key`, passes the name of the channel that was updated.  The second variable, usually called `v` or `value`, passes the value the channel was changed to. The key and value will be passed into the function using whatever names are declared in the "function" definition.
 
 In this example, if Team 2's jam score in Period 1 Jam 13 changed to 3, the following command would be executed:
 
 ```javascript
-updateScore( "ScoreBoard.Period(1).Jam(13).TeamJam(2).Score", 3);
+updateScore( "ScoreBoard.CurrentGame.Period(1).Jam(13).TeamJam(2).Score", 3);
 ```
 
 ### WS.Register( [ "_channel1_", "_channel2_", "_channel3_" ], function( _key_, _value_) { _callback function_ });
@@ -69,9 +69,9 @@ updateScore( "ScoreBoard.Period(1).Jam(13).TeamJam(2).Score", 3);
 Registers a listener to execute the same callback function if ANY of the channels in the list change.
 
 ```javascript
-WS.Register([ "ScoreBoard.Clock(Period).Running",
-              "ScoreBoard.Clock(Jam).Running",
-              "ScoreBoard.Clock(Intermission).Running"
+WS.Register([ "ScoreBoard.CurrentGame.Clock(Period).Running",
+              "ScoreBoard.CurrentGame.Clock(Jam).Running",
+              "ScoreBoard.CurrentGame.Clock(Intermission).Running"
             ], function(k,v) {
                 manageClocks(k,v);
             });
@@ -84,27 +84,27 @@ The `k` or `key` parameter is used here to allow the callback function to determ
 Any properties which are children of a registered channel can also be accessed without a further registration.  For example,
 
 ```javascript
-WS.Register( "ScoreBoard.Team(1).Skater");
+WS.Register( "ScoreBoard.CurrentGame.Team(1)");
 ```
 
-will allow the script to access the property `ScoreBoard.Team(1).Skater.Number`.
+will allow the script to access the property `ScoreBoard.CurrentGame.Team(1).Score`.
 
 ### Wildcards
 
 An asterisk may be used as a wildcard for values in parentheses.
 
 ```javascript
-WS.Register( "ScoreBoard.Team(*).Name");
+WS.Register( "ScoreBoard.CurrentGame.Team(*).Name");
 ```
 
-will allow the script to acces either `ScoreBoard.Team(1).Name` or `ScoreBoard.Team(2).Name`.
+will allow the script to acces either `ScoreBoard.CurrentGame.Team(1).Name` or `ScoreBoard.CurrentGame.Team(2).Name`.
 
 ### Enriched keys
 
 If you register multiple keys, keys with wildcards or keys with child properties to a callback function, you will commonly have to access parts of the key in your callback funtion. In order to do so without lots of string parsing, you can access these parts via the key variable as shown:
 
 ```javascript
-WS.Register( "ScoreBoard.Team(*).Skater(*)", function(k,v) {
+WS.Register( "ScoreBoard.CurrentGame.Team(*).Skater(*)", function(k,v) {
     updateSkater(k,v);
 });
 
@@ -117,24 +117,25 @@ function updateSkater(k,v){
 
 The variable `team` now contains the value of the first wildcard, the variable `skater` contains the value of the second wildcard. If the update concerns a penalty, `penalty` will contain the id of the penalty otherwise it will be undefined.
 
-`k.field` will contain the part of the key after the last period and `k.parts` will contain an array of all the parts separated by periods without the parentheses and their content. So `parts[0]` will be `ScoreBoard`, `part[1]` will be `'Team'`, `part[2]` will be `'Skater'` and `part[3]`, and following will vary between updates.
+`k.field` will contain the part of the key after the last period and `k.parts` will contain an array of all the parts separated by periods without the parentheses and their content. So `parts[0]` will be `ScoreBoard`, `part[1]` will be `CurrentGame`, `part[2]` will be `'Team'`, `part[3]` will be `'Skater'` and `part[4]`, and following will vary between updates.
 
-As an example, for the key `ScoreBoard.Team(1).Skater(abcdefg).Penalty(2).Code` the values accessible through the enriched key `k` would be:
+As an example, for the key `ScoreBoard.CurrentGame.Team(1).Skater(abcdefg).Penalty(2).Code` the values accessible through the enriched key `k` would be:
 
 - `k.ScoreBoard`: `''`
+- `k.CurrentGame`: `''`
 - `k.Team`: `'1'`
 - `k.Skater`: `'abcdefg'`
 - `k.Penalty`: `'2'`
 - `k.Code`: `''`
 - `k.field`: `Code`
-- `k.parts`: `['ScoreBoard', 'Team', 'Skater', 'Penalty', 'Code']`
+- `k.parts`: `['ScoreBoard', 'CurrentGame', 'Team', 'Skater', 'Penalty', 'Code']`
 
 Note that the ids will always be returned as strings, even if they represent a numeric value.
 And remember that javascript is case sensitive! `k.team` would not have worked in this case nor would `k.Field` have.
 
 ## Get State Values
 
-Once a channel is registered, its value can be retrieved.  This includes from functions that are NOT callback functions for the channel. This is accompished via the `WS.state()` command.
+Once a channel is registered, its value can be retrieved.  This includes from functions that are NOT callback functions for the channel. This is accompished via the `WS.state` command.
 
 ```javascript
 WS.state[ _channel_ ]
@@ -145,10 +146,10 @@ This returns the value of a registered channel. It returns `undefined` for unreg
 Example:
 
 ```javascript
-WS.Register( "ScoreBoard.Team(1).Score");
+WS.Register( "ScoreBoard.CurrentGame.Team(1).Score");
 
 manageScore(k, v) {
-    var score = WS.state["ScoreBoard.Team(1).Score"];
+    var score = WS.state["ScoreBoard.CurrentGame.Team(1).Score"];
 }
 ```
 
@@ -165,7 +166,7 @@ Channels do NOT need to be registered in advance to use the `WS.Set()` command.
 Example:
 
 ```javascript
-WS.Set("ScoreBoard.Team(1).TripScore", 4);
+WS.Set("ScoreBoard.CurrentGame.Team(1).TripScore", 4);
 ```
 
 This will set the score for team 1's current scoring trip to 4 (and update all dependent values like the team's jam score and total score).
@@ -179,17 +180,17 @@ For channels with numeric values you can also use `WS.Set()` to change the value
 Example:
 
 ```javascript
-WS.Set("ScoreBoard.Team(1).TripScore", -1, 'change');
+WS.Set("ScoreBoard.CurrentGame.Team(1).TripScore", -1, 'change');
 ```
 
-This will reduce the score of team 1's current scorint trip by 1 (and also update all dependent values).
+This will reduce the score of team 1's current scoring trip by 1 (and also update all dependent values).
 
 ### Commands
 
 There are also some channels that do not have values but are used to issue commands. These commands are executed by setting their value to true. For example:
 
 ```javascript
-WS.Set('ScoreBoard.StartJam', true);
+WS.Set('ScoreBoard.CurrentGame.StartJam', true);
 ```
 
 # Low level Websocket interface
@@ -208,8 +209,8 @@ The register action specifies state that the client is interested in knowing and
 {
   "action": "Register",
   "paths": [
-    "ScoreBoard.Team(*).Skater",
-    "ScoreBoard.Clock(Jam).Number"
+    "ScoreBoard.CurrentGame.Team(*).Skater",
+    "ScoreBoard.CurrentGame.Clock(Jam).Number"
   ]
 }
 ```
@@ -225,7 +226,7 @@ Set allows the browser to store state. For example:
 ```json
 {
   "action": "Set",
-  "key": "ScoreBoard.Team(1).TripScore",
+  "key": "ScoreBoard.CurrentGame.Team(1).TripScore",
   "value": -1,
   "flag": "change"
 }
@@ -235,7 +236,7 @@ The `key` must be the full name of a channel, and values must be valid for the g
 
 Valid `flag`s are `change` and `reset`. `change` can be used for any numerical value and will cause the element to be changed by the given value instead of set to it. `reset` currently only has an effect for the time on a clock which will be reset it to its initial value.
 
-If the value changes and a WS client (includng the one sending the request) is registered for `ScoreBoard.CurrentGame.Team(1).Score`, it will be informed about the new value. If the command does not result in a changed value for any reason no notifications will be sent out.
+If the value changes and a WS client (including the one sending the request) is registered for `ScoreBoard.CurrentGame.Team(1).Score`, it will be informed about the new value. If the command does not result in a changed value for any reason no notifications will be sent out.
 
 ### StartNewGame
 

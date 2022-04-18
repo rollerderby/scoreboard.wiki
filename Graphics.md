@@ -2,24 +2,24 @@
 
 # Full-Screen Images
 
-Full-screen images should be the same resolution as the projector.
+Full-screen images should be the same resolution as the projector for best quality. Other sizes will be scaled.
+
+They are stored in:
+
+`html\images\fullscreen`
 
 # Sponsor Banners
 
-Ad images should be 1600x320, or aspect ratio 5:1.
+Ad images should be aspect ratio 5:1 (e.g. 1600x320).
 
-Images should be copied into this folder:
+They are stored in:
 
 `html\images\sponsor_banner`
 
 # Team Logos
 
-Team Logo images should be 640x240, or aspect ratio 2.667:1.
+Team Logo images should be aspect ratio 2.667:1 (e.g. 640x240).
 
-Images should be copied into this folder:
+They are stored in:
 
 `html\images\teamlogo`
-
-# Custom Scoreboard View Backgrounds
-
-See [[Customizing the Scoreboard View Manually]].

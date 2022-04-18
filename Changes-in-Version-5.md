@@ -19,16 +19,21 @@ CRG 5 can import CRG 4 data files and autosaves. However, it is still recommende
   * This behavior can be disabled in the ruleset.
 * The "Team/Time" tab has been renamed to "Controls".
 * The "Teams" and "Rulesets" tab now only allow editing teams and ruleset for the current game. "Up/Download" has been removed and tabs to edit IGRF data and sheets have been added. See the section on data management below for a description of these tabs.
-* A button to set (and check) Auto End Jam has been added to the button list at the top of the operator screen. When it is disabled (which is recommended) and the Jam clock has run down the "Stop Jam" button will turn orange to notify the operator that the jam is still marked as ongoing. (Very) early notice: The Auto End Jam setting will be disabled by default in CRG 6.
+* A button to set (and check) Auto End Jam has been added to the button list at the top of the operator screen. When it is disabled (which is recommended but currently not the default) and the Jam clock has run down the "Stop Jam" button will turn orange to notify the operator that the jam is still marked as ongoing. (Very) early notice: The Auto End Jam setting will be disabled by default in CRG 6.
 * Another early notice: Replace on Undo will be enabled by default in CRG 6.
 * The "Start New Game" dialog allows selecting a previously prepared or a partially run game in addition to setting one up ad-hoc.
+* When starting an ad-hoc game it's possible to create a new team instead of selecting a previously prepared one.
 * Setting "Official Score" before the game has run its full scheduled duration will mark the game as having ended prematurely. You can enter a reason for the end on the IGRF tab (see below).
   * This can only be done during a timeout or intermission.
-  * Unsetting "Offical score" again will allow you to continue the game.
+  * Unsetting "Official score" again will allow you to continue the game.
   
 ## Lineup Tracker
 
 * Clicking on a jam number will fill the current lineup with skaters from that jam. (Positions already filled will not be overwritten.) There is an icon in the jam number cell hinting at this functionality.
+
+## Penalty Tracker
+
+* When a Skater is marked as Captain this will be indicated with a small "C" in the top left corner of the cell with their number.
 
 ## Switching games
 
@@ -36,9 +41,13 @@ When a new game is started, Operator and (P)(L)T screens do not automatically sw
 
 # Display
 
+## Whiteboard Display
+
+* When a Skater is marked as Captain this will be indicated with a small "C" in the top left corner of the cell with their number.
+
 ## Stream Overlay
 
-* The overlay can now display lineups. They can either be shown as numbers only, Jammer names and Blocker numbers, or all names.
+* The overlay can now display lineups. They can either be shown as numbers only, Jammer names and Blocker numbers (default), or all names.
   * When displaying lineups it will also be indicated when a skater is penalized or sitting in the box, including penalty code(s).
 
 # Data Management
@@ -55,11 +64,10 @@ When a new game is started, Operator and (P)(L)T screens do not automatically sw
 * These allow you to download or delete the elements indicated on the buttons. "Selected" refers to the selection made in the "Games", "Teams", and "Rulesets" sections below.
 * When deleting games, the corresponding game data files (both JSON and statsbook) will not be deleted.
   * This implies it is safe to delete a game after you completed the statsbook as you can reimport the corresponding JSON file should the need for any adjustments arise.
-  * Having many games residing in the scoreboard causes notable slowdown on startup and screen load. Thus it is recommended to clean up the previous event's games when setting up for a new one.
+  * Having too many games residing in the scoreboard may cause slowdown on startup and screen load. Thus it is recommended to clean up old games from time to time.
   * When you delete the current game (the one on the main display), a new game with two unnamed teams will be created as there always has to be a current game for technical reasons.
 * When deleting teams or rulesets you can only reimport them if you explicitly downloaded a data file containing them.
   * Slowdown from a large number of teams or rulesets is not expected to happen, so cleanups for these can be done a lot more lenient than for games.
-  * When fewer than 2 teams are present on startup a "Black" and a "White" team are automatically created.
 
 ### Games, Teams, and Rulesets sections
 
@@ -87,12 +95,13 @@ This tab allows you to edit all the data found on the IGRF (except for teams) an
 * The buttons below the game name allow generating and downloading the game data JSON and statsbook files.
   * Before the score is official the JSON file will be updated whenever a jam or timeout ends. Afterwards it will be updated on every change (except clock ticks) until the first time it is manually updated using the "Update" button on the IGRF tab.
   * After the first manual update the json file is only updated when "Update" is pressed again. It is recommended to do a manual update once you are done processing the sheets to protect the data file from accidental changes.
+    * Manual updates before the game will not inhibit automatic updates after the game.
   * The statsbook file will only be generated on manual updates and only if a blank WFTDA statsbook has been set up.
     * In order to generate statsbooks you have to download a blank copy of the January 2019 version of the WFTDA statsbook (US letter and A4 both work) and tell CRG where to find it in the settings tab/page.
       * If you put the statsbook file in the base folder of your CRG installation you can simply enter the filename in the setting. If it is in a subfolder you have to give a relative path (without leading / or \\).
-    * Generating a statsbook will take some time (possibly well over a minute depending on the amount of data and your computer's speed). The "Last Updated" field will be updated after generation is complete so you can use this to check if its done.
+    * Generating a statsbook will take some time (possibly well over a minute depending on the amount of data and your computer's speed). The "Last Updated" field will be updated after generation is complete so you can use this to check if it's done.
     * While statsbook generation has been implemented in a way that should minimize interference with other operation, it may still cause some lag on slower computers simply due to the processor load it causes. On such computers it is recommended to only generated statsbook during sufficiently long stoppages of gameplay (e.g at half time). If you still want to update the JSON file before that, you can temporarily unset the path to the blank statsbook.
-  * The generated files are also available in the "Game Data" tab of the File management screen.
+  * The generated files are also available in the "Game Data" tab of the File management screen and will remain available there after the game is deleted from internal storage.
 * The next section contains the event/venue information from the top of the IGRF.
   * If you enter a date and start time before loading the game it will be used to set up "Time to Derby".
     * If date and/or time are not set they will be filled on game start.
@@ -122,7 +131,8 @@ In addition to the league name, team name, uniform color, and alternate names th
   * If league name and team name are both set and different the full name is "\<League Name\> - \<Team Name\>".
   * If league name and team name are both set and equal the full name is the same.
   * If either league or team name is set but the other isn't the full name is the name that is set.
-  * If neither league nor team name is set the full name is "Unnamed Team".
+  * (Per game teams only) If neither league nor team name is set but a uniform color is, that is used as full name.
+  * If neither league nor team name (nor a uniform color) is set the full name is "Unnamed Team".
 * The display name is either league, team, or full name. Which one it is can be configured in the settings. The default is league name.
   * If the configured name is empty the full name will be used instead.
 * The name used for game data files behaves the same as the display name but can be configured independently.
@@ -160,7 +170,7 @@ This screen is the edit section of the old teams management screen. The only dif
 
 ## Edit Ruleset screen
 
-This screen is the edit portion of the old rulesets management screen. Fields to edit name and parent have been added and the delete button has been removed.
+This screen is the edit portion of the old rulesets management screen. Fields to edit name and parent have been added and all changes are written imediately instead of needing an update button.
 
 ## Files screen
 

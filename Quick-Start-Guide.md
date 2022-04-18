@@ -9,11 +9,13 @@ These instructions are intended to get you up and running as fast as possible wi
 
 For instructions on how to accomplish this, see [[Installing the Scoreboard Software]].
 
-## Initial Setup
+## Setting up a game
 
-After logging in, you will be viewing the **Team/Time** tab. The first thing to do is reset the scoreboard controls in case information from an old game is still present. Click the **Start New Game** button. Select both teams (or Black and White if your teams are not present) and optionally enter the start time. Click **Start Game**. If you entered a start time the Time To Derby clock will display on the scoreboard and begin counting down.
+After logging in, you will be viewing the **Controls** tab. Click the **Start New Game** button. If your game is present in the dropdown under **Start a prepared game**, select it and click the **Start Game** button below it. You can then continue with the next section.
 
-Next, if your Teams were not present in the selection, define the team names on the control panel. Click on the name of the team in the upper left, which should be _Black_. The **Team Name** and **Alternate Name** fields will appear. Highlight the text in the **Team Name** field that says _Black_, type in the name for the team, and press Enter on the keyboard. Repeat these steps for _White_ on the upper right.
+If your game has not been prepared, select both teams (or Black and White if your teams are not present) and optionally enter the start time. Click the **Start Game** button below these settings. If you entered a start time the Time To Derby clock will display on the scoreboard and begin counting down.
+
+Next, if your Teams were not present in the selection and you don't want them to be displayed as _Black_ and _White_, you have to set the team names. In order to do this switch to the **Teams** panel and fill the **League** and/or **Team** fields for each team. (If you also enter a **Uniform Color** the operator interface will show that while the public display shows the name). Afterwards switch back to the **Controls** tab.
 
 ## Starting the Game
 
@@ -41,4 +43,4 @@ Score +1 should always work as described above. If you can't decrease the score 
 
 If you need to adjust the value of a clock, use the +1 and -1 buttons on either side of the clock. This should only be necessary when the jam timer signals you to adjust the period clock during a timeout.
 
-That's all you need for a basic game. For more detailed information about scoreboard procedures, browse the topics on the [Scoreboard Wiki Main Page](https://github.com/rollerderby/scoreboard/wiki/).
+That's all you need for a basic game. For the full workflow including stats generation, see [[Scoreboard Operation]].
