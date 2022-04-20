@@ -14,9 +14,9 @@ CRG 5 can import CRG 4 data files and autosaves. However, it is still recommende
 
 ## Scoreboard Operator
 
-* CRG now supports WFTDA rules on late score changes: If a jam's score is changed after the end of the following Jam (or its start in the last 2 minutes of the game) a corresponding OS offset will be added to the jam.
-  * Offset values and reasons can be edited, added, and removed by clicking on the jam score.
-  * This behavior can be disabled in the ruleset.
+* CRG now supports OS offsets and WFTDA rules on late score changes. Clicking on a Jam Score will open a popup where you can enter, edit, and remove an OS offset and OS offset reason for the Jam.
+  * If a jam's score is changed after the end of the following Jam (or its start in the last 2 minutes of the game) a corresponding OS offset will automatically be added to the jam.
+    * The automatic addition of OS offsets can be disabled with the "WftdaLateChangeRule" in the "Score" section of the ruleset.
 * The "Team/Time" tab has been renamed to "Controls".
 * The "Teams" and "Rulesets" tab now only allow editing teams and ruleset for the current game. "Up/Download" has been removed and tabs to edit IGRF data and sheets have been added. See the section on data management below for a description of these tabs.
 * A button to set (and check) Auto End Jam has been added to the button list at the top of the operator screen. When it is disabled (which is recommended but currently not the default) and the Jam clock has run down the "Stop Jam" button will turn orange to notify the operator that the jam is still marked as ongoing. (Very) early notice: The Auto End Jam setting will be disabled by default in CRG 6.
