@@ -143,6 +143,7 @@ The various places in the scoreboard will then use the following names (when mul
 * Main display: `scoreboard` alternate name, display name
 * Stream Overlay: `overlay` alternate name, display name
 * Penalty Whiteboard: `scoreboard` alternate name, uniform color, display name
+  * From 5.0.1: `whiteboard` alternate name, uniform color, display name
 * Operator Screen, (P)(L)T input screens: `operator` alternate name, uniform color, display name
 * Twitter %t1n, %t2n: display name
 * Twitter %t1Nt, %t2Nt: `twitter` alternate name, initials
