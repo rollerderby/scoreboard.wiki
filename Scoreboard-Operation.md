@@ -133,6 +133,23 @@ This is not tracked by the software. Just make a mental note to not advance the 
 * Find the surplus jam in the list and click the corresponding "Delete" button
 * Close the popup.
 
+### Unstarting a period/game
+
+If you have not clicked any clock controls since the erroneous "Start Jam" (and the jam has also not been stopped by AutoEnd):
+
+* Click "Un-Start Jam".
+
+otherwise:
+
+* In the period clock section click on the time.
+* In the upper text field of the popup enter 0.
+* Click "Set" immediately below the text field.
+* Close the popup.
+* If a Jam or Timeout is running, end it with "Stop Jam"/"End Timeout"
+* In the period clock section click on the number.
+* The erroneous period should be at the bottom of the list. Click the corresponding "Delete" button.
+* Close the popup.
+
 ### Adjusting the type of a past timeout (Adjusting timeout/OR numbers 1)
 
 * Click on the number in the timeout clock section or either of the TTO or OR counts.
