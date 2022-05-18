@@ -78,7 +78,7 @@ Notes:
 | `Media`               | Media        | no             |             |                                                                     |
 | `Clients`             | Clients      | no             | from v4.1.1 |                                                                     |
 | `PreparedTeam(_id_)`  | PreparedTeam | yes            |             |                                                                     |
-| `Version(_type_)`     | string       | no             |             |                                                                     |
+| `Version(_type_)`     | string       | no             |             | `Version(release)` is the version number of the running server      |
 | `Reset`               | -            | -              | before 5.0  |                                                                     |
 | `StartJam`            | -            | -              | before 5.0  |                                                                     |
 | `StopJam`             | -            | -              | before 5.0  | Also used to stop timeouts.                                         |
