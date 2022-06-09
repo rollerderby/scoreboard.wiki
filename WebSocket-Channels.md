@@ -41,7 +41,8 @@ Notes:
 - Types ending in "Id" are the `Id` of an element of the corresponding type.
 - Valid Values for `_position_` are `Jammer`, `Pivot`, `Blocker1`, `Blocker2`, `Blocker3`. (As in the regular paperwork, the Pivot position is used for the 4th Blocker if there is no Pivot.)
 - Valid values for `_clock_` are `Period`, `Jam`, `Lineup`, `Timeout`, and `Intermission`.
-- TimeoutOwner is `"1"` for Team 1, `"2"` for Team 2, `"O"` (the letter) for Official timeout, or `""` for no timeout.
+- TimeoutOwner in versions before 5.0 is `"1"` for Team 1, `"2"` for Team 2, `"O"` (the letter) for Official timeout, or `""` for no timeout.
+- Starting with version 5.0 TimeoutOwner for Team 1 is `"<gameId>_1"` and for Team 2 it's `"<gameId>_2"`.
 - All times are in ms unless stated otherwise. Walltime is ms since some fixed point. (Usually midnight 1970-01-01)
 - Durations that are still ongoing are set to 0.
 - If a writable value is a copy of another value, writing to it will write to the original value.
