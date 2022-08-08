@@ -194,9 +194,25 @@ otherwise:
 
 ### Moving a star pass to a later trip
 
-* In the SK sheet click on the last scoring trip before the star pass (or the NI box if the star pass occured during the first scoring trip).
+* In the SK sheet click on the last scoring trip before the star pass (or the NI box if the star pass occurred during the first scoring trip).
 * In the popup deactivate the "After SP" button.
 * Close the popup.
+
+### Ending a game prematurely
+
+* Click the "End of Period Controls" button
+* Click "Unofficial Score"
+
+Afterwards you can enter a reason for the premature end on the IGRF tab.
+
+### Ending a period without ending the game
+
+* If you're not in a timeout, click "Start Timeout".
+* Click on the period clock time.
+* In the upper section of the popup enter 0 into the text box.
+* Click "Set" below this box.
+* Close the popup.
+* Click "End Timeout".
 
 ### Setting up a specific game state
 
