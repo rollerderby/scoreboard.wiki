@@ -18,11 +18,11 @@ The scoreboard should be unzipped into a folder on the local machine. The user r
 
 Java is required for providing a Java Runtime Environment (JRE) version 8.0 or newer. Installing the latest version of Oracle's Java is recommended.
 
-- Windows users can install the standard Java for Windows package that is available when clicking on Free Java Download from [Oracle’s Java site](https://java.com/).
+- Windows users can install the standard Java for Windows package that is available when clicking on Free Java Download from [Oracle’s Java site](https://www.oracle.com/au/java/technologies/downloads/).
 
-- Apple users must install the complete [Java Platform (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), which includes the JRE, to run the scoreboard properly.
+- Apple users must install the complete [Java Platform (JDK)](https://www.oracle.com/au/java/technologies/downloads/), which includes the JRE, to run the scoreboard properly.
 
-- Linux users may already have a JRE from the OpenJDK project installed, if not, OpenJDK can be obtained from [their repositories](http://openjdk.java.net/install/).
+- Linux users may already have a JRE from the OpenJDK project installed, if not, OpenJDK can be obtained from [their repositories](https://www.oracle.com/au/java/technologies/downloads/).
 
 ## Downloading the Scoreboard
 
