@@ -1,5 +1,7 @@
 The following pages and videos are not maintained by the CRG development team, and are not guaranteed to be accurate, complete, or even still in existence, but they may provide some help. If a version is given, that's the CRG version they were (or appeared to be) based on the last time the respective entry was updated.
 
+## How Tos
+
 * (Version 4.0) Here is a playlist with [video tutorials](https://www.youtube.com/playlist?list=PLWi76Bd9Lfof46zUSEdZY7vrsF7WA6NxK) by Brain of Terror on the Dublin Roller Derby youtube channel.
 
 * (Version 3.2.3) The Downunder Derby channel on YouTube has several helpful [how-to videos](https://www.youtube.com/watch?v=k8lYWrtmTLw&list=PLTKxJCQ9RlGQhKK6eRaviXLvySXWUeUm) put together by Flat Track Protocol of Downunder Derby TV.
@@ -10,7 +12,8 @@ The following pages and videos are not maintained by the CRG development team, a
 
 * An [overview of running CRG Scoreboard on the Raspberry Pi 3](https://gist.github.com/yetzt/90032ed6cdce613fe588f439628cf298) was written by Sebastian Vollnhals.
 
-Other files to help you with CRG Scoreboard are available here:
+## Addons/Custom Screens
 
 * A custom slideshow that will display the score and sponsorship banners at halftime is available from Thom Grimes [here](https://drive.google.com/drive/folders/1WEFFtFeMZK4jXdKGRT8gAMR1OqY1ILPT).
 * (Version 4.0) Official Sounding wrote an app that [plays jam timer signals](https://github.com/official-sounding/crg-jamtimer) based on the state of a CRG instance.
+* (Version 4.x & 5.x) [jamstats](https://github.com/dhmay/jamstats) is a tool by Damon May that visualizes game stats based on CRG data.
