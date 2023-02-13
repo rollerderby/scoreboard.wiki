@@ -53,9 +53,7 @@ To change configurations for a different operator:
 
 ## Important Considerations when Assigning Hotkeys
 
-1. Do *not* assign the spacebar as a hotkey. Most browsers treat the spacebar as a special key, and it
-is not always possible for the scoreboard to override the default behavior. Unexpected consequences can result
-when both the scoreboard and the browser attempt to react to a spacebar press.
+1. The space bar and any keys that don't produce a character (Shift, Control, Alt, Arrows, Function Keys, ...) can not be used as hotkeys.
 
 2. Hotkeys are case sensitive - "a" and "A" are different hotkeys and may be assigned to different actions.
 One common use for this feature is to assign lower case keys to "Points +1" and "Add Trip" and the corresponding upper case keys to the inverse actions "Points -1" and "Remove Trip".

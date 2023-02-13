@@ -86,6 +86,7 @@ The Controls tab is split into several sections. Top to bottom these are:
 * Official Reviews at halftime are weird - find out ahead of time how your HNSO wishes to handle them.  If you haven't heard anything, just let the halftime clock run, and someone will tell you if they want it stopped or reset.
 * At the end of the game, the "End of Period Controls" button at the top should be orange. Press it to open the end of period menu.
 * When the score is made official, press the "Unofficial Score" button to change the score to official.  You're done!
+* (optional) If a countdown clock for the next game is wanted along with the scores for the game that just ended, adjust the clock value in the Intermission clock control and press the "Show Clock during Final Score" button.
 * There are two "End of Period/Game" special cases:
   * If the officials determine a timeout was called before the time ran out, press the "Timeout Before Period End" button and enter the remaining time on the clock, then behave like a normal timeout.
   * If overtime is warranted, press the "Overtime" button and enter the amount of lineup time, then press "Start Overtime Lineup Clock" to start the lineup.  (Note that different head officials have different preferences for the amount of time before starting the lineup for overtime. Fortunately, this doesn't happen very often.)
@@ -121,6 +122,18 @@ The Controls tab is split into several sections. Top to bottom these are:
 
 This is not tracked by the software. Just make a mental note to not advance the trip the next time the jammer emerges from the pack.
 
+### Handling a jam continued after an injury call-off as per JRDA rules
+
+(only possible if the Jam.InjuryContinuation rule is enabled)
+
+* If not already done, mark the prior jam as called for injury.
+* Click the "Continuation Upcoming" button next to the "Start Jam" button.
+* Proceed as usual, the clock and trips will be adjusted when the jam starts.
+
+### Handling Sudden Scoring as per JRDA rules
+
+If the Jam.SuddenScoring rule is enabled, this is handled automatically. The detection is done when the halftime clock has run down or period two has started. During period two there is a button in the options section that indicates the status and allows overriding it.
+
 ### Adding a missed Jam (= increasing the jam number)
 
 * In the jam clock section click on the jam number.
@@ -130,7 +143,8 @@ This is not tracked by the software. Just make a mental note to not advance the 
 ### Removing a Jam recorded in error (= decreasing the jam number)
 
 * In the jam clock section click on the jam number.
-* Find the surplus jam in the list and click the corresponding "Delete" button
+* Find the surplus jam in the list and click the corresponding "Delete" button.
+  * If there are points or a star pass recorded for the jam, those have to be removed first.
 * Close the popup.
 
 ### Unstarting a period/game

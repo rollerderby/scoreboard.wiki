@@ -8,7 +8,7 @@
 
 * **Delete old games** from time to time. Each game will increase the size of the internal data notably which will eventually lead to performance impacts if the data grows too large. Note that deleting a game from the internal list does not delete any exported statsbooks or data files from the game (and there is no need to clean up those).
 
-* When using a projector, consider not using **Team Logos** and instead have larger team names. Contrast on projectors is often not that great which can lead to neither logo nor name being very recognizable.
+* When using a projector, consider **not** using **Team Logos** and instead have larger team names. Contrast on projectors is often not that great which can lead to neither logo nor name being very recognizable.
 
 * **Clearing browsing data** is strongly recommended if you are upgrading from version 3.x to version 4.x or higher. It shouldn't be needed when switching between different releases of 4.x and above.
 

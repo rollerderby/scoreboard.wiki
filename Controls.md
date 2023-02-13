@@ -6,6 +6,7 @@ This is a description of all the elements on the main operator panel, moving fro
 
 * **Edit Key Control** - Used for [[Configuring Hotkeys]]
 * **Auto End Jams** - When active the running jam will automatically be ended as soon as the jam clock reaches 0. It is recommended to disable this. Unlike the other settings in this bar this setting is not stored per user.
+* **Sudden Scoring** - When active, JRDA sudden scoring rules are used. This button is only visible if the corresponding rule is enabled and the halftime clock has run down or period two has been started.
 * **Enable Replace on Undo** - When active, pressing the "Undo" button will allow you to replace your button press with a different one at the same time. Very useful when an assumed jam start whistle turns out to actually be a timeout whistle. There is an option to replace with "No Action" which gives normal undo behaviour.
 * **Show Start/Stop Buttons** - Displays start and stop buttons on each individual clock. You should not normally need those.
 * **Show Tab Bar** - Allows hiding the tab bar above. Can be useful on small screens.
@@ -27,6 +28,7 @@ This is a description of all the elements on the main operator panel, moving fro
 These buttons change their text based on the current function. When they are inactive the text will be "---"
 
 * **Start Jam** - Starts a jam.
+* **Continuation Upcoming** (only visible if the Jam.InjuryContinuation rule is enabled and the prior jam is marked as having been called for injury) - marks the next jam as an injury continuation jam as defined in the JRDA rules.
 * **Stop Jam**/**End Timeout**/**Lineup** - Ends the current jam or timeout (if any) and starts the lineup clock. (If the scorebaord is configured to continue showing the timeout clock after the end of the timeout, pressing this button will only mark the timeout duration in the internal data but not change the displayed clock.)
 * **Timeout**/**New Timeout** - Starts a (new) timeout.
 * **Un-...** - Pressing this will undo the last press of a clock control button. (See "Enable Replace on Undo" above for modifying the bahaviour of this button.)
@@ -82,7 +84,7 @@ There are five individual clocks - Period, Jam, Lineup, Timeout, and Intermissio
   * *Jams* (Period only) - The number of jams in the period
   * *Points* (Jam only) - How many points each team scored in the jam
   * *Duration* - How long the period/jam lasted. In the case of a period, this includes time for clock stoppages.
-  * *Delete* - Delete this period/jam. **Attention!** Deleting a period or jam will delete all points recorded for that period or jam. Use with care.
+  * *Delete* - Delete this period/jam. Jams with points and/or a star pass cannot be deleted. You have to remove the points/SP first. **Attention!** Deleting a period will delete all points recorded for that period. Use with care.
   * *Insert Before* - insert an extra period/jam before this one.
 
 * **Timeouts Popup** Displays a list of all timeouts recorded.
