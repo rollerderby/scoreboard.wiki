@@ -51,7 +51,7 @@ CRG does not directly support JRDA statsbooks, as CRG can't directly read/write 
   - Make sure to not overwrite cells with formulas.
 - You can also copy team and officials rosters.
 - If your game had a jam that was continued after an injury call-off:
-  - On the "Lineup" tab, remove the entries from any INJ* row.
+  - On the "Lineups" tab, remove the entries from any INJ* row.
   - On the "Score" tab adjust the numbers of the jams following the continued one.
 
 ### Import
