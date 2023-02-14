@@ -30,6 +30,7 @@ While this site provides documentation on how to set up and use the software, sc
 ### Tips & Tricks
 
 * **[[Scoreboard Best Practices]]**
+* **[[Working with Statsbooks]]**
 * **[[Graphics]]**
   * Information on graphics for use with CRG, such as team logos and sponsor banners.
 * **[[External Links]]**
