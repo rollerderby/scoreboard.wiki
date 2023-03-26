@@ -1,5 +1,9 @@
 These are instructions for getting the software installed and running on a standalone computer to provide a functioning scoreboard. If you have already done this, see [Setting up the Scoreboard](#setting-up-the-scoreboard) below.
 
+## Updating from a previous version
+
+Updating works the same as a new install. If you extract the new version into the same parent folder as the older one (and the old one is at least version 4), CRG will automatically import all data from the old version into the new one. (Note that blank statsbooks are only copied over if they are placed in the base folder of the installation.)
+
 ## Hardware Requirements
 
 Most Apple or Windows computers that have been manufactured in the last ten years should be able to handle the scoreboard well on a standalone setup. In general, a machine with at least a dual-core 64-bit processor and 2 gigabytes of RAM should be sufficient. Using the scoreboard to provide video overlays or in a networked setup that includes penalty or lineup tracking typically requires more computing power.
@@ -26,11 +30,11 @@ Java is required for providing a Java Runtime Environment (JRE) version 8.0 or n
 
 The project is currently hosted on GitHub, and ZIP files can be downloaded from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases). It is recommended that you use the version labeled "Latest release" (green box). The "Pre-release" (orange box) versions are currently in development and testing, and are not recommended for sanctioned games or tournaments.
 
-Please note that an older version of the project is still hosted on SourceForge and it is no longer maintained there.
+After downloading, you have to extract the archive. Attempting to run from the zip file will not work.
 
 ## Setting up the Scoreboard
 
-Once Chrome and Java are installed, use your file manager to navigate to the scoreboard folder and run the scoreboard background script by double-clicking on it.
+Once everything is installed, use your file manager to navigate to the scoreboard folder and run the scoreboard background script by double-clicking on it.
 
 - Windows users: Run scoreboard-Windows.exe to start the script.
 
@@ -38,7 +42,7 @@ Once Chrome and Java are installed, use your file manager to navigate to the sco
 
 - Linux users: Run scoreboard.sh to start the script. If you are unable to start it, you may have to allow script files to be executable as programs  (Right-click on the file > Properties > "Allow run as program").
 
-Once it starts successfully, the scoreboard script will open a new window and display a series of status messages. You must keep this script running in order for the scoreboard to function, so do not close the window. You may minimize the window without effect.
+Once it starts successfully, the scoreboard script will open a new window and display a series of status messages. You must keep this script running in order for the scoreboard to function, so do not close the window. You may minimize the window without effect. If there are errors during scoreboard operation, this window may contain output that can be useful for diagnosing tthe problem. So it's worth taking a snapshot.
 
 In your file manager, open start.html with the recommended browser. You may need to right-click on the file and choose the **Open With** option. The browser will open to localhost:8000 where several options are presented.
 

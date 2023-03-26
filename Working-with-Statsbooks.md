@@ -4,7 +4,6 @@ If you have a prepared WFTDA statsbook (2019 version) for an upcoming game, you 
 In order to do so:
 
 - Open the "Games / Teams / Rulesets" page (from the "Manage  Data" section of the index page).
-- "Show" the Upload section at the top.
 - Either drag and drop the statsbook file to the area around the "Choose File" button or click "Choose File" and select the statsbook in the dialog that opens.
 - Click "Import Statsbook".
 - Wait for the software to process the file. (There will be a spinner indicating that processing is going on - depending on your computer this can take from a few seconds to a few minutes.)
@@ -23,10 +22,9 @@ This has to be done only once. The blank statsbook file will then be reused for 
 **Note**: Having imported a game from a Statsbook does **NOT** allow you to skip this step.
 
 - Download a copy of the 2019 statsbook from the [WFTDA resources page](https://resources.wftda.org/competition/wftda-games-and-tournament-policies/statsbook/). Either paper format works, as do copies where you adjusted the margins.
-- Put the file somewhere where CRG can access it. The easiest is to put it in the main CRG folder (where scoreboard-Windows is located).
-- Go to the settings page (or the settings tab of the operator screen) and enter the relative path and filename of the statsbook file into the "Blank Statsbook File" field.
-  - If you put the file into the main CRG folder, you only have to enter the filename (including the `.xlsx` at the end that your computer may hide).
-- If CRG can access the file, a green Checkmark should show up next to the input box.
+- Open the "Games / Teams / Rulesets" page (from the "Manage  Data" section of the index page).
+- Either drag and drop the statsbook file to the area around the "Choose File" button or click "Choose File" and select the statsbook in the dialog that opens.
+- Click "Upload Blank Statsbook".
 
 ### Exporting a Game
 
@@ -51,7 +49,6 @@ CRG does not directly support JRDA statsbooks, as CRG can't directly read/write 
   - Make sure to not overwrite cells with formulas.
 - You can also copy team and officials rosters.
 - If your game had a jam that was continued after an injury call-off:
-  - On the "Lineups" tab, merge any box trip entries on an INJ* row into the row above and clear the INJ* row.
   - On the "Score" tab adjust the numbers of the jams following the continued one.
 
 ### Import

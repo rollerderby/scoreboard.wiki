@@ -49,6 +49,6 @@ The paperwork is designed like the lineup tracker paperwork from the WFTDA stats
   * *No Penalty* and *Penalty Overturned* - Tap to append the text on the button to the annotation.
   * Box Trips - Shows a list of box trips that took place during this fielding.
     * *Start* - Indicates when the skater sat down. Tap the *+* and *-* buttons to adjust. *Note:* You can only extend a box trip into another jam if the skater was part of that jam.
-    * *End* - Indicates when the skater was released. Tap the *+* and *-* buttons to adjust. By extending a trip beyond the current point in the game tha box trip will be marked as ongoing.
+    * *End* - Indicates when the skater was released. Tap the *+* and *-* buttons to adjust. By extending a trip beyond the current point in the game that box trip will be marked as ongoing.
     * *Remove* - Tap to delete the box trip. **Note**: If the box trip was associated with a penalty, the penalty will be marked as unserved again. See the [[Penalty Tracking]] page about how to mark it served again.
     * *Add Box Trip* - Add a new box trip. The trip will initially be recored as having started and ended during this jam before the SP (if there was one). Adjust Start and End afterwards as needed.

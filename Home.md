@@ -25,7 +25,6 @@ While this site provides documentation on how to set up and use the software, sc
 * **[[Penalty Tracking]]**
 * **[[Lineup Tracking]]**
 * The **Penalty Lineup Tracking** interface combines the PT and LT inputs for one team on a single screen. See those pages for info how to operate it.
-* **[[Tweeting from CRG]]**
 
 ### Tips & Tricks
 

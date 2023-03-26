@@ -102,7 +102,6 @@ There are five individual clocks - Period, Jam, Lineup, Timeout, and Intermissio
 
 ![Screenshot_20200304_115708](https://user-images.githubusercontent.com/34135287/75872901-4b5b0c80-5e0f-11ea-92d9-b769024de39f.png)
 
-
 The SK sheets use the same layout as the corresponding sheets from the [WFTDA statsbook](https://resources.wftda.org/stats) except that the rows are reversed so the most recent jam is at the top and older jams scroll out of view.
 
 You can toggle/edit most elements by clicking on them. The columns are from left to right:

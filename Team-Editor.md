@@ -57,7 +57,7 @@ Stored Team:
 * *Upload...* - Allows you to upload a new logo file and set is this team's logo.
 * *Alternate Names* - Allows you to set specific names to be used in various places in the software. See "Team Names" below for an overview of where which of these names is used.
 * *Colors* - Allows you to set colors used for the team in various places.
-  * You can edit the Foreground, Background, and Glow/Halo colors for each item. Make sure you allow plenty of time to verify that the colors you have selected are sufficiently visible and remember that what is visible well on a screen may not be on a projector. Be prepared for some experimentation to achieve acceptable results.
+  * You can edit the Text/Icon, Background, and Glow/Halo colors for each item. Make sure you allow plenty of time to verify that the colors you have selected are sufficiently visible and remember that what is visible well on a screen may not be on a projector. Be prepared for some experimentation to achieve acceptable results.
 * *League* - The name of the league the team is from.
 * *Team* - The team's name.
 * *Uniform color* - Which color(s) the team plays in.
