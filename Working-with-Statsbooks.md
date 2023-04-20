@@ -36,6 +36,10 @@ This has to be done only once. The blank statsbook file will then be reused for 
   - If it isn't, something went wrong. See [Getting Help](#getting-help) below.
 - If you want to redownload a statsbook later, you can also find it in the "Game Files" section of the files screen.
   - This copy will also remain after you delete the game data from internal storage.
+- **Note:** a number of cells in the statsbook file are calculated.  For example, the jammer numbers on the Lineups page are copied from the Score page. These calculated cells will not be filled in when the statsbook is first exported from CRG.  In order to fill in those cells, the statsbook must be opened in a spreadsheet program that will calculate those values.
+  - Microsoft Excel will update the values automatically when the statsbook is opened.
+  - Other software may require a manual recalculation - please consult the documentation for that software.
+  - These values should be updated before being fed to third party software, such as the statsbook error checker.
 
 ## JRDA statsbooks
 
