@@ -2,7 +2,7 @@ All CRG frontend screens are web pages.  This tutorial constructs a simple examp
 
 The only Javascript add-on used by CRG is jQuery.  While it would certainly be possible to write a custom page without using it, because it is universally used by the existing CRG codebase, this tutorial will also employ it.  (Plus, it really DOES make things easier.)
 
-While you can create the files for this tutorial anywhere on your computer, best practice would be the subdirectory of the /html/custom/ directory of your scoreboard installation that fits the purpose fo the screen.
+While you can create the files for this tutorial anywhere on your computer, best practice would be the subdirectory of the /html/custom/ directory of your scoreboard installation that fits the purpose of the screen.
 
 ## HTML Template
 
@@ -84,7 +84,7 @@ Specifically, let's make a spot to display the period clock. As we go forward, d
 
 Now we have an area, called a "div" which we've given a unique identifier, `clock`.  If you are familiar with HTML, you know that "id" tags should not be repeated on a page. So if you make a second area, give it another name.
 
-If you reload "example.html", you will find that the clock now reads 30:00!  This is probably correct, since you haven't started a game yet.  However, since it's static text, it will become increasingly Inaccurate, by virtue of remaining unchanged.  Let's do something about that!
+If you reload "example.html", you will find that the clock now reads 30:00!  This is probably correct, since you haven't started a game yet.  However, since it's static text, it will become increasingly inaccurate, by virtue of remaining unchanged.  Let's do something about that!
 
 Right now, the period clock listener in our javascript doesn't DO anything - it just makes the value available if we want it.  Let's change that, and add a function that is executed every time the value changes.
 
