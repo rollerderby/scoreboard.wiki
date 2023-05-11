@@ -86,8 +86,6 @@ The various places in the scoreboard will then use the following names (when mul
 * Penalty Whiteboard: `scoreboard` alternate name, uniform color, display name
   * From 5.0.1: `whiteboard` alternate name, uniform color, display name
 * Operator Screen, (P)(L)T input screens: `operator` alternate name, uniform color, display name
-* Twitter %t1n, %t2n: display name
-* Twitter %t1Nt, %t2Nt: `twitter` alternate name, initials
 * Data Management screen: full name
 * Game name %1, %2: display name
 * Game data JSON, statsbook: data file name
@@ -97,8 +95,8 @@ The various places in the scoreboard will then use the following names (when mul
 ![images/team-skaters.png](images/team-skaters.png)
 
 * Skaters are automatically sorted by number in derby order.
-* When you have skaters in tabular form with numbers in column 1 and names in column two you can copy the table and paste it into either the new number or new name field and all of the skaters will be added at once.
-* Pressing tab in the new number field will switch to the new name field, pressing enter in either the new number or new name field will add the skater and switch to the new number field. This allows entering multiple skaters without having to switch between keyboard and mouse.
+* When you have skaters in tabular form with numbers in column 1, names in column two, and optionally pronouns in theb last column, you can copy the table and paste it into either the new number, the new name, or the pronoun field and all of the skaters will be added at once.
+* Pressing tab in the new number field will switch to the new name field, pressing tab again moves to the pronouns field. Pressing enter in either of these fields will add the skater and switch to the new number field. This allows entering multiple skaters without having to switch between keyboard and mouse.
 * To change a number or name just edit the corresponding field and click outside of it (or press tab).
 * When a skater is listed on the IGRF but not participating in the game mark them as "Not Skating" instead of deleting them. This will cause them to be hidden from all in game screens but still be listed on the IGRF.
 * Marking a "skater" as "Bench Staff" or "Bench Alt Captain" will hide them from in game screens as well as remove them from the roster on the IGRF.

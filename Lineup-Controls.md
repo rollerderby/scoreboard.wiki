@@ -1,6 +1,6 @@
 ## Screen Layout
 
-![Screenshot_20200305_165258](https://user-images.githubusercontent.com/34135287/75998910-cf8dbc80-5f01-11ea-9dac-dc7a67b6e045.png)
+![Screenshot_20200305_165258](images/lt-screen.png)
 
 The screen is divided into two parts:
 
@@ -20,15 +20,15 @@ The screen is divided into two parts:
   * *Go To Next Jam* (only after a jam) - Allows to advance to entering the next jam. Any box entries/exits marked before tapping this button are recorded as having happened during the jam. Entries/exits recorded after tapping the button are recorded as having happened between jams.
   * *☰* (only for skaters currently fielded) - Opens a popup
 
-    ![Screenshot_20200305_182923](https://user-images.githubusercontent.com/34135287/76008021-3fef0a80-5f0f-11ea-8112-d023713e84d9.png) when a skater has not been to the box this jam.
+    ![Screenshot_20200305_182923](images/lt-annotation-not-in-box.png) when a skater has not been to the box this jam.
 
-    ![Screenshot_20200305_182706](https://user-images.githubusercontent.com/34135287/76007805-ef77ad00-5f0e-11ea-91b8-5c070d436979.png) when a skater is currently in the box.
+    ![Screenshot_20200305_182706](images/lt-annotation-in-box.png) when a skater is currently in the box.
 
-    ![Screenshot_20200305_182531](https://user-images.githubusercontent.com/34135287/76007674-b50e1000-5f0e-11ea-826e-489e47d5597c.png) when a skater was in the box earlier in this jam.
+    ![Screenshot_20200305_182531](images/lt-annotation-prior-box.png) when a skater was in the box earlier in this jam.
 
     * *Annotation text field* - Allows you to enter arbitrary annotations.
-    * *Skater selector* and *Substitute* - Allows to mark a substitution in the box.
     * *No Penalty* and *Penalty Overturned* - Will end the current penalty and append the text on the button to the annotation.
+    * *Substitute* button row - Allows to mark a substitution in the box.
     * *Unend Box Trip* - Will undo marking the skater as released from the box.
 
   * *Penalty count* - Indicates the number of penalties for the skater. Will highlight in yellow/orange/red when the skater has 5/6/7 penalties. Will also highlight in red after an expulsion.

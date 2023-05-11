@@ -1,7 +1,5 @@
 ***
-All the info on this wiki has been updated for version 5 of CRG. But if you are looking for a collection of all the changes on one page, head to [[Changes in Version 5]]
-
-For changes in the previous major version of CRG see [[Changes in Version 4]]
+All the info on this wiki has been updated for version 2023 of CRG. This version is intended to remain stable until the end of the 20223/24 WFTDA season. See [[Release Schedule]] for more details.
 ***
 
 This wiki is the primary documentation for the CRG Roller Derby Scoreboard, a browser-based scoreboard solution that also provides overlays for video production and the ability to track full game data.

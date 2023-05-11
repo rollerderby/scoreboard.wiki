@@ -4,6 +4,7 @@ This gives an overview of all the channels/keys used in the WS communication bet
 - [Elements in `ScoreBoard.Game(*)` and `ScoreBoard.CurrentGame`](#elements-in-scoreboardgame-and-scoreboardcurrentgame)
 - [Elements in `ScoreBoard.Clock(*)`, `ScoreBoard.Game(*).Clock(*)`,  and `ScoreBoard.CurrentGame.Clock(*)`](#elements-in-scoreboardclock-scoreboardgameclock--and-scoreboardcurrentgameclock)
 - [Elements in `ScoreBoard.Team(*)`, `ScoreBoard.Game(*).Team(*)`, and `ScoreBoard.CurrentGame.Team(*)`](#elements-in-scoreboardteam-scoreboardgameteam-and-scoreboardcurrentgameteam)
+- [Elements in `ScoreBoard.Game(*).Team(*).ScoreAdjustment(*)` and `ScoreBoard.CurrentGame.Team(*).ScoreAdjustment(*)`](#elements-in-scoreboardgameteamscoreadjustment-and-scoreboardcurrentgameteamscoreadjustment)
 - [Elements in `ScoreBoard.Team(*).Skater(*)`, `ScoreBoard.Game(*).Team(*).Skater(*)`, and `ScoreBoard.CurrentGame.Team(*).Skater(*)`](#elements-in-scoreboardteamskater-scoreboardgameteamskater-and-scoreboardcurrentgameteamskater)
 - [Elements in `ScoreBoard.Team(*).Skater(*).Penalty(*)`, `ScoreBoard.Game(*).Team(*).Skater(*).Penalty(*)`, and `ScoreBoard.CurrentGame.Team(*).Skater(*).Penalty(*)`](#elements-in-scoreboardteamskaterpenalty-scoreboardgameteamskaterpenalty-and-scoreboardcurrentgameteamskaterpenalty)
 - [Elements in `ScoreBoard.Team(*).Position(*)`, `ScoreBoard.Game(*).Team(*).Position(*)`, and `ScoreBoard.CurrentGame.Team(*).Position(*)`](#elements-in-scoreboardteamposition-scoreboardgameteamposition-and-scoreboardcurrentgameteamposition)
@@ -122,6 +123,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `RulesetName`                | string       | no             |             | was not previously in `ScoreBoard`; copy of `Ruleset->Name`                            |
 | `HeadNso`                    | OfficialId   | yes            |             | was not previously in `ScoreBoard`                                                     |
 | `HeadRef`                    | OfficialId   | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `SuspensionsServed`          | string       | yes            |             | was not previously in `ScoreBoard`                                                     |
 | `Clock(_clock_)`             | Clock        | no             |             |                                                                                        |
 | `Team(_number_)`             | Team         | no             |             |                                                                                        |
 | `Period(_number_)`           | Period       | no             |             | There is a `Period(0)` for technical reasons. Just ignore it.                          |
@@ -145,6 +147,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `StatsbookExists`            | bool         | yes            | from 5.0.6  |                                                                                        |
 | `JsonExists`                 | bool         | yes            | from 5.0.6  |                                                                                        |
 | `ClockDuringFinalScore`      | bool         | yes            | from 5.0.10 |                                                                                        |
+| `ExportBlockedBy`            | string       | no             | from 2023.0 |                                                                                        |
 
 ## Elements in `ScoreBoard.Clock(*)`, `ScoreBoard.Game(*).Clock(*)`,  and `ScoreBoard.CurrentGame.Clock(*)`
 
@@ -166,56 +169,76 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Team(*)`, `ScoreBoard.Game(*).Team(*)`, and `ScoreBoard.CurrentGame.Team(*)`
 
-| Name                       | Value Type     | Writable                                               | Versions     | Notes                                                                                                                     |
-| -------------------------- | -------------- | ------------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------- |
-| `Id`                       | string         | no                                                     |              |                                                                                                                           |
-| `Readonly`                 | bool           | no                                                     | from 4.1.1   |                                                                                                                           |
-| `Name`                     | string         | before 5.0                                             |              |                                                                                                                           |
-| `FullName`                 | string         | no                                                     | from 5.0     |                                                                                                                           |
-| `LeagueName`               | string         | yes                                                    | from 5.0     | copy of `PreparedTeam->LeagueName` when `PreparedTeamConnected` is `true`                                                 |
-| `TeamName`                 | string         | yes                                                    | from 5.0     | copy of `PreparedTeam->TeamName` when `PreparedTeamConnected` is `true`                                                   |
-| `Initials`                 | string         | no                                                     | from 5.0     |                                                                                                                           |
-| `UniformColor`             | string         | yes                                                    | from 5.0     |                                                                                                                           |
-| `FileName`                 | string         | no                                                     | from 5.0     |                                                                                                                           |
-| `Logo`                     | file name      | yes                                                    |              | without path - will be taken from `images/teamlogo/`; copy of `PreparedTeam->Logo` when `PreparedTeamConnected` is `true` |
-| `Score`                    | number         | no                                                     |              | copy of `RunningOrEndedTeamJam->TotalScore`                                                                               |
-| `JamScore`                 | number         | no                                                     |              | copy of `RunningOrEndedTeamJam->JamScore`                                                                                 |
-| `TripScore`                | number         | yes                                                    |              | copy of `CurrentTrip->Score`                                                                                              |
-| `LastScore`                | number         | no                                                     |              | copy of `RunningOrEndedTeamJam->LastScore`                                                                                |
-| `Lost`                     | bool           | yes                                                    |              | copy of `RunningOrEndedTeamJam->Lost`                                                                                     |
-| `Lead`                     | bool           | yes                                                    |              | copy of `RunningOrEndedTeamJam->Lead`                                                                                     |
-| `Calloff`                  | bool           | yes                                                    |              | copy of `RunningOrEndedTeamJam->Calloff`                                                                                  |
-| `Injury`                   | bool           | yes                                                    |              | copy of `RunningOrEndedTeamJam->Injury`                                                                                   |
-| `NoInitial`                | bool           | during initial & first scoring trip if `JamScore` is 0 |              | copy of `RunningOrEndedTeamJam->NoInitial`                                                                                |
-| `DisplayLead`              | bool           | no                                                     |              | copy of `RunningOrEndedTeamJam->DisplayLead`                                                                              |
-| `StarPass`                 | bool           | yes                                                    |              | copy of `RunningOrEndedTeamJam->StarPass`                                                                                 |
-| `StarPassTrip`             | ScoringTripId  | no                                                     |              | copy of `RunningOrEndedTeamJam->StarPassTrip`                                                                             |
-| `CurrentTrip`              | ScoringTripId  | no                                                     |              |                                                                                                                           |
-| `Timeouts`                 | number         | no                                                     |              |                                                                                                                           |
-| `OfficialReviews`          | number         | no                                                     |              |                                                                                                                           |
-| `LastReview`               | TimeoutId      | no                                                     |              |                                                                                                                           |
-| `InTimeout`                | bool           | no                                                     |              |                                                                                                                           |
-| `InOfficialReview`         | bool           | no                                                     |              |                                                                                                                           |
-| `RetainedOfficialReview`   | bool           | after team has taken a review                          |              | copy of `LastReview->RetainedReview`                                                                                      |
-| `NoPivot`                  | bool           | yes                                                    |              |                                                                                                                           |
-| `RunningOrUpcomingTeamJam` | TeamJamId      | no                                                     |              |                                                                                                                           |
-| `RunningOrEndedTeamJam`    | TeamJamId      | no                                                     |              |                                                                                                                           |
-| `LastEndedTeamJam`         | TeamJamId      | no                                                     | before 4.0.1 |                                                                                                                           |
-| `FieldingAdvancePending`   | bool           | no                                                     |              |                                                                                                                           |
-| `PreparedTeam`             | PreparedTeamId | yes                                                    | from 5.0     |                                                                                                                           |
-| `PreparedTeamConnected`    | bool           | yes                                                    | from 5.0     |                                                                                                                           |
-| `Captain`                  | SkaterId       | no                                                     | from 5.0     | set/unset the Captain flag on the skater instead                                                                          |
-| `Skater(_id_)`             | Skater         | yes                                                    |              |                                                                                                                           |
-| `Position(_position_)`     | Position       | no                                                     |              |                                                                                                                           |
-| `TimeOut(_id_)`            | TimeoutId      | no                                                     |              | Capital O                                                                                                                 |
-| `BoxTrip(_id_)`            | BoxTrip        | no                                                     |              |                                                                                                                           |
-| `AlternateName(_type_)`    | string         | yes                                                    |              |                                                                                                                           |
-| `Color(_type_)`            | string         | yes                                                    |              |                                                                                                                           |
-| `AddTrip`                  | -              | -                                                      |              |                                                                                                                           |
-| `RemoveTrip`               | -              | -                                                      |              |                                                                                                                           |
-| `AdvanceFieldings`         | -              | -                                                      |              |                                                                                                                           |
-| `Timeout`                  | -              | -                                                      |              | small o                                                                                                                   |
-| `OfficialReview`           | -              | -                                                      |              |                                                                                                                           |
+| Name                          | Value Type      | Writable                                               | Versions     | Notes                                                                                                                     |
+| ----------------------------- | --------------- | ------------------------------------------------------ | ------------ | ------------------------------------------------------------------------------------------------------------------------- |
+| `Id`                          | string          | no                                                     |              |                                                                                                                           |
+| `Readonly`                    | bool            | no                                                     | from 4.1.1   |                                                                                                                           |
+| `Name`                        | string          | before 5.0                                             |              |                                                                                                                           |
+| `FullName`                    | string          | no                                                     | from 5.0     |                                                                                                                           |
+| `LeagueName`                  | string          | yes                                                    | from 5.0     | copy of `PreparedTeam->LeagueName` when `PreparedTeamConnected` is `true`                                                 |
+| `TeamName`                    | string          | yes                                                    | from 5.0     | copy of `PreparedTeam->TeamName` when `PreparedTeamConnected` is `true`                                                   |
+| `Initials`                    | string          | no                                                     | from 5.0     |                                                                                                                           |
+| `UniformColor`                | string          | yes                                                    | from 5.0     |                                                                                                                           |
+| `FileName`                    | string          | no                                                     | from 5.0     |                                                                                                                           |
+| `Logo`                        | file name       | yes                                                    |              | without path - will be taken from `images/teamlogo/`; copy of `PreparedTeam->Logo` when `PreparedTeamConnected` is `true` |
+| `Score`                       | number          | no                                                     |              | copy of `RunningOrEndedTeamJam->TotalScore`                                                                               |
+| `JamScore`                    | number          | no                                                     |              | copy of `RunningOrEndedTeamJam->JamScore`                                                                                 |
+| `TripScore`                   | number          | yes                                                    |              | copy of `CurrentTrip->Score`                                                                                              |
+| `LastScore`                   | number          | no                                                     |              | copy of `RunningOrEndedTeamJam->LastScore`                                                                                |
+| `Lost`                        | bool            | yes                                                    |              | copy of `RunningOrEndedTeamJam->Lost`                                                                                     |
+| `Lead`                        | bool            | yes                                                    |              | copy of `RunningOrEndedTeamJam->Lead`                                                                                     |
+| `Calloff`                     | bool            | yes                                                    |              | copy of `RunningOrEndedTeamJam->Calloff`                                                                                  |
+| `Injury`                      | bool            | yes                                                    |              | copy of `RunningOrEndedTeamJam->Injury`                                                                                   |
+| `NoInitial`                   | bool            | during initial & first scoring trip if `JamScore` is 0 |              | copy of `RunningOrEndedTeamJam->NoInitial`                                                                                |
+| `DisplayLead`                 | bool            | no                                                     |              | copy of `RunningOrEndedTeamJam->DisplayLead`                                                                              |
+| `StarPass`                    | bool            | yes                                                    |              | copy of `RunningOrEndedTeamJam->StarPass`                                                                                 |
+| `StarPassTrip`                | ScoringTripId   | no                                                     |              | copy of `RunningOrEndedTeamJam->StarPassTrip`                                                                             |
+| `CurrentTrip`                 | ScoringTripId   | no                                                     |              |                                                                                                                           |
+| `Timeouts`                    | number          | no                                                     |              |                                                                                                                           |
+| `OfficialReviews`             | number          | no                                                     |              |                                                                                                                           |
+| `LastReview`                  | TimeoutId       | no                                                     |              |                                                                                                                           |
+| `InTimeout`                   | bool            | no                                                     |              |                                                                                                                           |
+| `InOfficialReview`            | bool            | no                                                     |              |                                                                                                                           |
+| `RetainedOfficialReview`      | bool            | after team has taken a review                          |              | copy of `LastReview->RetainedReview`                                                                                      |
+| `NoPivot`                     | bool            | yes                                                    |              |                                                                                                                           |
+| `RunningOrUpcomingTeamJam`    | TeamJamId       | no                                                     |              |                                                                                                                           |
+| `RunningOrEndedTeamJam`       | TeamJamId       | no                                                     |              |                                                                                                                           |
+| `LastEndedTeamJam`            | TeamJamId       | no                                                     | before 4.0.1 |                                                                                                                           |
+| `FieldingAdvancePending`      | bool            | no                                                     |              |                                                                                                                           |
+| `PreparedTeam`                | PreparedTeamId  | yes                                                    | from 5.0     |                                                                                                                           |
+| `PreparedTeamConnected`       | bool            | yes                                                    | from 5.0     |                                                                                                                           |
+| `Captain`                     | SkaterId        | no                                                     | from 5.0     | set/unset the Captain flag on the skater instead                                                                          |
+| `Skater(_id_)`                | Skater          | yes                                                    |              |                                                                                                                           |
+| `Position(_position_)`        | Position        | no                                                     |              |                                                                                                                           |
+| `TimeOut(_id_)`               | TimeoutId       | no                                                     |              | Capital O                                                                                                                 |
+| `BoxTrip(_id_)`               | BoxTrip         | no                                                     |              |                                                                                                                           |
+| `AlternateName(_type_)`       | string          | yes                                                    |              |                                                                                                                           |
+| `Color(_type_)`               | string          | yes                                                    |              |                                                                                                                           |
+| `AddTrip`                     | -               | -                                                      |              |                                                                                                                           |
+| `RemoveTrip`                  | -               | -                                                      |              |                                                                                                                           |
+| `AdvanceFieldings`            | -               | -                                                      |              |                                                                                                                           |
+| `Timeout`                     | -               | -                                                      |              | small o                                                                                                                   |
+| `OfficialReview`              | -               | -                                                      |              |                                                                                                                           |
+| `ActiveScoreAdjustment`       | ScoreAdjustment | yes                                                    | from 2023.0  | clear to stash active score adjustment                                                                                    |
+| `ActiveScoreAdjustmentAmount` | number          | yes                                                    | from 2023.0  |                                                                                                                           |
+| `ScoreAdjustment(_id_)`       | ScoreAdjustment | yes                                                    | from 2023.0  |                                                                                                                           |
+
+## Elements in `ScoreBoard.Game(*).Team(*).ScoreAdjustment(*)` and `ScoreBoard.CurrentGame.Team(*).ScoreAdjustment(*)`
+
+| Name                   | Value Type | Writable | Versions | Notes                                   |
+| ---------------------- | ---------- | -------- | -------- | --------------------------------------- |
+| `Id`                   | string     | no       |          |                                         |
+| `Readonly`             | bool       | no       |          |                                         |
+| `Amount`               | number     | no       |          |                                         |
+| `JamRecorded`          | Jam        | no       |          |                                         |
+| `PeriodNumberRecorded` | number     | no       |          | copy of `JamRecorded->PeriodNumber`     |
+| `JamNumberRecorded`    | number     | no       |          | copy of `JamRecorded->Number`           |
+| `RecordedDuringJam`    | bool       | no       |          |                                         |
+| `LastTwoMinutes`       | bool       | no       |          |                                         |
+| `Open`                 | bool       | no       |          |                                         |
+| `AppliedTo`            | bool       | yes      |          | write in order to assign the adjustment |
+| `Discard`              | -          | -        |          |                                         |
+
 
 ## Elements in `ScoreBoard.Team(*).Skater(*)`, `ScoreBoard.Game(*).Team(*).Skater(*)`, and `ScoreBoard.CurrentGame.Team(*).Skater(*)`
 
@@ -237,6 +260,8 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `PreparedSkater`    | PreparedSkaterId | no                   | from 5.0     |                                                                                                   |
 | `Fielding(_id_)`    | FieldingId       | no                   |              |                                                                                                   |
 | `Penalty(_number_)` | Penalty          | yes                  |              | `Penalty(0)` is foul out or expulsion.                                                            |
+| `Pronouns`          | string           | yes                  | from 2023.0  |                                                                                                   |
+| `Color`             | string           | yes                  | from 2023.0  | only `Jammer` nad `Pivot` currently have an effect                                                |
 
 ## Elements in `ScoreBoard.Team(*).Skater(*).Penalty(*)`, `ScoreBoard.Game(*).Team(*).Skater(*).Penalty(*)`, and `ScoreBoard.CurrentGame.Team(*).Skater(*).Penalty(*)`
 
@@ -354,6 +379,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `TimeoutsAfter(_id_)`     | TimeoutId  | no       |             |                                         |
 | `Delete`                  | -          | -        |             |                                         |
 | `InsertBefore`            | -          | -        |             |                                         |
+| `InsertTimeoutAfter`      | -          | -        | from 2023.0 |                                         |
 
 ## Elements in `ScoreBoard.Period(*).Jam(*).TeamJam(*)`, `ScoreBoard.Game(*).Period(*).Jam(*).TeamJam(*)`, and `ScoreBoard.CurrentGame.Period(*).Jam(*).TeamJam(*)`
 
@@ -430,23 +456,24 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Period(*).Timeout(*)`, `ScoreBoard.Game(*).Period(*).Timeout(*)`, and `ScoreBoard.CurrentGame.Period(*).Timeout(*)`
 
-| Name                      | Value Type   | Writable | Versions   | Notes                          |
-| ------------------------- | ------------ | -------- | ---------- | ------------------------------ |
-| `Id`                      | string       | no       |            |                                |
-| `Readonly`                | bool         | no       | from 4.1.1 |                                |
-| `Owner`                   | TimeoutOwner | yes      |            |                                |
-| `Review`                  | bool         | yes      |            |                                |
-| `RetainedReview`          | bool         | yes      |            |                                |
-| `Running`                 | bool         | yes      |            |                                |
-| `PrecedingJam`            | JamId        | yes      |            |                                |
-| `PrecedingJamNumber`      | number       | no       |            | copy of `PrecedingJam->Number` |
-| `Duration`                | number       | no       |            |                                |
-| `PeriodClockElapsedStart` | number       | yes      |            |                                |
-| `PeriodClockElapsedEnd`   | number       | yes      |            |                                |
-| `PeriodClockEnd`          | number       | yes      |            |                                |
-| `WalltimeStart`           | number       | yes      |            |                                |
-| `WalltimeEnd`             | number       | yes      |            |                                |
-| `Delete`                  | -            | -        |            |                                |
+| Name                      | Value Type   | Writable | Versions    | Notes                          |
+| ------------------------- | ------------ | -------- | ----------- | ------------------------------ |
+| `Id`                      | string       | no       |             |                                |
+| `Readonly`                | bool         | no       | from 4.1.1  |                                |
+| `Owner`                   | TimeoutOwner | yes      |             |                                |
+| `Review`                  | bool         | yes      |             |                                |
+| `RetainedReview`          | bool         | yes      |             |                                |
+| `Running`                 | bool         | yes      |             |                                |
+| `PrecedingJam`            | JamId        | yes      |             |                                |
+| `PrecedingJamNumber`      | number       | no       |             | copy of `PrecedingJam->Number` |
+| `Duration`                | number       | no       |             |                                |
+| `PeriodClockElapsedStart` | number       | yes      |             |                                |
+| `PeriodClockElapsedEnd`   | number       | yes      |             |                                |
+| `PeriodClockEnd`          | number       | yes      |             |                                |
+| `WalltimeStart`           | number       | yes      |             |                                |
+| `WalltimeEnd`             | number       | yes      |             |                                |
+| `Delete`                  | -            | -        |             |                                |
+| `InsertAfter`             | -            | -        | from 2023.0 |                                |
 
 ## Elements in `ScoreBoard.Game(*).Nso(*)`, `ScoreBoard.Game(*).Ref(*)`, `ScoreBoard.CurrentGame.Nso(*)`, and `ScoreBoard.CurrentGame.Ref(*)`
 
@@ -542,7 +569,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `Overlay.Interactive.ShowAllNames`             | `On`, `Off`                                                                                             | from 5.0     | default: `Off`                                                 |
 | `ScoreBoard.AutoStart`                         | empty, `Jam`, `Timeout`                                                                                 | from 5.0     | default: empty                                                 |
 | `ScoreBoard.AutoStartBuffer`                   | time                                                                                                    | from 5.0     | default: `0:02`                                                |
-| `ScoreBoard.AutoEndJam`                        | `true`, `false`                                                                                         | from 5.0     | default: `true` (will change in 6.0)                           |
+| `ScoreBoard.AutoEndJam`                        | `true`, `false`                                                                                         | from 5.0     | default: `true` (will change in 2025.0)                        |
 | `ScoreBoard.AutoEndTTO`                        | `true`, `false`                                                                                         | from 5.0     | default: `false`                                               |
 | `ScoreBoard.ClockAfterTimeout`                 | `Lineup`, `Timeout`                                                                                     |              | default: `Lineup`                                              |
 | `ScoreBoard.Clock.Sync`                        | `true`, `false`                                                                                         |              | default: `true`                                                |
@@ -551,15 +578,18 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `ScoreBoard.Intermission.Intermission`         | text                                                                                                    |              | default: `Intermission`                                        |
 | `ScoreBoard.Intermission.Unofficial`           | text                                                                                                    |              | default: `Unofficial Score`                                    |
 | `ScoreBoard.Intermission.Official`             | text                                                                                                    |              | default: `Final Score`                                         |
+| `ScoreBoard.Intermission.OfficialWithClock`    | text                                                                                                    | from 5.0.10  | default: `Final Score`                                         |
 | `ScoreBoard.Penalties.ForceServed`             | `true`, `false`                                                                                         | before 4.1.1 | default: `false`                                               |
 | `ScoreBoard.Penalties.UseLT`                   | `true`, `false`                                                                                         | from 4.1.1   | default: `false`                                               |
 | `ScoreBoard.Stats.InputFile`                   | path                                                                                                    | from 5.0     | default: empty                                                 |
 | `ScoreBoard.Operator_Default.StartStopButtons` | `true`, `false`                                                                                         |              | default: `false`                                               |
 | `ScoreBoard.Operator_Default.TabBar`           | `true`, `false`                                                                                         |              | default: `true`                                                |
-| `ScoreBoard.Operator_Default.ReplaceButton`    | `true`, `false`                                                                                         |              | default: `false` (will change in 6.0)                          |
+| `ScoreBoard.Operator_Default.ReplaceButton`    | `true`, `false`                                                                                         |              | default: `false` (will change in 2025.0)                       |
+| `ScoreBoard.Operator_Default.ScoreAdjustments` | `true`, `false`                                                                                         |              | default: `false`                                               |
 | `ScoreBoard.Operator__*.StartStopButtons`      | `true`, `false`                                                                                         |              | default: `false`                                               |
 | `ScoreBoard.Operator__*.TabBar`                | `true`, `false`                                                                                         |              | default: `true`                                                |
-| `ScoreBoard.Operator__*.ReplaceButton`         | `true`, `false`                                                                                         |              | default: `false`  (will change in 6.0)                         |
+| `ScoreBoard.Operator__*.ReplaceButton`         | `true`, `false`                                                                                         |              | default: `false`  (will change in 2025.0)                      |
+| `ScoreBoard.Operator__*.ScoreAdjustments`      | `true`, `false`                                                                                         |              | default: `false`                                               |
 | `ScoreBoard.Preview_BoxStyle`                  | empty, `box_flat`, `box_flat_bright`                                                                    |              | default: `box_flat_bright`                                     |
 | `ScoreBoard.Preview_CurrentView`               | `scoreboard`, `whiteboard`, `image`, `video`, `html`                                                    |              | default: `scoreboard`                                          |
 | `ScoreBoard.Preview_CustomHtml`                | path                                                                                                    |              | default: `/customhtml/fullscreen/example.html`                 |
@@ -708,11 +738,12 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.PreparedTeam(*).Skater(*)`
 
-| Name           | Value Type | Writable | Versions   | Notes |
-| -------------- | ---------- | -------- | ---------- | ----- |
-| `Id`           | string     | no       |            |       |
-| `Readonly`     | bool       | no       | from 4.1.1 |       |
-| `Name`         | string     | yes      |            |       |
-| `Number`       | string     | yes      | before 5.0 |       |
-| `RosterNumber` | string     | yes      | from 4.1.1 |       |
-| `Flags`        | string     | yes      |            |       |
+| Name           | Value Type | Writable | Versions    | Notes |
+| -------------- | ---------- | -------- | ----------- | ----- |
+| `Id`           | string     | no       |             |       |
+| `Readonly`     | bool       | no       | from 4.1.1  |       |
+| `Name`         | string     | yes      |             |       |
+| `Number`       | string     | yes      | before 5.0  |       |
+| `RosterNumber` | string     | yes      | from 4.1.1  |       |
+| `Flags`        | string     | yes      |             |       |
+| `Pronouns`     | string     | yes      | from 2023.0 |       |

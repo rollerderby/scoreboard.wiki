@@ -11,16 +11,16 @@ The Controls tab is split into several sections. Top to bottom these are:
 ![images/controls-options.png](images/controls-options.png)
 
 * The clock controls that are used to enter what's currently happening in terms of clocks.
-![Screenshot_20200304_114937](https://user-images.githubusercontent.com/34135287/75872331-3d58bc00-5e0e-11ea-99d0-24a8b2bc789a.png)
+![Screenshot_20200304_114937](images/operator-clock-controls.png)
 
 * The team controls that are used to enter what's currently happening in terms of points and timeouts.
-![Screenshot_20200718_215300](https://user-images.githubusercontent.com/34135287/87861076-217c2f80-c943-11ea-845b-79287a1c4b93.png)
+![Screenshot_20200718_215300](images/operator-teams.png)
 
 * The clock details that display the state of the various clocks and can be used to correct clock values and data on jams, periods, and timeouts.
-![Screenshot_20200304_115403](https://user-images.githubusercontent.com/34135287/75872675-e1426780-5e0e-11ea-8d57-a250a213061b.png)
+![Screenshot_20200304_115403](images/operator-clock-details.png)
 
 * The Score sheets that display the recorded points data and allow you to edit it.
-![Screenshot_20200304_115708](https://user-images.githubusercontent.com/34135287/75872901-4b5b0c80-5e0f-11ea-92d9-b769024de39f.png)
+![Screenshot_20200304_115708](images/sk-sheets.png)
 
 ## Basic Workflow
 
@@ -48,6 +48,7 @@ The Controls tab is split into several sections. Top to bottom these are:
 * First, always verify the total score with each scorekeeper. Keeping the score accurate is your first priority at this point - verify it after every jam.
 * Second, if you are entering jammers, select them with the "Jammer" buttons for each team. (If your crew is using CRG lineup tracking, you should leave this to the LT unless the two of you agreed on you helping with this.)
   * When a jammer or pivot is marked as in the box at the end of a jam, they are automatically set for the next jam.
+  * Skaters that have previously been Jammer/Pivot are highlighted with a dark background in the corresponding selector.
 * If you have time, you may also enter the pivots with the "Pivot" buttons. You can also do this after the jam has started. (Or you can skip this step - it's not required, it just makes star passes easier.)
 * During the lineup period, keep a finger near the "Timeout" button so you can stop the clock quickly if needed. (If *you* call for a timeout, don't forget to stop the clock when it is issued!)
 * When the jam timer whistles the start of the next jam, start the jam by pressing the "Start Jam" button.
@@ -95,10 +96,9 @@ The Controls tab is split into several sections. Top to bottom these are:
 
 ### Points corrections for past Scoring trips
 
-* In the SK sheet click on the trip you want to change.
-* In the popup change the score either with the up/down buttons or by entering the new score directly.
-* Close the popup.
-* If you need to change multiple trips in the same jam, you can use the "Previous" and "Next" button to switch trips without closing and reopening the popup.
+* In the SK sheet put the Jam you want to change into edit mode.
+* Use the "+" or "-" button on the scoring trip you want to change to adjust the score.
+* Click the edit button again to turn off edit mode.
 * Note that if you are using the WFTDA ruleset (or any other ruleset with the WFTDA late score rule active) changes will only affect the jam and toal scores if they are made before the following jam ends (or starts if in the last two minutes of the game). Otherwise a corresponding OS offset will be added to the jam.
   * If an OS offset has been added click on the Jam score (there should be a red dot in the cell indicating that this jam has an offset) and in the popup enter the reason the adjustment was necessary.
   * In the popup you can also edit or remove the offset.
@@ -115,8 +115,9 @@ The Controls tab is split into several sections. Top to bottom these are:
 
 ### Removing an erroneuosly entered scoring trip (and possibly setting NI)
 
-* Click on the trip you want to remove.
-* Click on "Remove Trip".
+* On the SK sheet put the Jam on Edit mode.
+* Click the "X" button on the trip you want to remove.
+* End Edit mode
 
 ### Recording a jammer who gets reabsorbed into an already completed trip (or a -1 trip from the initial trip)
 
@@ -136,16 +137,13 @@ If the Jam.SuddenScoring rule is enabled, this is handled automatically. The det
 
 ### Adding a missed Jam (= increasing the jam number)
 
-* In the jam clock section click on the jam number.
-* Identify the place where the missing jam should go and click the corresponding "Insert Before" button.
-* Close the popup.
+* On the SK sheet put the jam after the one to be inserted into edit mode.
+* Click "Insert Jam".
 
 ### Removing a Jam recorded in error (= decreasing the jam number)
 
-* In the jam clock section click on the jam number.
-* Find the surplus jam in the list and click the corresponding "Delete" button.
-  * If there are points or a star pass recorded for the jam, those have to be removed first.
-* Close the popup.
+* Put the Jam in question into edit mode.
+* Click the "Remove Jam" button.
 
 ### Unstarting a period/game
 
@@ -166,51 +164,47 @@ otherwise:
 
 ### Adjusting the type of a past timeout (Adjusting timeout/OR numbers 1)
 
-* Click on the number in the timeout clock section or either of the TTO or OR counts.
-* Find the relevant timeout and in the "Type" dropdown select the correct type.
-* If the timeout was a retained OR, clcik the "Retained" button.
-* Close the popup.
+* Put the timeout into edit mode.
+* In the "Type" dropdown select the correct type.
+* End edit mode.
 
 ### Adding a missed timeout (Adjusting timeout/OR numbers 2)
 
-* Click on the number in the timeout clock section or either of the TTO or OR counts.
-* In the bottom row in the period dropdown select, which period the timeout should be added to.
-* Click "Add Timeout". This will add a timeout at the end of the selected period. (If it is not the current period, the new timout might not be at the bottom of the list.)
-* In the newly added line adjust after which jam the timeout occured and which type it was using the corresponding dropdowns. Select "Retained" if appropriate.
-* Close the popup.
+* Put the jam or tiemout prior to the missed one into edit mode.
+* Click "Insert Timeout".
 
 ### Removing a timeout recorded in error (Adjusting timeout/OR numbers 3)
 
-* Click on the number in the timeout clock section or either of the TTO or OR counts.
-* Find the relevant timeout in the list and click "Delete".
-* Close the popup.
+* Put the timeout into edit mode.
+* Click "Remove Timeout".
 
 ### Fixing Lost/Lead/Call/Inj markings for past jams
 
 * In the paperwork section click on any of these markings in order to toggle it.
 
-### Fixing the Jammer for past jams
+### Fixing the Jammer/Pivot for past jams
 
-* In the SK sheet click on the jammer field you want to change.
-* In the dropdown that appears select the correct Jammer.
+* Put the Jam into edit mode.
+* In the dropdown that appears select the correct Jammer/Pivot.
 
-### Adding a Star pass to a past jam or moving a star pass to an earlier trip
+### Adding a Star pass to a past jam
 
-* In the SK sheet click on the scoring trip (or the NI box for the initial trip) during which the star pass occured.
-* In the popup activate the "After SP" button.
-* Close the popup.
+* Put the Jam into edit mode.
+* Click "Add SP".
+* Move the SP to the correct scoring trip using the "SP in Initial" and arrow buttons.
+* End edit mode.
 
 ### Removing a star pass from a past jam
 
-* In the SK sheet click on the last scoring trip for the jam (or the NI box if there was no scoring trip).
-* In the popup deactivate the "After SP" button.
-* Close the popup.
+* Put the Jam into edit mode.
+* On the last scoring trip press the down arrow. If there is no scoring trip, deselect "SP on Initial".
+* End edit mode.
 
-### Moving a star pass to a later trip
+### Moving a star pass to a different trip
 
-* In the SK sheet click on the last scoring trip before the star pass (or the NI box if the star pass occurred during the first scoring trip).
-* In the popup deactivate the "After SP" button.
-* Close the popup.
+* Put the Jam into edit mode.
+* Adjust the trip with the "SP on Initial" and arrow buttons.
+* End edit mode.
 
 ### Ending a game prematurely
 

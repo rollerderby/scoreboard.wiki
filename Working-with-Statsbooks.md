@@ -66,8 +66,7 @@ If you can't get the im/export working even after stopping and restarting CRG, y
 Try to have the following information:
 
 - Does the problem appear for all games/statsbooks or only for a specific one?
-- Any output in the scorebaord-Windows window (or the console when running on linux or apple).
-  - It's best if you can save it into a text file. Otherwise make a screenshot or Photo. If there is more output than fits in the window, even after resizing, make multiple screenshots. (If it's too much to grab everything, the part at the top is usually most helpful.)
+- The "crg.log" file from the logs folder of your CRG installation.
 - For specific imports: The statsbook you are trying to import.
 - For specific exports: The JSON file of the game you are trying to export.
 - If all im/exports are affected: The complete ScoreBoard JSON you can get with the "All Data" button in the download section of the "Games / Teams / Rulesets" page.

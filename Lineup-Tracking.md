@@ -38,8 +38,8 @@ Once the scorebaord operator marks the jam end, the column next to the "Box" but
 
 * Finish the jam end procedure above.
 * If the substituted skater never sat down, mark them as sitting down now.
-* Tap the menu icon next to the substituted skater's "Box" field (where the "Go To Next Jam" button was).
-* In the top left of the popup select the substituting skater.
+* Tap the menu icon next to the substituted skater's "Box" field.
+* In the button row select the substituting skater.
 * Tap "Substitute".
 
 ### Self-reports and overturned penalties

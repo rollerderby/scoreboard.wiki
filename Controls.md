@@ -9,6 +9,7 @@ This is a description of all the elements on the main operator panel, moving fro
 * **Sudden Scoring** - When active, JRDA sudden scoring rules are used. This button is only visible if the corresponding rule is enabled and the halftime clock has run down or period two has been started.
 * **Enable Replace on Undo** - When active, pressing the "Undo" button will allow you to replace your button press with a different one at the same time. Very useful when an assumed jam start whistle turns out to actually be a timeout whistle. There is an option to replace with "No Action" which gives normal undo behaviour.
 * **Show Start/Stop Buttons** - Displays start and stop buttons on each individual clock. You should not normally need those.
+* **Use Score Adjustments** - Enables the score adjustments section described below.
 * **Show Tab Bar** - Allows hiding the tab bar above. Can be useful on small screens.
 * **Start New Game** - Starts a new game.
 * **End of Period Controls** - Displays controls to be used at the end of the period.  Will turn orange to remind you at the end of the period.
@@ -20,10 +21,11 @@ This is a description of all the elements on the main operator panel, moving fro
 * **(Un)official Score** - When activated marks the game as finished and the score as final.
 * **Timeout Before Period End** - Returns the scoreboard from "Unofficial Score"/"Intermission" to a timeout with time left on the period clock. (A popup will come up allowing you to set that time.)
 * **Overtime** - Brings up a dialog box to set the lineup time leading to an overtime jam.
+* **Show Clock during Final Score** - When enabled the intermission clock will be displayed underneath the "Final Score" label. This can be used to indicate the time to the next game while still showing the previous result.
 
 ### Clock Controls
 
-![Screenshot_20200304_114937](https://user-images.githubusercontent.com/34135287/75872331-3d58bc00-5e0e-11ea-99d0-24a8b2bc789a.png)
+![Screenshot_20200304_114937](images/operator-clock-controls.png)
 
 These buttons change their text based on the current function. When they are inactive the text will be "---"
 
@@ -35,7 +37,7 @@ These buttons change their text based on the current function. When they are ina
 
 ### Team Controls
 
-![Screenshot_20200718_215300](https://user-images.githubusercontent.com/34135287/87861076-217c2f80-c943-11ea-845b-79287a1c4b93.png)
+![Screenshot_20200718_215300](images/operator-teams.png)
 
 Each team has a set of controls and displays for that team.  They are identical except for being mirror images.
 
@@ -57,21 +59,21 @@ Each team has a set of controls and displays for that team.  They are identical 
   * *Call* - Indicates that the jammer has called off the jam. Is automatically marked if a jam ends after less than 2 minutes and the jammer was lead. If you press this during a jam, the jam will be stopped.
   * *Inj* - Indicates that the jam was called for injury. This is synced between both teams and will unset "Call" (and vice versa). In the rare event that a lead jammer calloff and an injury calloff happened at the same time, you can mark both boxes in the SK-sheet. If you press this during a jam, the jam will be stopped.
   * *NI* - Indicates that the jammer is still on their initial trip (or never completed it if the jam is over). When active pressing it has the same effect as "Add Trip". During the first scoring trip it has the same effect as "Remove Trip". During later trips, pressing it has no effect.
-* **&lt;Jammer Number Buttons>** - Used to select the jammer.
+* **&lt;Jammer Number Buttons>** - Used to select the jammer. Skaters that have been a Jammer in this game are marked with a dark background.
 * **Box (Jammer)** (Not available when lineup tracking is used in CRG 4.1 and later) - Indicates the jammer has gone to the box.  Press again to rescind box status.  If the jammer is still in the box at the end of the jam, their number will be retained for the next jam.
-* **&lt;Pivot Number Buttons>** - Used to select the pivot.
+* **&lt;Pivot Number Buttons>** - Used to select the pivot. Skaters that have been Pivot in this game are marked with a dark background.
 * **Box (Pivot)** (Not available when lineup tracking is used in CRG 4.1 and later) - Indicates the original pivot has gone to the box. (Use this button for the pivot-turned-jammer after a star pass.) Press again to rescind box status.  If the pivot is still in the box at the end of the jam, their number will be retained for the next jam.  If the jam ends with the pivot in the box after a star pass, this will transfer their number to the "jammer" box.
 
 ### Clock Details
 
-![Screenshot_20200304_115403](https://user-images.githubusercontent.com/34135287/75872675-e1426780-5e0e-11ea-8d57-a250a213061b.png)
+![Screenshot_20200304_115403](images/operator-clock-details.png)
 
 There are five individual clocks - Period, Jam, Lineup, Timeout, and Intermission.  In most circumstances, you will not manually adjust the controls for *any* of these clocks.  The one exception is the period clock during timeouts, which you will adjust as directed by the jam timer. As the controls are the same for each clock, they will be described here once only, from top to bottom.
 
 * **&lt;Clock Name>** - Self explanatory
 * **&lt;counter>** - This gives the number associated with each clock. The period and jam numbers have their usual meanings.  Note that the jam number displayed between jams is the number for the *previous* jam.   The lineup number is essentially meaningless. The timeout number is the total number of timeouts in the game. The Intermission number follows the period number. Clicking the number of periods, jams, or timeouts will open a popup that allows editing, adding, or removing the respective type of element.
 * **Start / Stop** - manually starts and stops the clock.  As this is *not* the intended way to start and stop the clocks, it is strongly discouraged that the scoreboard operator use these buttons except for testing. They are not guaranteed to work as desired in a game situation at present, or in the future. (These buttons are only visible if enabled with the corresponding control at the top.)
-* **-1 / &lt;clock>; /+1** - The -/+ keys decrement and increment the time on the clock.  Note that in most cases, clocks should not be adjusted while they are running unless specifically envisioned in the procedures for your game or tournament. Clicking the clock will bring up a sub window:
+* **-1 / &lt;clock> /+1** - The -/+ keys decrement and increment the time on the clock.  Note that in most cases, clocks should not be adjusted while they are running unless specifically envisioned in the procedures for your game or tournament. Clicking the clock will bring up a sub window:
   * Time
     * *Start / Reset Time / Stop* - Start and stop are identical to the buttons on the main page.  Reset Time returns the clock to zero.
     * *-sec / +sec* - Like the +/- 1 buttons on the main page.
@@ -98,14 +100,36 @@ There are five individual clocks - Period, Jam, Lineup, Timeout, and Intermissio
   * *Delete* - Delete this timeout.
   * *Add Timeout* - Add a timeout to the selected period. You can edit jam and type afterwards.
 
+### Score Adjustments
+
+![images/score-adjustments](images/operator-score-adjustments.png)
+
+This section is only visible if enabled in  the options at the top. It is intended to give the ability to record score adjustments for earlier scoring trips with hotkeys to be applied to a the scoring trip when the operator is comfortable taking their eyes off the track. (Usually at the end of the jam.)
+
+* **+1 / -1** - Change the active score adjustment.
+* **Stash** - Stash the active score adjustment and start a new one. The adjustment is also stashed 4 seconds after the last edit or when the jam ends.
+
+Beolw are all the stashed adjustments that have not been applied yet. For each of them you can select a trip to apply them to or discard them.
+
 ### SK sheets
 
-![Screenshot_20200304_115708](https://user-images.githubusercontent.com/34135287/75872901-4b5b0c80-5e0f-11ea-92d9-b769024de39f.png)
+![Screenshot_20200304_115708](images/sk-sheets.png)
 
-The SK sheets use the same layout as the corresponding sheets from the [WFTDA statsbook](https://resources.wftda.org/stats) except that the rows are reversed so the most recent jam is at the top and older jams scroll out of view.
+The SK sheets use the same layout as the corresponding sheets from the [WFTDA statsbook](https://resources.wftda.org/stats) except that the rows are reversed so the most recent jam is at the top and older jams scroll out of view and there are extra rows for timeouts inserted at the corresponding points.
 
 You can toggle/edit most elements by clicking on them. The columns are from left to right:
 
+* *Edit Button* - turns the row into edit mode. This adds a number of buttons that allow you to edit the corresponding jam/timeout.
+  ![sk-edit-mode](images/sk-edit-mode.png)
+  * *Add SP* (only when there is no SP recorded for the team this jam) - Adds a star pass for this team to the jam.
+  * *SP on Initial* (only when team made an SP) - toggles if the star pass happened during the initial trip or a scoring trip.
+  * *Insert Timeout* - Add a timeout after this Jam.
+  * *+ / -* - Edits the points for this trip.
+  * *X* - Removes this trip.
+  * *&lt;arrows>* (only when team made an SP) - Move this scoring trip into this row.
+  * *Add* - Add another scoring trip at the end.
+  * *Remove Jam* - Remove this Jam.
+  * *Insert Jam* - Insert another Jam before this one.
 * *Jam Number* - The number of the jam, SP, or SP*. Note that due to reversal SP rows belong to the jam number below them.
 * *Jammer* - The number of the jammer. Clicking on it opens a popup in which you can select the jammer.
 * *Lead/Lost/Call/Inj* - Checkboxes that can be toggled by clicking on them. Note that Inj is synced between teams.
