@@ -222,6 +222,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `ActiveScoreAdjustment`       | ScoreAdjustment | yes                                                    | from 2023.0  | clear to stash active score adjustment                                                                                    |
 | `ActiveScoreAdjustmentAmount` | number          | yes                                                    | from 2023.0  |                                                                                                                           |
 | `ScoreAdjustment(_id_)`       | ScoreAdjustment | yes                                                    | from 2023.0  |                                                                                                                           |
+| `TotalPenalties`              | number          | no                                                     | from 2023.1  |                                                                                                                           |
 
 ## Elements in `ScoreBoard.Game(*).Team(*).ScoreAdjustment(*)` and `ScoreBoard.CurrentGame.Team(*).ScoreAdjustment(*)`
 
@@ -332,28 +333,32 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Period(*)`, `ScoreBoard.Game(*).Period(*)`, and `ScoreBoard.CurrentGame.Period(*)`
 
-| Name               | Value Type | Writable | Versions    | Notes                        |
-| ------------------ | ---------- | -------- | ----------- | ---------------------------- |
-| `Id`               | string     | no       |             |                              |
-| `Readonly`         | bool       | no       | from 4.1.1  |                              |
-| `Number`           | number     | no       |             |                              |
-| `Previous`         | PeriodId   | no       |             |                              |
-| `Next`             | PeriodId   | no       |             |                              |
-| `CurrentJam`       | JamId      | no       |             |                              |
-| `CurrentJamNumber` | number     | no       |             | copy of `CurrentJam->Number` |
-| `FirstJam`         | JamId      | no       |             |                              |
-| `FirstJamNumber`   | number     | no       |             | copy of `FirstJam->Number`   |
-| `SuddenScoring`    | bool       | no       | from 5.0.10 |                              |
-| `Running`          | bool       | no       |             |                              |
-| `Duration`         | number     | no       |             |                              |
-| `WalltimeStart`    | number     | yes      |             |                              |
-| `WalltimeEnd`      | number     | yes      |             |                              |
-| `LocalTimeStart`   | string     | yes      | from 4.1.1  |                              |
-| `Jam(_number_)`    | Jam        | no       |             |                              |
-| `Timeout(_id_)`    | Timeout    | yes      |             |                              |
-| `Delete`           | -          | -        |             |                              |
-| `InsertBefore`     | -          | -        |             |                              |
-| `InsertTimeout`    | -          | -        |             |                              |
+| Name                | Value Type | Writable | Versions    | Notes                        |
+| ------------------- | ---------- | -------- | ----------- | ---------------------------- |
+| `Id`                | string     | no       |             |                              |
+| `Readonly`          | bool       | no       | from 4.1.1  |                              |
+| `Number`            | number     | no       |             |                              |
+| `Previous`          | PeriodId   | no       |             |                              |
+| `Next`              | PeriodId   | no       |             |                              |
+| `CurrentJam`        | JamId      | no       |             |                              |
+| `CurrentJamNumber`  | number     | no       |             | copy of `CurrentJam->Number` |
+| `FirstJam`          | JamId      | no       |             |                              |
+| `FirstJamNumber`    | number     | no       |             | copy of `FirstJam->Number`   |
+| `SuddenScoring`     | bool       | no       | from 5.0.10 |                              |
+| `Running`           | bool       | no       |             |                              |
+| `Duration`          | number     | no       |             |                              |
+| `WalltimeStart`     | number     | yes      |             |                              |
+| `WalltimeEnd`       | number     | yes      |             |                              |
+| `LocalTimeStart`    | string     | yes      | from 4.1.1  |                              |
+| `Jam(_number_)`     | Jam        | no       |             |                              |
+| `Timeout(_id_)`     | Timeout    | yes      |             |                              |
+| `Delete`            | -          | -        |             |                              |
+| `InsertBefore`      | -          | -        |             |                              |
+| `InsertTimeout`     | -          | -        |             |                              |
+| `Team1PenaltyCount` | number     | no       | from 2023.1 |                              |
+| `Team2PenaltyCount` | number     | no       | from 2023.1 |                              |
+| `Team1Points`       | number     | no       | from 2023.1 |                              |
+| `Team2Points`       | number     | no       | from 2023.1 |                              |
 
 ## Elements in `ScoreBoard.Jam(*)`, `ScoreBoard.Period(*).Jam(*)`, `ScoreBoard.Game(*).Jam(*)`, `ScoreBoard.Game(*).Period(*).Jam(*)`, `ScoreBoard.CurrentGame.Jam(*)`, and `ScoreBoard.CurrentGame.Period(*).Jam(*)`
 

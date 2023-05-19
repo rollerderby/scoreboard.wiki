@@ -39,6 +39,12 @@ This section contains the event/venue information from the top of the IGRF.
 * If you enter a date and start time before loading the game it will be used to set up "Time to Derby".
   * If date and/or time are not set they will be filled on game start.
 
+## Summary
+
+![images/igrf-summary.png](images/igrf-summary.png)
+
+This section displays the info that has to be put into the summary section of the physical IGRF copy before signing.
+
 ## Expulsions
 
 ![images/igrf-expulsions.png](images/igrf-expulsions.png)
