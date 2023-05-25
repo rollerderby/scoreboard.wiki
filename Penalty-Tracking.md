@@ -1,5 +1,7 @@
 For penalty tracking tablets with about 10" screen diagonal and a 1080 resolution generally work quite well.
 
+![Screenshot_20200304_182614](https://user-images.githubusercontent.com/34135287/75905739-b293b380-5e45-11ea-96b6-bbd80a180139.png)
+
 ### Before the game
 
 * If your crew is not tracking lineups with CRG verify that the "CRG Tracks Lineups" setting is disabled.

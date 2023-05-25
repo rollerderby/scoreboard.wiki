@@ -1,12 +1,14 @@
 For lineup tracking tablets with about 10" screen diagonal and a 1080 resolution generally work quite well.
 
+![Screenshot_20200305_165258](images/lt-screen.png)
+
 ## Basic procedure
 
 ### Before the game
 
 * If lineup tracking mode is disabled, there will be a popup saying so. Tap "Enable" to enable lineup tracking mode.
 * If you haven't selected a team, there will be a popup that allows selecting a team. Mark the team you are supposed to track and press "Save".
-  * If you want to change your selection, you can get back to the popup by perssing the team name in the header row.
+  * If you want to change your selection, you can get back to the popup by tapping the team name in the header row.
 * If there is an orange "Go To Current Game" indicator at the top of the screen tap it.
 
 ### Before the Jam
@@ -17,9 +19,10 @@ For lineup tracking tablets with about 10" screen diagonal and a 1080 resolution
 ### During the Jam
 
 * When a skater is sent to the box, wait until they sit down, then tap the "Box" button for that skater. The button will turn light blue and get an exclamation mark in the corner when the penalty tracker enters a penalty for the skater and red with a dash in the corner once the skater is marked as sitting.
-  * For skaters that only sit after the jam ends, see below.
+  * For skaters that only sit after the jam ends don't do anything at this point.
 * When a skater is released, mark that by tapping their "Box" button again.
 * In the case of a star pass you don't have to do anything. The star pass indication will be taken from the scoreboard operator.
+  * You can tell that the scoreboard operator marked the SP by the small SP indicator in the top row turning green and an SP row appearing at the top of the paperwork.
 
 ### At Jam end
 
@@ -40,7 +43,6 @@ Once the scorebaord operator marks the jam end, the column next to the "Box" but
 * If the substituted skater never sat down, mark them as sitting down now.
 * Tap the menu icon next to the substituted skater's "Box" field.
 * In the button row select the substituting skater.
-* Tap "Substitute".
 
 ### Self-reports and overturned penalties
 
