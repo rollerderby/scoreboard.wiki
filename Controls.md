@@ -109,7 +109,7 @@ This section is only visible if enabled in  the options at the top. It is intend
 * **+1 / -1** - Change the active score adjustment.
 * **Stash** - Stash the active score adjustment and start a new one. The adjustment is also stashed 4 seconds after the last edit or when the jam ends.
 
-Beolw are all the stashed adjustments that have not been applied yet. For each of them you can select a trip to apply them to or discard them.
+Below are all the stashed adjustments that have not been applied yet. For each of them you can select a trip to apply them to or discard them.
 
 ### SK sheets
 
