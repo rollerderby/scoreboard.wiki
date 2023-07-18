@@ -28,7 +28,7 @@ The Controls tab is split into several sections. Top to bottom these are:
 
 * Set up your hotkeys if you are using them. ([[Configuring Hotkeys]]) Best practice is to *always* define hotkeys for "Start Jam", "Stop Jam/End Timeout/Lineup" (all the same button; the text changes based on the current function), and "Timeout," even if you intend to use the mouse for all other functions.
 * Check that the options at the top are set the way you expect them. Adjust them if necessary.
-  * Be especially aware of "Auto End Jam" as this is not stored per user for technical reasons.
+  * Be especially aware of "Auto End Jams" as this is not stored per user for technical reasons.
 * Select "Start New Game"
 * If your game has been prepared (see [[Preparing a Game]]) select the Game from the dropdown at the top. Else set up an adhoc game:
   * Select Team 1 and Team 2 from the dropdown lists. Team 1 is typically the home team or higher seed. If one or both of the teams are not in the list select "New Team" instead.
@@ -99,7 +99,7 @@ The Controls tab is split into several sections. Top to bottom these are:
 * In the SK sheet put the Jam you want to change into edit mode.
 * Use the "+" or "-" button on the scoring trip you want to change to adjust the score.
 * Click the edit button again to turn off edit mode.
-* Note that if you are using the WFTDA ruleset (or any other ruleset with the WFTDA late score rule active) changes will only affect the jam and toal scores if they are made before the following jam ends (or starts if in the last two minutes of the game). Otherwise a corresponding OS offset will be added to the jam.
+* Note that if you are using the WFTDA ruleset (or any other ruleset with the WFTDA late score rule active) changes will only affect the jam and total scores if they are made before the following jam ends (or starts if in the last two minutes of the game). Otherwise a corresponding OS offset will be added to the jam.
   * If an OS offset has been added click on the Jam score (there should be a red dot in the cell indicating that this jam has an offset) and in the popup enter the reason the adjustment was necessary.
   * In the popup you can also edit or remove the offset.
     * There is one scenario where this is needed: If you notice a scoring mistake during the following jam and adjust the score of the running jam in order to fix the total score with as little interruption of your workflow as possible. If you then move the points to the correct jam later (e.g. during the next timeout) both jams will get an OS offset. These offsets are in error and should be removed.
@@ -170,7 +170,7 @@ otherwise:
 
 ### Adding a missed timeout (Adjusting timeout/OR numbers 2)
 
-* Put the jam or tiemout prior to the missed one into edit mode.
+* Put the jam or timeout prior to the missed one into edit mode.
 * Click "Insert Timeout".
 
 ### Removing a timeout recorded in error (Adjusting timeout/OR numbers 3)
