@@ -15,6 +15,6 @@ For both methods you start in the Data Management (a.k.a. Games / Teams / Rulese
 * Fill in the info on the IGRF tab.
 * Switch to the Teams tab.
 * If one or both teams for the game are already in CRG as stored teams, select them in the dropdowns at the top. Else fill in the team info.
-  * If you have the sakter roster in a table with numbers in column 1 and names in column 2 you can simply paste that into either the new name or new number field and all skaters will be added.
+  * If you have the skater roster in a table with numbers in column 1 and names in column 2 you can simply paste that into either the new name or new number field and all skaters will be added.
 * If there are skaters that are listed but will not participate in the game mark them as "Not Skating" in the "Flags" column.
 * (optional) Mark the Captains as such in the "Flags" column.
