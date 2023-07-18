@@ -26,7 +26,7 @@ For lineup tracking tablets with about 10" screen diagonal and a 1080 resolution
 
 ### At Jam end
 
-Once the scorebaord operator marks the jam end, the column next to the "Box" buttons will turn orange with the text "Go To Next Jam"
+Once the scoreboard operator marks the jam end, the column next to the "Box" buttons will turn orange with the text "Go To Next Jam"
 
 * Make sure you are done recording the ending jam's lineup and have recorded all box entries and leaves that happened before he jam was over.
   * For skaters that sit down close to the whistle, agreeing on a hand signal with the penalty box officials can help getting a quick clarification.
