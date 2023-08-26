@@ -53,10 +53,10 @@ To change configurations for a different operator:
 
 ## Important Considerations when Assigning Hotkeys
 
-1. The space bar and any keys that don't produce a character (Shift, Control, Alt, Arrows, Function Keys, ...) can not be used as hotkeys.
+1. Keys that don't produce a character (Shift, Control, Alt, Arrows, Function Keys, ...) can not be used as hotkeys.
 
 2. Hotkeys are case sensitive - "a" and "A" are different hotkeys and may be assigned to different actions.
-One common use for this feature is to assign lower case keys to "Points +1" and "Add Trip" and the corresponding upper case keys to the inverse actions "Points -1" and "Remove Trip".
+One common use for this feature is to assign lower case keys (key pressed alone) to "Points +1" and "Add Trip" and the corresponding upper case keys (Shift + key) to the inverse actions "Points -1" and "Remove Trip".
 
 3. In a situation with multiple operators using the same computer, *always* log out and log back in as a different
 user before changing hotkeys. It is impolite and confusing to redefine the hotkeys for another operator.
