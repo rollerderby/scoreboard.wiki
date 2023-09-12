@@ -53,7 +53,7 @@ Details on customizing each type of screen are below.
 
 ### ScoreBoard
 
-* *Hide Logos* - When active hides team logos from the main scorebaord view in favor of larger names. Logos will still appear on the overlay. Default: Off
+* *Hide Logos* - When active hides team logos from the main scoreboard view in favor of larger names. Logos will still appear on the overlay. Default: Off
 * *Swap Team Sides* - When active swaps which side the teams appear on the scoreboard.  This will not affect the operator controls. Default: Off
 * *Box Style* - This dropdown changes the appearance of the boxes on the scoreboard
 * *Side Padding* - This adds padding to the side of the scoreboard.  Useful if your projector isn't matching the aspect ratio of the screen well.
