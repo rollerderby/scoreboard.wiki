@@ -4,9 +4,7 @@ All the info on this wiki has been updated for version 2023 of CRG. This version
 
 This wiki is the primary documentation for the CRG Roller Derby Scoreboard, a browser-based scoreboard solution that also provides overlays for video production and the ability to track full game data.
 
-In addition to the wiki topics, the [Derby Scoreboard Facebook group](https://www.facebook.com/groups/derbyscoreboard/) is very active and currently the best way to reach other users. However, currently no developer is on Facebook. In order to reach out to them, it's best to use the [Github Issues Page](https://github.com/rollerderby/scoreboard/issues).
-
-A mailing list and wiki were available on SourceForge (the original location for this project) but they are not currently used. Subscribing to the SourceForge mailing list and consulting the wiki there is not recommended.
+In order to reach out to the developers, it's best to use the [Github Issues Page](https://github.com/rollerderby/scoreboard/issues). (You can also open issues to ask questions.)
 
 While this site provides documentation on how to set up and use the software, scoreboard operators should also be familiar with the [Rules of Flat Track Roller Derby](https://rules.wftda.com/) and the [WFTDA Officiating Practices](https://static.wftda.com/officiating/wftda-officiating-procedures.pdf).
 

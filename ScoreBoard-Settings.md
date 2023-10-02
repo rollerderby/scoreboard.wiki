@@ -16,9 +16,11 @@
   * When active the "Box" buttons for Jammers and Pivots will be hidden from the "Controls" tab as box trips are now entered by the LT.
   * When not active (default) penalties will automatically marked as served.
   * When you open the LT or PLT screen and lineup tracking is disabled, you will get a button to enable it from there.
-* *Blank Statsbook File* - Path to a blank WFTDA statsbook file (2019 version, both A4 and US Letter will work). The path is relative to your CRG folder. (E.g. "config/wftda-statsbook-full-A4.xlsx" for the A4 version placed in the config subfolder.) Default: Unset, as you will have to download the file yourself. *Note*: If you upload a blank statsbook through the "Games / Teams / Rulesets" page, this will be set automatically.
+* *Blank Statsbook File* - Path to a blank WFTDA statsbook file (2019 version, both A4 and US Letter will work). The path is relative to your CRG folder. (E.g. "config/wftda-statsbook-full-A4.xlsx" for the A4 version placed in the config subfolder.) Default: Unset, as you will have to download the file yourself.
+  * There is a checkmark or X next to the field indicating if the file can be used for exports.
+  * *Note*: If you upload a blank statsbook through the "Games / Teams / Rulesets" page, this will be set automatically.
 * *Team Name for Display* - The preferred name of a team to be used in most of CRG. See the [[Team Editor]] page for a detailed explanation of which names CRG uses where for teams and how they are determined. Default: "League Name"
-* *Team Name for Files* - The name of a team to be used in statsbook files. *Note*: This must be "League Name" (default) when exporting statsbooks for WFTDA sanctioned games.
+* *Team Name for Files* - The name of a team to be used in statsbook files. *Note*: This must be "Full Name" (default) when exporting statsbooks for WFTDA sanctioned games.
 * *Name Format for new games* - The name format string used when creating a game. Default: "%G %d %1 vs. %2 (%s: %S)"
   * Supports the following variables:
     | Variable | Meaning                                                        |
@@ -36,7 +38,7 @@
 
 The controls on this page are set up to allow you to preview changes to the scoreboard before you actually display them to the world.  When the page first loads, click both *Show Preview* buttons at the bottom of the page.  The left side of the page will now display what's currently visible on the scoreboard, and the right side will display a preview of what will be displayed next.
 
-If you want to live dangerously and apply changes directly to the scoreboard, you can switch the *Edit* dropdown to read "Live ScoreBoard"  Now any changes you make will be instantly visible to the entire venue.
+If you want to live dangerously and apply changes directly to the scoreboard, you can switch the *Edit* dropdown to read "Live ScoreBoard".  Now any changes you make will be instantly visible to the entire venue.
 
 When you edit the preview the usual work flow is as follows:
 

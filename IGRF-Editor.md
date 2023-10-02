@@ -24,9 +24,8 @@ The buttons allow generating and downloading the game data JSON and statsbook fi
   * Manual updates before the game will not inhibit automatic updates after the game.
 * After the first manual update the json file is only updated when "Update" is pressed again. It is recommended to do a manual update once you are done processing the sheets to protect the data file from accidental changes.
 * The statsbook file will only be generated on manual updates and only if a blank WFTDA statsbook has been set up.
-  * In order to generate statsbooks you have to download a blank copy of the January 2019 version of the WFTDA statsbook (US letter and A4 both work) and tell CRG where to find it in the settings tab/page.
-    * If you put the statsbook file in the base folder of your CRG installation you can simply enter the filename in the setting. If it is in a subfolder you have to give a relative path (without leading / or \\).
-  * Generating a statsbook may take a few seconds. The "Last Updated" field will be updated after generation is complete so you can use this to check if it's done.
+  * In order to generate statsbooks you have to download a blank copy of the January 2019 version of the WFTDA statsbook (US letter and A4 both work) and upload it to CRG on the "Games / Teams / Rulesets" screen.
+  * Generating a statsbook may take a few seconds. There will be a spinner indicating that the operation is still in progress.
   * While statsbook generation has been implemented in a way that should minimize interference with other operation, it may still cause some lag on slower computers simply due to the processor load it causes. On such computers it is recommended to only generate statsbooks during stoppages of gameplay. If you still want to update the JSON file before that, you can temporarily unset the path to the blank statsbook.
 * The generated files are also available in the "Game Data" tab of the File management screen and will remain available there after the game is deleted from internal storage.
 

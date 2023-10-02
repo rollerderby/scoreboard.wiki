@@ -61,9 +61,9 @@ You can copy a complete team/NSO/referee roster at once and paste it into one of
 
 ## Getting Help
 
-If you can't get the im/export working even after stopping and restarting CRG, you may want to ask for help on the Facebook group or open an issue on github.
+If you can't get the im/export working even after stopping and restarting CRG, you may want to open an issue on github.
 
-Try to have the following information:
+Have as much of the following information as you can:
 
 - Does the problem appear for all games/statsbooks or only for a specific one?
 - The "crg.log" file from the logs folder of your CRG installation.

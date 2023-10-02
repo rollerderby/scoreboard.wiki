@@ -51,46 +51,46 @@ Notes:
 
 ## Elements in `ScoreBoard`
 
-| Name                  | Value Type   | Writable       | Versions      | Notes                                                               |
-| --------------------- | ------------ | -------------- | ------------- | ------------------------------------------------------------------- |
-| `Id`                  | string       | no             | from 4.1.1    | always empty string                                                 |
-| `Readonly`            | bool         | no             | from 4.1.1    |                                                                     |
-| `CurrentPeriodNumber` | number       | no             | before 5.0    | copy of `CurrentPeriod->Number`                                     |
-| `CurrentPeriod`       | PeriodId     | no             | before 5.0    |                                                                     |
-| `InPeriod`            | bool         | no             | before 5.0    | copy of `CurrentPeriod->Running`                                    |
-| `UpcomingJam`         | JamId        | no             | before 5.0    |                                                                     |
-| `UpcomingJamNumber`   | number       | no             | before 5.0    | copy of `UpcomingJam->Number`                                       |
-| `InJam`               | bool         | no             | before 5.0    |                                                                     |
-| `InOvertime`          | bool         | no             | before 5.0    |                                                                     |
-| `CurrentTimeout`      | TimeoutId    | no             | before 5.0    |                                                                     |
-| `TimeoutOwner`        | TimeoutOwner | during timeout | before 5.0    | copy of `CurrentTimeout->Owner`                                     |
-| `OfficialReview`      | bool         | during timeout | before 5.0    | copy of `CurrentTimeout->Review`                                    |
-| `NoMoreJam`           | bool         | no             | before 5.0    |                                                                     |
-| `OfficialScore`       | bool         | yes            | before 5.0    |                                                                     |
-| `Clock(_clock_)`      | Clock        | no             | before 5.0    |                                                                     |
-| `Team(_number_)`      | Team         | no             | before 5.0    |                                                                     |
-| `Period(_number_)`    | Period       | no             | before 5.0    | There is a `Period(0)` for technical reasons. Just ignore it.       |
-| `Jam(_number_)`       | Jam          | no             | before 5.0    | Should only hold one element at a time pointed to by `UpcomingJam`. |
-| `PenaltyCodes`        | no           | PenaltyCodes   | before 5.0    |                                                                     |
-| `Game(_id_)`          | Game         | yes            | from 5.0      |                                                                     |
-| `CurrentGame`         | CurrentGame  | no             | from 5.0      | change `ScoreBoard.CurrentGame.Game` to set the current game        |
-| `Rulesets`            | Rulesets     | no             |               |                                                                     |
-| `Settings`            | Settings     | no             |               |                                                                     |
-| `Twitter`             | Twitter      | no             | before 5.0.10 |                                                                     |
-| `Media`               | Media        | no             |               |                                                                     |
-| `Clients`             | Clients      | no             | from 4.1.1    |                                                                     |
-| `PreparedTeam(_id_)`  | PreparedTeam | yes            |               |                                                                     |
-| `Version(_type_)`     | string       | no             |               | `Version(release)` is the version number of the running server      |
-| `Reset`               | -            | -              | before 5.0    |                                                                     |
-| `StartJam`            | -            | -              | before 5.0    |                                                                     |
-| `StopJam`             | -            | -              | before 5.0    | Also used to stop timeouts.                                         |
-| `Timeout`             | -            | -              | before 5.0    |                                                                     |
-| `ClockUndo`           | -            | -              | before 5.0    |                                                                     |
-| `ClockReplace`        | -            | -              | before 5.0    |                                                                     |
-| `StartOvertime`       | -            | -              | before 5.0    |                                                                     |
-| `OfficialTimeout`     | -            | -              | before 5.0    |                                                                     |
-| `BlankStatsbookFound` | bool         | yes            | from 5.0.6    |                                                                     |
-| `ImportsInProgress`   | number       | yes            | from 5.0.10   |                                                                     |
+| Name                  | Value Type   | Writable       | Versions      | Notes                                                                     |
+| --------------------- | ------------ | -------------- | ------------- | ------------------------------------------------------------------------- |
+| `Id`                  | string       | no             | from 4.1.1    | always empty string                                                       |
+| `Readonly`            | bool         | no             | from 4.1.1    |                                                                           |
+| `CurrentPeriodNumber` | number       | no             | before 5.0    | copy of `CurrentPeriod->Number`                                           |
+| `CurrentPeriod`       | PeriodId     | no             | before 5.0    |                                                                           |
+| `InPeriod`            | bool         | no             | before 5.0    | copy of `CurrentPeriod->Running`                                          |
+| `UpcomingJam`         | JamId        | no             | before 5.0    |                                                                           |
+| `UpcomingJamNumber`   | number       | no             | before 5.0    | copy of `UpcomingJam->Number`                                             |
+| `InJam`               | bool         | no             | before 5.0    |                                                                           |
+| `InOvertime`          | bool         | no             | before 5.0    |                                                                           |
+| `CurrentTimeout`      | TimeoutId    | no             | before 5.0    |                                                                           |
+| `TimeoutOwner`        | TimeoutOwner | during timeout | before 5.0    | copy of `CurrentTimeout->Owner`                                           |
+| `OfficialReview`      | bool         | during timeout | before 5.0    | copy of `CurrentTimeout->Review`                                          |
+| `NoMoreJam`           | bool         | no             | before 5.0    |                                                                           |
+| `OfficialScore`       | bool         | yes            | before 5.0    |                                                                           |
+| `Clock(_clock_)`      | Clock        | no             | before 5.0    |                                                                           |
+| `Team(_number_)`      | Team         | no             | before 5.0    |                                                                           |
+| `Period(_number_)`    | Period       | no             | before 5.0    | There is a `Period(0)` for technical reasons. Just ignore it.             |
+| `Jam(_number_)`       | Jam          | no             | before 5.0    | Should only hold one element at a time pointed to by `UpcomingJam`.       |
+| `PenaltyCodes`        | no           | PenaltyCodes   | before 5.0    |                                                                           |
+| `Game(_id_)`          | Game         | yes            | from 5.0      |                                                                           |
+| `CurrentGame`         | CurrentGame  | no             | from 5.0      | change `ScoreBoard.CurrentGame.Game` to set the current game              |
+| `Rulesets`            | Rulesets     | no             |               |                                                                           |
+| `Settings`            | Settings     | no             |               |                                                                           |
+| `Twitter`             | Twitter      | no             | before 5.0.10 |                                                                           |
+| `Media`               | Media        | no             |               |                                                                           |
+| `Clients`             | Clients      | no             | from 4.1.1    |                                                                           |
+| `PreparedTeam(_id_)`  | PreparedTeam | yes            |               |                                                                           |
+| `Version(_type_)`     | string       | no             |               | `Version(release)` is the version number of the running server            |
+| `Reset`               | -            | -              | before 5.0    |                                                                           |
+| `StartJam`            | -            | -              | before 5.0    |                                                                           |
+| `StopJam`             | -            | -              | before 5.0    | Also used to stop timeouts.                                               |
+| `Timeout`             | -            | -              | before 5.0    |                                                                           |
+| `ClockUndo`           | -            | -              | before 5.0    |                                                                           |
+| `ClockReplace`        | -            | -              | before 5.0    |                                                                           |
+| `StartOvertime`       | -            | -              | before 5.0    |                                                                           |
+| `OfficialTimeout`     | -            | -              | before 5.0    |                                                                           |
+| `BlankStatsbookFound` | string       | yes            | from 5.0.6    | bool before 2023.4. Possible values: `none`, `checking`, `broken`, `true` |
+| `ImportsInProgress`   | number       | yes            | from 5.0.10   |                                                                           |
 
 ## Elements in `ScoreBoard.Game(*)` and `ScoreBoard.CurrentGame`
 

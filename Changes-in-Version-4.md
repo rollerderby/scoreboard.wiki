@@ -3,7 +3,7 @@ This page refers to Version 4.0. The changes from 4.0 to 4.1 have not been added
 
 The biggest change in CRG 4 is that CRG now collects all the data needed for a WFTDA statsbook. This necessitated a few changes to existing workflows and added a bunch of new interfaces. This page will give an overview of these changes and link to additional resources, where necessary.
 
-Any usage questions are best posted on the [Derby Scoreboard](https://www.facebook.com/groups/derbyscoreboard/) FaceBook group. There is also a [set of training videos](https://www.youtube.com/playlist?list=PLWi76Bd9Lfof46zUSEdZY7vrsF7WA6NxK) that can help you get started with this version.
+There is a [set of training videos](https://www.youtube.com/playlist?list=PLWi76Bd9Lfof46zUSEdZY7vrsF7WA6NxK) that can help you get started with this version.
 
 # Screen organization
 
