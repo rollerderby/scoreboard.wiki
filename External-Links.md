@@ -1,7 +1,7 @@
 The following pages and videos are not maintained by the CRG development team, and are not guaranteed to be accurate, complete, or even still in existence, but they may provide some help. If a version is given, that's the CRG version they were (or appeared to be) based on the last time the respective entry was updated.
 
 ## How Tos
-* (Version 2023) The visual indicator of dots on the current pass appears to be derived from the Dot System originally developed by Nine Inch Wheels. Here is a link to a [google drive share](https://drive.google.com/drive/folders/1G5Yz5qqK1WVi68t2TwaOR6Jb0l8ei0D3) with information on how it works.
+* (Version 2023) The visual indicator of dots on the current trip is from the Dot System originally developed by Nine Inch Wheels. Here is a link to a [google drive share](https://drive.google.com/drive/folders/1G5Yz5qqK1WVi68t2TwaOR6Jb0l8ei0D3) with information on how it works.
 
 * (Version 4.0) Here is a playlist with [video tutorials](https://www.youtube.com/playlist?list=PLWi76Bd9Lfof46zUSEdZY7vrsF7WA6NxK) by Brain of Terror on the Dublin Roller Derby youtube channel.
 
