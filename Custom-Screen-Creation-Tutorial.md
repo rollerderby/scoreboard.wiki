@@ -1,4 +1,4 @@
-All CRG frontend screens are web pages.  This tutorial constructs a simple example screen as an illustration of how to construct CRG frontend pages. It assumes you already have CRG version 5 installed on your computer.
+All CRG frontend screens are web pages.  This tutorial constructs a simple example screen as an illustration of how to construct CRG frontend pages. It assumes you already have the latest CRG version installed on your computer.
 
 The only Javascript add-on used by CRG is jQuery.  While it would certainly be possible to write a custom page without using it, because it is universally used by the existing CRG codebase, this tutorial will also employ it.  (Plus, it really DOES make things easier.)
 
