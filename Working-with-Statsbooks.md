@@ -10,6 +10,8 @@ In order to do so:
 - Once the file is processed, the game should show up in the games section below.
   - If it doesn't, something went wrong. See [Getting Help](#getting-help) below.
 
+**Note**: Statsbooks that have been edited on Google Sheets and redownloaded are known to cause issues with CRG. It is recommended to prepare your statsbook with Excel or LibreOffice.
+
 ## Exporting WFTDA Statsbooks
 
 You can both export a statsbook pre-game in order to print sheets for the game and export the full stats after the game for evaluation or submitting to a governing body. The export process is the same for both scenarios.
