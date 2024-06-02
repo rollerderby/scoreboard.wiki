@@ -1,5 +1,5 @@
 ***
-All the info on this wiki has been updated for version 2023 of CRG. This version is intended to remain stable until the end of the 2023/24 WFTDA season. See [[Release Schedule]] for more details.
+The info on this wiki is in the process of being updated for version 2025 of CRG. This version is intended to remain stable until the end of the 2024-26 WFTDA season. See [[Release Schedule]] for more details.
 ***
 
 This wiki is the primary documentation for the CRG Roller Derby Scoreboard, a browser-based scoreboard solution that also provides overlays for video production and the ability to track full game data.
@@ -21,6 +21,7 @@ While this site provides documentation on how to set up and use the software, sc
 * **[[Penalty Tracking]]**
 * **[[Lineup Tracking]]**
 * The **Penalty Lineup Tracking** interface combines the PT and LT inputs for one team on a single screen. See those pages for info how to operate it.
+* **[[Penalty Box Timing]]**
 
 ### Tips & Tricks
 

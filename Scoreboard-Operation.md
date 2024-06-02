@@ -75,7 +75,7 @@ The Controls tab is split into several sections. Top to bottom these are:
 * Once the clock has started, *then* determine the type of timeout. Usually the fastest way to get this information is from the jam timer.
 * If the timeout is an official timeout, press the "Official TO" button in the middle of the screen.
 * If the timeout is a team timeout or an official review, select the "Team TO" or "Off Review" button in the section for the appropriate team. The button should highlight to indicate the selected type of timeout. (If you change the type of timeout the number of available timeouts will be automatically corrected.)
-* If the timeout is an official review and you are signalled that the review was retained, press the "Retained" button for the appropriate team. (You can still do this after the timeout has ended. The button will always refer to the mmost recent OR of the team if that OR was in the current period.)
+* If the timeout is an official review and you are signalled that the review was retained, press the "Retained" button for the appropriate team. (You can still do this after the timeout has ended. The button will always refer to the most recent OR of the team if that OR was in the current period.)
 * When there are multiple timeouts back to back press the "New Timeout" button (same one you used to initially start the timeout) to end the first timeout and start a new one. The jam timer or a referee should be marking the approriate time with a timeout whistle signal.
   * After starting the new timeout select its type as for the first one.
 * When the jam timer blows the rolling whistle to end the timeout, press the "End Timeout" button. If you have not already run through the "Lineup" checklist, do so now.
@@ -93,6 +93,15 @@ The Controls tab is split into several sections. Top to bottom these are:
   * If overtime is warranted, press the "Overtime" button and enter the amount of lineup time, then press "Start Overtime Lineup Clock" to start the lineup.  (Note that different head officials have different preferences for the amount of time before starting the lineup for overtime. Fortunately, this doesn't happen very often.)
 
 ## Less Common Situations
+
+## Scoreboard switches to timeout after a jam ends
+
+* If you forgot to mark the end of a timeout at the rolling whistle, the timeout will continue to run in the background. Whenever there is no jam running, the timeout will be displayed.
+* Press **End Timout** any time outside of a jam in order to end the timeout.
+* If CRG is configured to keep displaying the timeout clock after the timeout ended (the current default due to WFTDA procedure), you also have to manually stop the timeout clock in order for the lineup clock to be displayed:
+  * Click on the header of the "Timeout" clock control (or the running clock value).
+  * In the popup click on the **Stop** button.
+  * Close the popup.
 
 ### Points corrections for past Scoring trips
 

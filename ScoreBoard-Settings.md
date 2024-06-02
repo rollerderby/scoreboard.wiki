@@ -7,7 +7,7 @@
   * *Official Score* - The text displayed after the game, once the "Final Score" button is clicked. Default: "Final Score"
   * *Official Score with clock* - The text displayed after the game, once the "Final Score" button is clicked when the clock during final score is activated. Default: "Final Score"
 * *Sync Clocks* - When active (default) all running clocks will tick over at the same moment.
-* *Clock shown after Timeout* - Which clock should be displayed in the lineup time between the end of a timeout and the start of the next jam. Some people have very strong feelings about this. Default: Lineup
+* *Clock shown after Timeout* - Which clock should be displayed in the lineup time between the end of a timeout and the start of the next jam. Some people have very strong feelings about this. Default: Timeout as per current WFTDA officiating procedures
 * *Auto Start* - Should CRG automatically start a Jam or Timeout after the lineup has run for the duration set in the ruleset? This is intended for scrimmages with low staffing where you have to run the scoreboard (mostly) unattended. Default: Off
 * *Time between end of Lineup and auto start being applied* - When Auto Start is active CRG will wait for this time before actually activating autostart. This is intended to give you time to override the auto start behaviour (e.g. start a timeout when auto start would have started a jam). When auto start activates the clocks will be adjusted to the values they would have had without this delay.
 * *Auto End Jams* - When active (default in CRG 5 - default will change in CRG 6) the jam will automatically be ended after the jam clock has reached 0. It is recommended to deactivate this unless you have to run the scoreboard (mostly) unattended.

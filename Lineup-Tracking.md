@@ -18,9 +18,9 @@ For lineup tracking tablets with about 10" screen diagonal and a 1080 resolution
 
 ### During the Jam
 
-* When a skater is sent to the box, wait until they sit down, then tap the "Box" button for that skater. The button will turn light blue and get an exclamation mark in the corner when the penalty tracker enters a penalty for the skater and red with a dash in the corner once the skater is marked as sitting.
+* (Only when CRG is not used for penalty box timing) When a skater is sent to the box, wait until they sit down, then tap the "Box" button for that skater. The button will turn light blue and get an exclamation mark in the corner when the penalty tracker enters a penalty for the skater and red with a dash in the corner once the skater is marked as sitting.
   * For skaters that only sit after the jam ends don't do anything at this point.
-* When a skater is released, mark that by tapping their "Box" button again.
+* (Only when CRG is not used for penalty box timing) When a skater is released, mark that by tapping their "Box" button again.
 * In the case of a star pass you don't have to do anything. The star pass indication will be taken from the scoreboard operator.
   * You can tell that the scoreboard operator marked the SP by the small SP indicator in the top row turning green and an SP row appearing at the top of the paperwork.
 
@@ -28,16 +28,18 @@ For lineup tracking tablets with about 10" screen diagonal and a 1080 resolution
 
 Once the scoreboard operator marks the jam end, the column next to the "Box" buttons will turn orange with the text "Go To Next Jam"
 
-* Make sure you are done recording the ending jam's lineup and have recorded all box entries and leaves that happened before he jam was over.
+* Make sure you are done recording the ending jam's lineup and you or the PBT have recorded all box entries and leaves that happened before he jam was over.
   * For skaters that sit down close to the whistle, agreeing on a hand signal with the penalty box officials can help getting a quick clarification.
 * Once you are done with the ended jam, tap "Go To Next Jam". All skaters that are not in the box and don't have an unserved penalty credited to them will be placed back on the Bench.
-* Now mark all skaters in the box that sat down between jams.
+* (Only when CRG is not used for penalty box timing) Now mark all skaters in the box that sat down between jams.
   * If a skater doesn't have an unserved penalty entered for them, you will have to enter them to their position before you can mark them in the box. In this case you may also want to make the PT aware of the missing penalty, if they aren't already.
 * Unless you have reached the end of the period continue with the Before the Jam part for the next jam.
 
 ## Less common situations
 
 ### Substitutions
+
+Note: If CRG is used to time penalties, the PBT can enter substitutions as well.
 
 * Finish the jam end procedure above.
 * If the substituted skater never sat down, mark them as sitting down now.

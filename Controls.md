@@ -6,9 +6,8 @@ This is a description of all the elements on the main operator panel, moving fro
 
 * **Edit Key Control** - Used for [[Configuring Hotkeys]]
 * **Auto End Jams** - When active the running jam will automatically be ended as soon as the jam clock reaches 0. It is recommended to disable this. Unlike the other settings in this bar this setting is not stored per user.
-* **Sudden Scoring** - When active, JRDA sudden scoring rules are used. This button is only visible if the corresponding rule is enabled and the halftime clock has run down or period two has been started.
+* **Sudden Scoring** - When active, JRDA sudden scoring rules are used. This button is only visible when the corresponding rule is enabled and the halftime clock has run down or period two has been started.
 * **Enable Replace on Undo** - When active, pressing the "Undo" button will allow you to replace your button press with a different one at the same time. Very useful when an assumed jam start whistle turns out to actually be a timeout whistle. There is an option to replace with "No Action" which gives normal undo behaviour.
-* **Show Start/Stop Buttons** - Displays start and stop buttons on each individual clock. You should not normally need those.
 * **Use Score Adjustments** - Enables the score adjustments section described below.
 * **Show Tab Bar** - Allows hiding the tab bar above. Can be useful on small screens.
 * **Start New Game** - Starts a new game.
@@ -31,7 +30,7 @@ These buttons change their text based on the current function. When they are ina
 
 * **Start Jam** - Starts a jam.
 * **Continuation Upcoming** (only visible if the Jam.InjuryContinuation rule is enabled and the prior jam is marked as having been called for injury) - marks the next jam as an injury continuation jam as defined in the JRDA rules.
-* **Stop Jam**/**End Timeout**/**Lineup** - Ends the current jam or timeout (if any) and starts the lineup clock. (If the scorebaord is configured to continue showing the timeout clock after the end of the timeout, pressing this button will only mark the timeout duration in the internal data but not change the displayed clock.)
+* **Stop Jam**/**End Timeout**/**Lineup** - Ends the current jam or timeout (if any) and starts the lineup clock. If the scorebaord is configured to continue showing the timeout clock after the end of the timeout, the timout clock will keep running and being displayed with the lineup clcok only visible on the operator screen.
 * **Timeout**/**New Timeout** - Starts a (new) timeout.
 * **Un-...** - Pressing this will undo the last press of a clock control button. (See "Enable Replace on Undo" above for modifying the bahaviour of this button.)
 

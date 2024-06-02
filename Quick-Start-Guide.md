@@ -27,10 +27,11 @@ The scoreboard operator has two essential jobs during the game: controlling the 
 
 ### Controlling the Clock
 
-Controlling the clock should always be done using the **Start Jam**, **Stop Jam**, and **Timeout** buttons at the top of the page. (Note that the text on these buttons changes depending on the game state. The text above is what they will show at the time you may want to press them.)
+Controlling the clock should always be done using the **Start Jam**, **Stop Jam** / **End Timeout**, and **Timeout** buttons at the top of the page. (Note that the text on these buttons changes depending on the game state. The text above is what they will show at the time you may want to press them.)
 
 * **Start Jam**: Click this button when the jam timer blows the whistle to start the jam, which should always come after a "five seconds" warning.
 * **Stop Jam**: Click this button during the burst of four whistles that ends the jam, either by the lead jam referee, the jam timer, or (rarely) another referee that ends the jam.
+* **End Timeout**: Click this button at the rolling whistle that ends the timeout.
 * **Timeout**: Click this button if a referee or the jam timer blows a burst of four whistles for a timeout.
 
 ### Updating the Score
@@ -39,8 +40,10 @@ To raise or lower the score for a team, click the **Score +1** or **Score -1** b
 
 ### Correcting Scores and Clocks
 
-Score +1 should always work as described above. If you can't decrease the score with Score -1, go to the SK sheet at the bottom of the screen, click on a cell with a sufficiently large number and in the popup decrease that number. Then close the popup again with the corresponding button.
+**Score +1** should always work as described above. If you can't decrease the score with **Score -1**, go to the SK sheet at the bottom of the screen, click on a cell with a sufficiently large number and in the popup decrease that number. Then close the popup again with the corresponding button.
 
-If you need to adjust the value of a clock, use the +1 and -1 buttons on either side of the clock. This should only be necessary when the jam timer signals you to adjust the period clock during a timeout.
+If you need to adjust the value of a clock, use the **+1** and **-1** buttons on either side of the clock. This should only be necessary when the jam timer signals you to adjust the period clock during a timeout.
+
+If you forgot to press **End Timeout** at the rolling whistle, you can still start a jam, even though the button does not say **Start Jam**. But the scoreboard will return to the timeout after the jam ends. If that happens, press **End Timeout** at this point.
 
 That's all you need for a basic game. For the full workflow including stats generation, see [[Scoreboard Operation]].

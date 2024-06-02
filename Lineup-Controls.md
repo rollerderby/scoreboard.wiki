@@ -16,7 +16,7 @@ The screen is divided into two parts:
 * Skater rows
   * *Bench* - Indicates that the skater is not part of the current jam. Tap to remove a skater from the current lineup. *Note:* When a skater has to sit out after an injury or has been expelled or fouled out, this field will not be highlighted even if they are not fielded. You can still field them, if they happen to be on the track (probably while making a skating official aware that there is a skater on the track that shouldn't be).
   * *J/P/B* - Indicates that the skater is fielded as a jammer/pivot/blocker. Tap to field them in the respective position.
-  * *Box* - Indicates if the skater has a penalty pending (light blue) or is currently in the box (red). Tap to mark the skater in/out of the box.
+  * *Box* - Indicates if the skater has a penalty pending (light blue) or is currently in the box (red). Tap to mark the skater in/out of the box. (Note: Do not mark skaters in/out of the box when CRG is used for penalty box timing.)
   * *Go To Next Jam* (only after a jam) - Allows to advance to entering the next jam. Any box entries/exits marked before tapping this button are recorded as having happened during the jam. Entries/exits recorded after tapping the button are recorded as having happened between jams.
   * *☰* (only for skaters currently fielded) - Opens a popup
 
