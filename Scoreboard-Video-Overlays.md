@@ -22,4 +22,4 @@ You can use the video overlay in [OBS Studio](https://obsproject.com/) by adding
 
 ## Using in vMix
 
-You can use the video overlay in [OBS Studio](https://www.vmix.com/) by adding a [webpage source](https://www.vmix.com/help23/index.htm?WebBrowser.html).
+You can use the video overlay in [vMix](https://www.vmix.com/) by adding a [webpage source](https://www.vmix.com/help23/index.htm?WebBrowser.html).
