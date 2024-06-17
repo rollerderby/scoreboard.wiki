@@ -20,4 +20,10 @@ Anyone can add to the scoreboard wiki pages, so if you see an area that doesn't 
 Code changes can be contributed by opening a pull request.
 
 
+## Development process
+
+
+## Pull request guidelines
+
+
 ## Development environment
