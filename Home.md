@@ -49,7 +49,7 @@ While this site provides documentation on how to set up and use the software, sc
 
 ### Developer Information
 
-* **[[Developer Guide]]**
+* **[[Developer Guide]]** (draft)
 * **[[Building the Scoreboard from Source]]**
 * **[[Custom Screen Creation Tutorial]]**
 * **[[WebSocket Commands]]**
