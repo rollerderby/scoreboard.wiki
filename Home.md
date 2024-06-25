@@ -42,7 +42,7 @@ While this site provides documentation on how to set up and use the software, sc
 * **[[ScoreBoard Settings]]**
 * **[[Penalty Controls]]**
 * **[[Lineup Controls]]**
-* **[[Data Management]]** (Games / Teams / Rulesets)
+* **[[Data Management]]** (Games / Teams / Rulesets / Operators)
 * **[[Files]]**
 * **[[Mobile Device Operator Controls]]**
 * **[[Scoreboard Video Overlays]]**
