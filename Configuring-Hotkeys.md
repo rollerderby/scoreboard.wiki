@@ -8,7 +8,7 @@ Jammer and Pivot selection buttons can also be assigned hotkeys. These will be r
 
 Each operator can set their own hotkeys, which will be retained on the local computer only.  Setting hotkeys
 on one server does NOT configure them on another, and a hard reset of the scoreboard will delete saved
-configurations.
+configurations.  You can however import/export operator profiles (see [Data-Management](https://github.com/rollerderby/scoreboard/wiki/Data-Management#games-teams-rulesets-and-operators-sections)).
 
 ## Assigning Hotkeys
 
