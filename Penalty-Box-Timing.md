@@ -33,7 +33,7 @@ Note: You can still use the **Blocker Sat Down** and **Jammer Sat Down** buttons
 
 ### When a skater's penalty is done
 
-* Once the skater has left the box press the **Has Left** button in the row corresponding to their penalty.
+* Once the skater has left the box press the **Has Left** button in the row corresponding to their penalty. (This can also be done by the PBM.)
 
 ### At the end/start of a jam
 
@@ -43,7 +43,7 @@ No inputs are needed to stop/restart penalty clcoks at end/start of a jam.
 
 ### Handling a substitution
 
-* If not done so, start the penalty clock and assign it to the skater being substituted.
+* If not done yet, start the penalty clock and assign it to the skater being substituted.
 * In the row corresponding to the penalty select **Substitute**.
 * In the popup select the substitute.
 
@@ -59,7 +59,7 @@ No inputs are needed to stop/restart penalty clcoks at end/start of a jam.
 
 ### Penalties issued in the box
 
-Note: You can also use this procedure to add penalties issued outside of the box if the PT did not enter them. It is however recommended to be careful that you don't enter the same penalty twice.
+Note: You can also use this procedure to add penalties issued outside of the box if the PT did not enter them. It is however recommended to leave these to the PT in order to avoid entering the same penalty twice.
 
 #### If the skater is already serving a penalty
 
@@ -72,19 +72,26 @@ Note: You can also use this procedure to add penalties issued outside of the box
 * In the Edit/Pre-Select row press the button corresponding to the skater.
 * In the "penalties" section of the popup press **Add**.
 * In the popup select the penalty code.
-* Close the popup.
-
-### Overturned penalties
-
-* Below the list of penalties press **Remove**.
-* The penalty clock will automatically be adjusted and the row moved above any penalties that now end later.
-
-Note: This will always remove the last penalty for that skater. More complex situations need to be handled via the PT interface.
+* Close the popup. (Or wait for the skater to sit and start their clock.)
 
 ### Correcting which skater a given penalty clock is assigned to
 
 * In the row corresponding to the penalty clock select **Reassign**.
-  * In the popup select the correct skater.
+* In the popup select the correct skater.
+
+### Overturned penalties
+
+* In the list of penalties click on the penalty to be removed.
+* In the popup click **Delete**.
+
+Note: This should normally be done by the PT. And if both you and the PT attempt to remove a penalty, you may accidentally remove two penalties.
+
+### Changing a penalty code
+
+* In the list of penalties click on the penalty to be changed.
+* In the popup select the new code.
+
+Note: This should normally be done by the PT.
 
 ### Filling empty spots in the lineup or correcting wrong lineup entries
 

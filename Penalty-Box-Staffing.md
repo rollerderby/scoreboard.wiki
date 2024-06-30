@@ -8,14 +8,12 @@ This setup provides the advantage that there are two independent clocks for each
 * 1 NSO uses the CRG Penalty Box Timer screen on a tablet to time all penalties in parallel.
   * In order to avoid confusing skaters, it is advisable that this NSO only gives "Stand" and "Done" instructions when the stopwatch NSOs lose track of a penalty clock.
 
-## Baseline (2-3 NSOs)
+## Baseline (2 (or 3) NSOs)
 
-There is currently not enough practical experience to make a confident statement on how comfortable this setup can be run with 2 NSOs in the box. Presumably this will depend quite a bit on the experience of the NSOs.
-
-* 1 NSO uses the CRG Penalty Box Timer screen on a tablet to time all penalties.
-* 1 or 2 NSOs assign skaters to seats, release skaters based on the Penalty Clocks display, and handle the Penalty Box Whiteboard.
-  * Depending on venue constraints and available hardware, the Penalty Clocks display could be placed on a screen that is visible to all box NSOs (and optionally skaters in the box), a handheld tablet or smartphone, or a smartphone placed on the NSO's wrist.
-  * We do not have recommendations yet on how to best split the work if this position is filled by two NSOs.
+* 1 NSO uses the CRG Penalty Box Timer screen on a tablet. This NSO's primary duty is to start all penalty clocks on time. When things get busy, they can also help with releasing skaters or assigning seats.
+* 1 NSOs use the Penalty Box Manager screeen on a smartphone strapped to their wrist or hand or the Penalty Clocks Display placed on a screen within their field of view. This NSO's primary duties are releasing skaters on time and assigning seats. They are also responsible for operating the Penalty Box Whiteboard.
+  * When using the Penalty Clocks Display, consider placing it where penalized skaters can see it.
+* Optionally a third NSO can assist with the tasks of the second NSO. This should not be required once both NSOs are somewhat experienced in their roles but can be useful as a safety net when starting out with CRG based Penalty Box Timing or when training new NSOs in the role(s).
 
 ## Short Staffed (1 NSO)
 
