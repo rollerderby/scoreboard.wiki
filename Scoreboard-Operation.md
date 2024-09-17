@@ -98,7 +98,7 @@ The Controls tab is split into several sections. Top to bottom these are:
 
 * If you forgot to mark the end of a timeout at the rolling whistle, the timeout will continue to run in the background. Whenever there is no jam running, the timeout will be displayed.
 * Press **End Timout** any time outside of a jam in order to end the timeout.
-* If CRG is configured to keep displaying the timeout clock after the timeout ended (the current default due to WFTDA procedure), you also have to manually stop the timeout clock in order for the lineup clock to be displayed:
+* If CRG is configured to keep displaying the timeout clock after the timeout ended, you also have to manually stop the timeout clock in order for the lineup clock to be displayed:
   * Click on the header of the "Timeout" clock control (or the running clock value).
   * In the popup click on the **Stop** button.
   * Close the popup.

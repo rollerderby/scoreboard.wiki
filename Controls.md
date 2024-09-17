@@ -30,7 +30,7 @@ These buttons change their text based on the current function. When they are ina
 
 * **Start Jam** - Starts a jam.
 * **Continuation Upcoming** (only visible if the Jam.InjuryContinuation rule is enabled and the prior jam is marked as having been called for injury) - marks the next jam as an injury continuation jam as defined in the JRDA rules.
-* **Stop Jam**/**End Timeout**/**Lineup** - Ends the current jam or timeout (if any) and starts the lineup clock. If the scorebaord is configured to continue showing the timeout clock after the end of the timeout, the timout clock will keep running and being displayed with the lineup clcok only visible on the operator screen.
+* **Stop Jam**/**End Timeout**/**Lineup** - Ends the current jam or timeout (if any) and starts the lineup clock. If the scoreboard is configured to continue showing the timeout clock after the end of the timeout, the timout clock will keep running and being displayed with the lineup clock only visible on the operator screen.
 * **Timeout**/**New Timeout** - Starts a (new) timeout.
 * **Un-...** - Pressing this will undo the last press of a clock control button. (See "Enable Replace on Undo" above for modifying the bahaviour of this button.)
 

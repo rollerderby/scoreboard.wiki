@@ -16,10 +16,11 @@ This variant is preferrable when multiple skaters are approaching at once or you
 
 * Hover your fingers above the **Blocker Sat Down** and/or **Jammer Sat Down** button depending on what skater(s) are approaching.
 * As a skater sits down, press the corresponding button.
-* In the row that appeared above the buttons select the skater that is being timed.
+  * Repeat for further skaters sitting down.
+* When you have time, in the row(s) that appeared above the buttons select the skater(s) that is/are being timed.
   * Skaters that have an unserved penalty marked will be highlighted in light blue. Skaters that are already in the box are highlighted in red.
+  * When you started multiple penalties they will be in order with the first one started at the top.
   * Once a skater is selected, the penalty row will be moved into the top group, sorted by time remaining in the penalty.
-* If multiple skaters are sitting down in quick succession it is recommended to start all the clocks first before then assigning them.
 
 #### Variant B
 
@@ -56,6 +57,17 @@ No inputs are needed to stop/restart penalty clcoks at end/start of a jam.
 ### Adjusting a penalty clock
 
 * Below the clock press the **-1** and **+1** buttons to adjust the clock in 1s increments.
+
+### Skaters having left or having been released early
+
+* Press the "Left Early" button below the skater's clock.
+  * The system will automatically store the time that was still remaining on the clock and mark the skater as having unserved penalty time (looks the same as having an unserved penalty).
+* If the stored time is off, e.g. due to reaction time, press the button corresponding to the skater in the Edit/Pre-Select row.
+* In the popup adjust the time left to serve as needed.
+  * If you issued a penalty for leaving early, you can also enter it here.
+* Close the popup.
+
+Note: You can undo an erroneous "Left Early" press by pressing "Unend" in the respective row. (If there are other penalty clocks running, the row will have been moved below them.)
 
 ### Penalties issued in the box
 
