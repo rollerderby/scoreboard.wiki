@@ -14,7 +14,7 @@ This page provides suggestions and notes for scoreboard developers. First, famil
 
 ## Frontend development
 
-The [[Custom Screen Creation Tutorial]] provides a good introduction to how the scoreboard frontend works in version 2023.x and before. However, this changes substantially in version 2025.x and the page hasn't been updated yet.
+The [[Custom Screen Creation Tutorial]] provides a good introduction to how the scoreboard frontend works in version 2025.x and after.
 
 ## Backend development
 
