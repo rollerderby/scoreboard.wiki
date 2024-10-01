@@ -2,7 +2,7 @@
 
 # Full-Screen Images
 
-Full-screen images should be the same resolution as the projector for best quality. Other sizes will be scaled.
+Full-screen images should be the same resolution as the projector for best quality. Other sizes will be scaled according to your settings.
 
 They are stored in:
 
@@ -10,7 +10,7 @@ They are stored in:
 
 # Sponsor Banners
 
-Ad images should be aspect ratio 5:1 (e.g. 1600x320).
+Ad images will be displayed with the same width and a quarter of the height of your projector's resolution. Other sizes will be scaled (and distorted if the aspect ratio doesn't match).
 
 They are stored in:
 
@@ -18,7 +18,7 @@ They are stored in:
 
 # Team Logos
 
-Team Logo images should be aspect ratio 2.667:1 (e.g. 640x240).
+Team Logo images will be scaled to fit into the avilable space without distorting them. The actual dimensions used depend on your projector's resolution and if you display a name along with the logo.
 
 They are stored in:
 
