@@ -52,5 +52,6 @@ While this site provides documentation on how to set up and use the software, sc
 * **[[Developer Guide]]** (draft)
 * **[[Building the Scoreboard from Source]]**
 * **[[Custom Screen Creation Tutorial]]**
+* **[[Frontend Library]]**
 * **[[WebSocket Commands]]**
 * **[[WebSocket Channels]]**

@@ -23,6 +23,8 @@ Whereever a channel name is expected, it will be processed as follows:
 - For each `^` at the start of the channel name one component from the end of the current channel context is discarded along with the `^`.
   - The remaining channel context, if not empty, is prefixed to the channel name, separated by a `.`.
 
+When multiple channels are given, they are all processed separately.
+
 ### Other Syntax and Behaviour
 
 - When an attribute supports multiple instances, these instances are always separated by `|`. When an instance takes multiple arguments, they are always separated by `:`. If an argument accepts multiple values, they are always separated by `,`.
@@ -52,6 +54,21 @@ Sets HTML attributes of an element based on a channel value.
 | 1   | attribute | the HTML attribute to set                           |         |
 | 2   | channels  | the channel(s) to be listened to                    |         |
 | 3   | function  | a function that converts the value from the channel |         |
+
+### sbAutoFitOn
+
+Sets channels for which AutoFit on the element will be triggered when their value changes.
+
+This attribute does not support multiple instances. (But it does support multiple channels on the single instance.)
+
+| pos | what     | semantics                        | remarks |
+| --- | -------- | -------------------------------- | ------- |
+| 1   | channels | the channel(s) to be listened to |         |
+
+Notes:
+
+- This only has an effect on elements with class `sbAutoFit`.
+- Channels listened to by `sbDisplay` will also trigger AutoFit, so there is no need to add `sbAutoFitOn` for those. Instead this attribute is intended for situations where a channel's value can affect the element's size but not its content.
 
 ### sbCall
 
@@ -207,7 +224,12 @@ Sets a CSS class based on a channel and toggles it on click.
 
 ## CRG specific CSS classes
 
-In order to achieve a consistent look & feel, CRG uses a set of CSS classes across screens that are then given a consistent styling. It is intended to make this styilng modifiable through themes in a future version.
+In order to achieve a consistent look & feel, CRG uses a set of CSS classes across screens that are then given a consistent styling. The actual layout of many of these classes can be modified by themes.
+
+### sbAutoFit
+
+Maximize the font size of the element while making sure the contents still fit.
+Note: This works best with elements that are a fixed percentage of screen width/height.
 
 ### sbSegment
 
