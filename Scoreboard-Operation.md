@@ -46,9 +46,9 @@ The Controls tab is split into several sections. Top to bottom these are:
 ### During Lineup
 
 * First, always verify the total score with each scorekeeper. Keeping the score accurate is your first priority at this point - verify it after every jam.
-* Second, if you are entering jammers, select them with the "Jammer" buttons for each team. (If your crew is using CRG lineup tracking, you should leave this to the LT unless the two of you agreed on you helping with this.)
+* Second, if you are entering jammers, select them with the "Jammer" buttons for each team. (If your crew is using CRG lineup tracking, you can leave this to the LT unless the two of you agreed on you helping with this.)
   * When a jammer or pivot is marked as in the box at the end of a jam, they are automatically set for the next jam.
-  * Skaters that have previously been Jammer/Pivot are highlighted with a dark background in the corresponding selector.
+  * Skaters that have previously been Jammer/Pivot are highlighted with a green border in the corresponding selector.
 * If you have time, you may also enter the pivots with the "Pivot" buttons. You can also do this after the jam has started. (Or you can skip this step - it's not required, it just makes star passes easier.)
 * During the lineup period, keep a finger near the "Timeout" button so you can stop the clock quickly if needed. (If *you* call for a timeout, don't forget to stop the clock when it is issued!)
 * When the jam timer whistles the start of the next jam, start the jam by pressing the "Start Jam" button.
@@ -94,14 +94,11 @@ The Controls tab is split into several sections. Top to bottom these are:
 
 ## Less Common Situations
 
-## Scoreboard switches to timeout after a jam ends
+## Operator display shows a running Timeout clock even when the game has continued
 
-* If you forgot to mark the end of a timeout at the rolling whistle, the timeout will continue to run in the background. Whenever there is no jam running, the timeout will be displayed.
+* If you forgot to mark the end of a timeout at the rolling whistle, the timeout will continue to run in the background.
+* If the timeout is still running at the end of the period it will prevent the scoreboard from going to Intermission/End of game.
 * Press **End Timout** any time outside of a jam in order to end the timeout.
-* If CRG is configured to keep displaying the timeout clock after the timeout ended, you also have to manually stop the timeout clock in order for the lineup clock to be displayed:
-  * Click on the header of the "Timeout" clock control (or the running clock value).
-  * In the popup click on the **Stop** button.
-  * Close the popup.
 
 ### Points corrections for past Scoring trips
 

@@ -1,7 +1,6 @@
 ## General Settings
 
 * *Sync Clocks* - When active (default) all running clocks (except penalty clocks) will tick over at the same moment.
-* *Clock shown after Timeout* - Which clock should be displayed in the lineup time between the end of a timeout and the start of the next jam. Some people have very strong feelings about this. Default: Lineup
 * *CRG Tracks Lineups* - Indicates when CRG is used to track the lineups for the current game.
   * When active the "Box" buttons for Jammers and Pivots will be hidden from the "Controls" tab as box trips are now entered by the LT.
   * When not active (default) penalties will automatically marked as served.
