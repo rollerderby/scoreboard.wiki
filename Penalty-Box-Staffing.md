@@ -7,6 +7,7 @@ This setup provides the advantage that there are two independent clocks for each
 * 3 NSO staff the box in the traditional stopwatches + paperwork setup.
 * 1 NSO uses the CRG Penalty Box Timer screen on a tablet to time all penalties in parallel.
   * In order to avoid confusing skaters, it is advisable that this NSO only gives "Stand" and "Done" instructions when the stopwatch NSOs lose track of a penalty clock.
+  * Explicitly declaring the visible penalty clocks on the scorebaord as unofficial in the captains' meeting can also help avoid confusion during the game.
 
 ## Baseline (2 (or 3) NSOs)
 

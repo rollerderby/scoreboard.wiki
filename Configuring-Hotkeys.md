@@ -15,13 +15,14 @@ configurations.  You can however import/export operator profiles (see [Data-Mana
 To begin assigning hotkeys, click the "Edit Key Controls" button near the top of the screen.
 
 **Important:** When you are done assigning hotkeys, *do not forget* to press the "Edit Key Controls"
-button again to exit the configuration mode.  You will *not* be able to operate the scoreboard until
+button again to exit the configuration mode.  You will *not* be able to use hotkeys until
 you do this.  More than one scoreboard operator has been bitten at the start of a game because they forgot
 this step! (Not literally bitten, you understand.  At least, not as far as I know.)
 
 For each key you wish to assign:
 
 * Move the mouse over the action on the operator screen
+  * do **NOT** click the button - that will trigger the action
 * Press the key that you wish to assign to that action
 * Confirm that the key you just pressed now appears on the screen next to the action
 
@@ -36,7 +37,7 @@ To change what action is assigned to a key:
 * Select "Assign &lt;key> to only this control, remove from the other 1 control."
 
 It is possible to assign multiple actions to a single key.  As this can have unitended consequences,
-take care that you are careful how you use this feature.
+be careful how you use this feature.
 
 To assign multiple actions to a single key:
 

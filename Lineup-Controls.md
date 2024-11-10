@@ -41,9 +41,8 @@ The paperwork is designed like the lineup tracker paperwork from the WFTDA stats
 * *No Pivot* - Indicates if a team didn't field a pivot. Tap to toggle (in non-SP rows).
 * *Positions* - Indicates which skater was fielded in the given position/jam.
 * *Box Trips* - Indicates any box trips by the associated skater during the jam. Tapping this or the position field opens a popup:
-![Screenshot_20200305_184453](https://user-images.githubusercontent.com/34135287/76009386-6ada5e00-5f11-11ea-8fbd-e69878a6f120.png)
-  * *Skater dropdown* - Allows selecting which skater was fieled.
-  * *No Skater fielded* - When there is no skater number, indicates that this position was empty (as opposed to you missing who it was). Tap to toggle.
+![fileding-editor](images/fielding-editor.png)
+  * *Skater list* - Allows selecting which skater was fieled.
   * *Sit out next 3* - Indicates that the skater being injured caused a call poff or timeout or that the skater had to be substituted from the box for medical or equipment issues. Tap to toggle.
   * *Annotation text box* - Can hold arbitrary annotations. Annotations enetered in the annotation popup during the game will end up here, If there is an annotation, the position field in the paperwork will show a small red square.
   * *No Penalty* and *Penalty Overturned* - Tap to append the text on the button to the annotation.

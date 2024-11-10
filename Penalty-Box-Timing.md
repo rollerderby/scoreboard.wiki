@@ -6,7 +6,7 @@ See [[Penalty Box Staffing]] for staffing recommendations.
 
 ### Before the game
 
-* Remind Lineup Trackers that they cannot mark skaters entering or leaving the box.
+* When your crew isn't usually using CRG to time penalties, remind Lineup Trackers that they cannot mark skaters entering or leaving the box.
 
 ### When a skater approaches the penalty box
 

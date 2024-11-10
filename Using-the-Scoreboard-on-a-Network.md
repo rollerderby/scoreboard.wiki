@@ -17,7 +17,7 @@ On the device you wish to connect to the scoreboard server, connect to the netwo
 
 # Access Control
 
-Starting with Version 4.1 CRG supports basic access control. Each device can be switched between read/write and read only mode and the default mode for newly added devices can be set. By default new devices will be in read/write mode, which is the same behaviour as prior versions without access control.
+CRG supports basic access control. Each device can be switched between read/write and read only mode and the default mode for newly added devices can be set. By default new devices will be in read/write mode, which is the same behaviour as prior versions without access control.
 
 Devices in read only mode can still access any screen but if they attempt to change any values or upload any files, this will generate an error message. This can be useful in order to give benches access to the scoreboard data without worrying about them accidentally modifying game data. It can in principle also be used to give access to the audience but due to every extra device increasing the load on both the scorebaord server and the network this is generally not recommended.
 
@@ -25,7 +25,7 @@ Devices in read only mode can still access any screen but if they attempt to cha
 
 From the start screen go to *Devices* in the *Utilities & Settings* category. This leads to a screen that shows an overview of the devices the scoreboard knows about:
 
-![Screenshot_20200704_215649](https://user-images.githubusercontent.com/34135287/86520079-46e84400-be41-11ea-9e9b-81818458c94e.png)
+![devices-screen](images/devices-screen.png)
 
 The buttons at the top allow you to filter the list of devices.
 
@@ -64,8 +64,8 @@ The columns in the table have the following meaning:
 2. Set the default mode for new devices to read only and set any device that's already connected and that you haven't identified as one that should write to read only as well.
 3. For each additional device
     1. Connect the device to the scoreboard and open the start page.
-    2. At the bottom of the *Info* section you'll see Information about your device like this:
-     ![Screenshot_20200704_220810](https://user-images.githubusercontent.com/34135287/86520292-e35f1600-be42-11ea-9225-89f9aaaca572.png) 
+    2. At the bottom of the *Network* section you'll see Information about your device like this:
+     ![device-info](images/device-info.png) 
     3. Use name and address to find the device in the list on the devices page. Add a comment that will help you identify the device during the course of the event. Adjust the access mode of the device if necessary.
 
 ## Regaining write access when you are locked out of the scoreboard

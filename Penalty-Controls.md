@@ -1,6 +1,6 @@
 ## Screen Layout
 
-![Screenshot_20200304_182614](https://user-images.githubusercontent.com/34135287/75905739-b293b380-5e45-11ea-96b6-bbd80a180139.png)
+![pt-screen](images/pt-screen.png)
 
 The screen follows the penalty tracking sheet from the [WFTDA statsbook](https://resources.wftda.com/stats) with the two teams side by side. Each row represents a skater. The columns have the following functions:
 
@@ -15,7 +15,7 @@ The screen follows the penalty tracking sheet from the [WFTDA statsbook](https:/
 
 ### Edit popup
 
-![Screenshot_20200304_184639](https://user-images.githubusercontent.com/34135287/75907484-aa894300-5e48-11ea-816e-d531f70592aa.png)
+![penalty-popup](images/penalty-popup.png)
 
 From top to bottom the elements are:
 

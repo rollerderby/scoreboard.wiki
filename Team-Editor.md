@@ -43,11 +43,11 @@ Stored Team:
 
 This section contains information pertaining to the team as a whole.
 
-![images/team-info-custom.png](images/team-info-custom.png)
+![images/team-info-custom.png](images/team-info-linked.png)
 
 The uniform color again has multiple variations depending on team type. Above is for a custom team. Linked team:
 
-![images/team-uniform-color-linked.png](images/team-uniform-color-linked.png)
+![images/team-uniform-color-linked.png](images/team-uniform-color-custom.png)
 
 Stored Team:
 

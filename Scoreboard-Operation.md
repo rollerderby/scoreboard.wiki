@@ -79,7 +79,6 @@ The Controls tab is split into several sections. Top to bottom these are:
 * When there are multiple timeouts back to back press the "New Timeout" button (same one you used to initially start the timeout) to end the first timeout and start a new one. The jam timer or a referee should be marking the approriate time with a timeout whistle signal.
   * After starting the new timeout select its type as for the first one.
 * When the jam timer blows the rolling whistle to end the timeout, press the "End Timeout" button. If you have not already run through the "Lineup" checklist, do so now.
-* When the jam timer starts the jam, press the "Start Jam" button to resume the clocks.
 
 ### End of a Period / Game
 
