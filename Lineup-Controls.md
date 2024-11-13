@@ -35,19 +35,19 @@ The screen is divided into two parts:
 
 ### Paperwork section
 
-The paperwork is designed like the lineup tracker paperwork from the WFTDA statsbook. The only exceptions are that the three box trip cells corresposnding to a fielding are merged into a single box and that the order of the rows is reversed.
+The paperwork is designed like the lineup tracker paperwork from the WFTDA statsbook. The only exceptions are that the three box trip cells corresponding to a fielding are merged into a single box and that the order of the rows is reversed.
 
 * *Jam number* - The number of the Jam, SP, or SP*. Note that SP rows belong to the jam below.
 * *No Pivot* - Indicates if a team didn't field a pivot. Tap to toggle (in non-SP rows).
 * *Positions* - Indicates which skater was fielded in the given position/jam.
 * *Box Trips* - Indicates any box trips by the associated skater during the jam. Tapping this or the position field opens a popup:
 ![fileding-editor](images/fielding-editor.png)
-  * *Skater list* - Allows selecting which skater was fieled.
-  * *Sit out next 3* - Indicates that the skater being injured caused a call poff or timeout or that the skater had to be substituted from the box for medical or equipment issues. Tap to toggle.
-  * *Annotation text box* - Can hold arbitrary annotations. Annotations enetered in the annotation popup during the game will end up here, If there is an annotation, the position field in the paperwork will show a small red square.
+  * *Skater list* - Allows selecting which skater was fielded.
+  * *Sit out next 3* - Indicates that the skater being injured caused a call off or timeout or that the skater had to be substituted from the box for medical or equipment issues. Tap to toggle.
+  * *Annotation text box* - Can hold arbitrary annotations. Annotations entered in the annotation popup during the game will end up here. If there is an annotation, the position field in the paperwork will show a small red square.
   * *No Penalty* and *Penalty Overturned* - Tap to append the text on the button to the annotation.
   * Box Trips - Shows a list of box trips that took place during this fielding.
     * *Start* - Indicates when the skater sat down. Tap the *+* and *-* buttons to adjust. *Note:* You can only extend a box trip into another jam if the skater was part of that jam.
     * *End* - Indicates when the skater was released. Tap the *+* and *-* buttons to adjust. By extending a trip beyond the current point in the game that box trip will be marked as ongoing.
     * *Remove* - Tap to delete the box trip. **Note**: If the box trip was associated with a penalty, the penalty will be marked as unserved again. See the [[Penalty Tracking]] page about how to mark it served again.
-    * *Add Box Trip* - Add a new box trip. The trip will initially be recored as having started and ended during this jam before the SP (if there was one). Adjust Start and End afterwards as needed.
+    * *Add Box Trip* - Add a new box trip. The trip will initially be recorded as having started and ended during this jam before the SP (if there was one). Adjust Start and End afterwards as needed.
