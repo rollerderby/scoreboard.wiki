@@ -1,4 +1,6 @@
-See [[Penalty Box Staffing]] for staffing recommendations.
+***
+**Note**: The CRG PBT/PBM interfaces are **NOT** intended as a one-to-one replacement of stopwatches and paperwork with each timer tracking blockers of one team and the PBM tracking jammers. See [[Penalty Box Staffing]] for the intended setup.
+***
 
 ![Penalty Box Timer Screen](images/pbt-screen.png)
 
