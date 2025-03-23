@@ -10,7 +10,7 @@ This page provides suggestions and notes for scoreboard developers. First, famil
 (TBD) 
 
 ### Alternatives
-* VS Code with suitable extensions.  The following two are a good starting point.
+* VS Code with suitable extensions.  The following two extensions are a good starting point.
    - [Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
    - [Ant Target Runner](https://marketplace.visualstudio.com/items?itemName=nickheap.vscode-ant)
 * Your favorite Java IDE.
