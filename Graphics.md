@@ -1,3 +1,5 @@
+For details on importing graphics into CRG, see [[Files]]. 
+
 **Note:** For best compatibility use PNG or JPG images.
 
 # Full-Screen Images
@@ -23,3 +25,4 @@ Team Logo images will be scaled to fit into the avilable space without distortin
 They are stored in:
 
 `html\images\teamlogo`
+
