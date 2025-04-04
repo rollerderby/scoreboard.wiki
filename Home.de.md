@@ -1,0 +1,1 @@
+Dies ist ein Test, ob ein mehrsprachiges Wiki funkitoniert.
