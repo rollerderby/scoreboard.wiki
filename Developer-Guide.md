@@ -26,3 +26,6 @@ The [[Custom Screen Creation Tutorial]] provides a good introduction to how the 
 ## Testing
 
 ## Debugging
+
+## External Links
+- [jetty 9.4.44 User's Guide](https://repo1.maven.org/maven2/org/eclipse/jetty/jetty-documentation/9.4.44.v20210927/jetty-documentation-9.4.44.v20210927-html.zip) (zip file)
