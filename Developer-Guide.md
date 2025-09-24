@@ -15,6 +15,12 @@ This page provides suggestions and notes for scoreboard developers. First, famil
    - [Ant Target Runner](https://marketplace.visualstudio.com/items?itemName=nickheap.vscode-ant)
 * Your favorite Java IDE.
 
+#### VS Code Hints
+
+VS Code can sometimes lose track of the workspace state.  Among the problems this cause, you might have a situation VS Code might try to run the program in the debugger without first compiling the program.  One way to solve this problem is to open the command pallete and run the command 
+
+`  Java: Clean Java Language Server Workspace`
+
 ## Understanding the source
 
 ## Frontend development
