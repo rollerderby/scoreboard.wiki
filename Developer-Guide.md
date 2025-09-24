@@ -13,6 +13,7 @@ This page provides suggestions and notes for scoreboard developers. First, famil
 * VS Code with suitable extensions.  The following two extensions are a good starting point.
    - [Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
    - [Ant Target Runner](https://marketplace.visualstudio.com/items?itemName=nickheap.vscode-ant)
+   - [Clang Format](https://marketplace.visualstudio.com/items?itemName=xaver.clang-format)
 * Your favorite Java IDE.
 
 #### VS Code Hints
