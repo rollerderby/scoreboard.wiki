@@ -281,7 +281,7 @@ State is sent by the backend and will contain a set of channel-value pairs infor
 ```json
 {
   "state": {
-    "ScoreBoard.Settings.Setting(ScoreBoard.Clock.Sync)": "true",
+    "ScoreBoard.Settings.Setting(ScoreBoard.Clock.Sync)": "false",
     "ScoreBoard.Settings.Setting(ScoreBoard.View_BoxStyle)": "box_flat_bright",
   }
 }

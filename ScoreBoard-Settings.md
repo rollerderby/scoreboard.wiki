@@ -1,6 +1,11 @@
 ## General Settings
 
-* *Sync Clocks* - When active (default) all running clocks (except penalty clocks) will tick over at the same moment.
+* *Sync Clocks* - When active all running clocks (except penalty clocks) will tick over at the same moment.
+  * **Note**: This setting is technically incompatible with WFTDA regulation or sanctioned play due to the wording of WFTDA Officiating Procedure 2.7:
+    When a jam ends with more than 30.0s but less than 30.5s remaining on the period clock it causes rounding so that the sum of period and lineup clock is 30.
+    * As per Officiating Procedure 2.7 the sum of 30 means no additional jam should be run.
+    * But as per the rules another jam should be run because the previous one ended with more than 30s on the period clock.
+  * As a consequence this defaults to inactive in CRG 2025.10 and later. If you enable it, it is recommended to follow the "No more Jam" indication (red clocks) and ignore the clocks summing to 30 in order to remain compliant with the rules.
 * *CRG Tracks Lineups* - Indicates when CRG is used to track the lineups for the current game.
   * When active the "Box" buttons for Jammers and Pivots will be hidden from the "Controls" tab as box trips are now entered by the LT.
   * When not active (default) penalties will automatically marked as served.
