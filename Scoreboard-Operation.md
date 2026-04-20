@@ -51,6 +51,7 @@ The Controls tab is split into several sections. Top to bottom these are:
   * Skaters that have previously been Jammer/Pivot are highlighted with a green border in the corresponding selector.
 * If you have time, you may also enter the pivots with the "Pivot" buttons. You can also do this after the jam has started. (Or you can skip this step - it's not required, it just makes star passes easier.)
 * During the lineup period, keep a finger near the "Timeout" button so you can stop the clock quickly if needed. (If *you* call for a timeout, don't forget to stop the clock when it is issued!)
+* If the Lineup Clock is red, another jam should not run. This is based on the internal, accurate clock, which may differ from the displayed clock if Sync Clocks is enabled.
 * When the jam timer whistles the start of the next jam, start the jam by pressing the "Start Jam" button.
 
 ### During a Jam
