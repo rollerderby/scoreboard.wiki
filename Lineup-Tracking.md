@@ -7,6 +7,7 @@ For lineup tracking tablets with about 10" screen diagonal and a 1080 resolution
 ### Before the game
 
 * If lineup tracking mode is disabled, there will be a popup saying so. Tap "Enable" to enable lineup tracking mode.
+* Verify in the settings that "Enable Penalty Box Timing" is set correctly.
 * If you haven't selected a team, there will be a popup that allows selecting a team. Mark the team you are supposed to track and press "Save".
   * If you want to change your selection, you can get back to the popup by tapping the team name in the header row.
 * If there is an orange "Go To Current Game" indicator at the top of the screen tap it.
@@ -20,6 +21,7 @@ For lineup tracking tablets with about 10" screen diagonal and a 1080 resolution
 
 * (Only when CRG is not used for penalty box timing) When a skater is sent to the box, wait until they sit down, then tap the "Box" button for that skater. The button will turn light blue and get an exclamation mark in the corner when the penalty tracker enters a penalty for the skater and red with a dash in the corner once the skater is marked as sitting.
   * For skaters that only sit after the jam ends don't do anything at this point.
+  * If the button does not do anything, "Enable Penalty Box Timing" may be enabled in the settings.
 * (Only when CRG is not used for penalty box timing) When a skater is released, mark that by tapping their "Box" button again.
 * In the case of a star pass you don't have to do anything. The star pass indication will be taken from the scoreboard operator.
   * You can tell that the scoreboard operator marked the SP by the small SP indicator in the top row turning green and an SP row appearing at the top of the paperwork.
