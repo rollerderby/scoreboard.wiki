@@ -1,11 +1,11 @@
 ## General Settings
 
 * *Sync Clocks* - When active all running clocks (except penalty clocks) will tick over at the same moment.
-  * **Note**: This setting is technically incompatible with WFTDA regulation or sanctioned play due to the wording of WFTDA Officiating Procedure 2.7:
-    When a jam ends with more than 30.0s but less than 30.5s remaining on the period clock it causes rounding so that the sum of period and lineup clock is 30.
-    * As per Officiating Procedure 2.7 the sum of 30 means no additional jam should be run.
-    * But as per the rules another jam should be run because the previous one ended with more than 30s on the period clock.
-  * As a consequence this defaults to inactive in CRG 2025.10 and later. If you enable it, it is recommended to follow the "No more Jam" indication (red clocks) and ignore the clocks summing to 30 in order to remain compliant with the rules.
+  * **Note**: This setting is incompatible with WFTDA rules because it will affect duration of jams, team timeouts, and lineups in ways not allowed by the rules.
+    * Most impactful: If the lineup clock is adjusted down after a jam ended with the period clock showing 31, it will cause the lineup and period clock to add to 30, meaning another jam should not be run as per WFTDA Officiating Procedure 2.7, even though there were more than 30s on the period clock when the previous jam ended.
+      * Note: As per WFTDA Rules Theory, if this scenario occurs the displayed (official) clocks adding to 30 should take precedence over the fact that the jam actually ended with more than 30s on the period clock.
+      * Note further: The lineup clok will not turn red in this scenario and if an official timeout is taken, the lineup clock will not restart after the timeout. There are no plans to change this given the fact that Clock Sync can't be used in a way that's fully compatible with the rules either way.
+  * As a consequence this defaults to inactive in CRG 2025.10 and later.
 * *CRG Tracks Lineups* - Indicates when CRG is used to track the lineups for the current game.
   * When active the "Box" buttons for Jammers and Pivots will be hidden from the "Controls" tab as box trips are now entered by the LT.
   * When not active (default) penalties will automatically marked as served.
