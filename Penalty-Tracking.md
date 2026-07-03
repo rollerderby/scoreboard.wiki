@@ -17,4 +17,4 @@ For penalty tracking tablets with about 10" screen diagonal and a 1080 resolutio
 
 ### Recording a penalty after the skater left the box
 
-* Before setting the penalty code tap the "Served" button in the popup.
+* (when Lineup Tracking is enabled) Before setting the penalty code tap the "Served" button in the popup.

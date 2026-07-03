@@ -51,7 +51,7 @@ The Controls tab is split into several sections. Top to bottom these are:
   * Skaters that have previously been Jammer/Pivot are highlighted with a green border in the corresponding selector.
 * If you have time, you may also enter the pivots with the "Pivot" buttons. You can also do this after the jam has started. (Or you can skip this step - it's not required, it just makes star passes easier.)
 * During the lineup period, keep a finger near the "Timeout" button so you can stop the clock quickly if needed. (If *you* call for a timeout, don't forget to stop the clock when it is issued!)
-* If the Lineup Clock is red, another jam should not run. This is based on the internal, accurate clock, which may differ from the displayed clock if Sync Clocks is enabled.
+* If the Lineup Clock is red, another jam should not run.
 * When the jam timer whistles the start of the next jam, start the jam by pressing the "Start Jam" button.
 
 ### During a Jam
@@ -84,7 +84,7 @@ The Controls tab is split into several sections. Top to bottom these are:
 ### End of a Period / Game
 
 * When the final jam of the first period ends or the period clock runs out between jams, the scoreboard should automatically begin the halftime clock.
-* Official Reviews at halftime are weird - find out ahead of time how your HNSO wishes to handle them.  If you haven't heard anything, just let the halftime clock run, and someone will tell you if they want it stopped or reset.
+* Official Reviews at halftime are weird - find out ahead of time how your HNSO wishes to handle them.  If you haven't heard anything, start a timeout at the corresponding whistle signal - you can undo it if it's unwanted.
 * At the end of the game, the "End of Period Controls" button at the top should be orange. Press it to open the end of period menu.
 * When the score is made official, press the "Unofficial Score" button to change the score to official.  You're done!
 * (optional) If a countdown clock for the next game is wanted along with the scores for the game that just ended, adjust the clock value in the Intermission clock control and press the "Show Clock during Final Score" button.
@@ -93,12 +93,6 @@ The Controls tab is split into several sections. Top to bottom these are:
   * If overtime is warranted, press the "Overtime" button and enter the amount of lineup time, then press "Start Overtime Lineup Clock" to start the lineup.  (Note that different head officials have different preferences for the amount of time before starting the lineup for overtime. Fortunately, this doesn't happen very often.)
 
 ## Less Common Situations
-
-## Operator display shows a running Timeout clock even when the game has continued
-
-* If you forgot to mark the end of a timeout at the rolling whistle, the timeout will continue to run in the background.
-* If the timeout is still running at the end of the period it will prevent the scoreboard from going to Intermission/End of game.
-* Press **End Timout** any time outside of a jam in order to end the timeout.
 
 ### Points corrections for past Scoring trips
 
@@ -214,6 +208,7 @@ otherwise:
 
 ### Ending a game prematurely
 
+* If not currently in an official timeout, start one
 * Click the "End of Period Controls" button
 * Click "Unofficial Score"
 

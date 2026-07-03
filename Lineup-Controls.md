@@ -10,15 +10,16 @@ The screen is divided into two parts:
 ### Input part
 
 * Header row
-  * *Team Name* - When tapped opens the popup in which you can select the team and change settings.
+  * *Skater count* - The number of skaters currently marked in the lineup. Highlighted in yellow when < 5.
   * *SP* - Indicates when a star pass for your team has been recorded. While this can also be tapped to mark a star pass, you should normally leave that to the scoreboard operator in order to avoid two toggles canceling each other.
+  * *Team Name* - When tapped opens the popup in which you can select the team and change settings.
   * *Penalty sum* - Total number of penalties for your team.
 * Skater rows
   * *Bench* - Indicates that the skater is not part of the current jam. Tap to remove a skater from the current lineup. *Note:* When a skater has to sit out after an injury or has been expelled or fouled out, this field will not be highlighted even if they are not fielded. You can still field them, if they happen to be on the track (probably while making a skating official aware that there is a skater on the track that shouldn't be).
   * *J/P/B* - Indicates that the skater is fielded as a jammer/pivot/blocker. Tap to field them in the respective position.
   * *Box* - Indicates if the skater has a penalty pending (light blue) or is currently in the box (red). Tap to mark the skater in/out of the box. (Note: This button is disabled when the "Enable Penalty Box Timing" option is enabled.)
   * *Go To Next Jam* (only after a jam) - Allows to advance to entering the next jam. Any box entries/exits marked before tapping this button are recorded as having happened during the jam. Entries/exits recorded after tapping the button are recorded as having happened between jams.
-  * *☰* (only for skaters currently fielded) - Opens a popup
+  * *☰*/*3*/*Sub* (only for skaters currently fielded, label depends on game situation) - Opens a popup
 
     ![Screenshot_20200305_182923](images/lt-annotation-not-in-box.png) when a skater has not been to the box this jam.
 
@@ -37,6 +38,7 @@ The screen is divided into two parts:
 
 The paperwork is designed like the lineup tracker paperwork from the WFTDA statsbook. The only exceptions are that the three box trip cells corresponding to a fielding are merged into a single box and that the order of the rows is reversed.
 
+* *Copy* - Fills all empty spots in the current lineup from this jam.
 * *Jam number* - The number of the Jam, SP, or SP*. Note that SP rows belong to the jam below.
 * *No Pivot* - Indicates if a team didn't field a pivot. Tap to toggle (in non-SP rows).
 * *Positions* - Indicates which skater was fielded in the given position/jam.

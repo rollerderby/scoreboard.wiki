@@ -5,7 +5,7 @@ This is a description of all the elements on the main operator panel, moving fro
 ![controls-options](images/controls-options.png)
 
 * **Edit Key Control** - Used for [[Configuring Hotkeys]]
-* **Auto End Jams** - When active the running jam will automatically be ended as soon as the jam clock reaches 0. It is recommended to disable this. Unlike the other settings in this bar this setting is not stored per user.
+* **Automation** - Opens a popup where you can set all the Auto Start / Auto End settings. Is highlighted in ClickMe orange when the settings differ from the current operator's defaults (if set) or general defaults (if no custom defaults set).
 * **Sudden Scoring** - When active, JRDA sudden scoring rules are used. This button is only visible when the corresponding rule is enabled and the halftime clock has run down or period two has been started.
 * **Enable Replace on Undo** - When active, pressing the "Undo" button will allow you to replace your button press with a different one at the same time. Very useful when an assumed jam start whistle turns out to actually be a timeout whistle. There is an option to replace with "No Action" which gives normal undo behaviour.
 * **Use Score Adjustments** - Enables the score adjustments section described below.
@@ -28,6 +28,7 @@ This is a description of all the elements on the main operator panel, moving fro
 
 These buttons change their text based on the current function. When they are inactive the text will be "---"
 
+* **5 Seconds** - Sets an indicator on the display that a 5 seconds warning has been given and affects Auto Start if set up accordingly.
 * **Start Jam** - Starts a jam.
 * **Continuation Upcoming** (only visible if the Jam.InjuryContinuation rule is enabled and the prior jam is marked as having been called for injury) - marks the next jam as an injury continuation jam as defined in the JRDA rules.
 * **Stop Jam**/**End Timeout**/**Lineup** - Ends the current jam or timeout (if any) and starts the lineup clock.
@@ -49,6 +50,7 @@ Each team has a set of controls and displays for that team.  They are identical 
 * **&lt;number of timeouts>** - This is the number of timeouts a team retains. By clicking it you will get a popup that allows you to edit the set of timeouts. (Explained below in the clock controls section.)
 * **Off Review** - Declares an official review. Everything above about a team timeout applies.
 * **&lt;number of official reviews>** - Opens the same popup as the timeout number.
+* **As TO** - Indicates that the current OR is used as a timeout. This triggers AutoEnd if enabled and will enter corresponding text in the OR paperwork.
 * **Retained** - Indicates an official review has been retained. (Note: If a team wins two ORs in the same period you can mark both as retained and the software will still determine that the team has no review left.)
 * **Star Pass** - Transfers jammer status from the selected jammer to the selected pivot, if both were entered previously. Note that the selected numbers in the button rows *will not change*. If you are using a third party video overlay, verify *ahead of time* that this button functions properly with your overlay.
 * **No Pivot** - Indicates that the skater selected at the pivot buttons is actually a 4th blocker and no Star Pass is possible. (The software will ignore any attempt to set one.) If lineups are tracked via CRG, this will be controlled by the LTs inputs. If they aren't, you can optionally mark this yourself.

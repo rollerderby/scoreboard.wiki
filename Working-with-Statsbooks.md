@@ -1,6 +1,6 @@
 ## Importing WFTDA Statsbooks
 
-If you have a prepared WFTDA statsbook (2019 version) for an upcoming game, you can prepare the game in CRG by importing this statsbook.
+If you have a prepared WFTDA statsbook (2019-2025 versions are currently supported) for an upcoming game, you can prepare the game in CRG by importing this statsbook.
 In order to do so:
 
 - Open the "Games / Teams / Rulesets" page (from the "Manage  Data" section of the index page).
@@ -23,7 +23,7 @@ You can both export a statsbook pre-game in order to print sheets for the game a
 This has to be done only once. The blank statsbook file will then be reused for all exports.
 **Note**: Having imported a game from a Statsbook does **NOT** allow you to skip this step.
 
-- Download a copy of the 2019 statsbook from the [WFTDA resources page](https://resources.wftda.org/competition/wftda-games-and-tournament-policies/statsbook/). Either paper format works, as do copies where you adjusted the margins.
+- Download a copy of the 2025 statsbook from the [WFTDA resources page](https://resources.wftda.org/competition/wftda-games-and-tournament-policies/statsbook/). Either paper format works, as do copies where you adjusted the margins.
 - Open the "Games / Teams / Rulesets" page (from the "Manage  Data" section of the index page).
 - Either drag and drop the statsbook file to the area around the "Choose File" button or click "Choose File" and select the statsbook in the dialog that opens.
 - Click "Upload Blank Statsbook".

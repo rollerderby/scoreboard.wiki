@@ -8,12 +8,13 @@
   * As a consequence this defaults to inactive in CRG 2025.10 and later.
 * *CRG Tracks Lineups* - Indicates when CRG is used to track the lineups for the current game.
   * When active the "Box" buttons for Jammers and Pivots will be hidden from the "Controls" tab as box trips are now entered by the LT.
-  * When not active (default) penalties will automatically marked as served.
+  * When not active (default) penalties will automatically be marked as served.
   * When you open the LT or PLT screen and lineup tracking is disabled, you will get a button to enable it from there.
 * *CRG Times Penalties* - Indicates when CRG is used to time penalties.
   * When active also forces *CRG Tracks Lineups* to be active.
   * When active disables the *Box* button for LT and PLT.
   * When you open the PBT screen and penalty timing is disabled, you will get a button to enable it from there.
+* *Hide Lineups Before Jam Start* - Hides selected jammers on the main display and all selected skaters on the stream overlay between jams. Use when an LT or SBO are conscious about other people seeing how fast they are with inputting them.
 * *Intermission Labels* - This button allows you to change the text used on the clock before and after the game, and between periods.
   * *Pre Game* - The text displayed before the game, when the intermission clock is running. Default: "Time To Derby".
   * *Intermission* - The text displayed between periods, when the intermission clock is running. Default: "Intermission"
@@ -37,16 +38,16 @@
 * *Blank Statsbook File* - Path to a blank WFTDA statsbook file (2019 or 2024 version, both A4 and US Letter will work). The path is relative to your CRG folder. (E.g. "config/wftda-statsbook-full-A4.xlsx" for the A4 version placed in the config subfolder.) Default: Unset, as you will have to download the file yourself.
   * There is a checkmark or X next to the field indicating if the file can be used for exports.
   * *Note*: If you upload a blank statsbook through the "Games / Teams / Rulesets" page, this will be set automatically.
-* *Auto Start* - Should CRG automatically start a Jam or Timeout after the lineup has run for the duration set in the ruleset? This is intended for scrimmages with low staffing where you have to run the scoreboard (mostly) unattended. Default: Off
-* *Time between end of Lineup and auto start being applied* - When Auto Start is active CRG will wait for this time before actually activating autostart. This is intended to give you time to override the auto start behaviour (e.g. start a timeout when auto start would have started a jam). When auto start activates the clocks will be adjusted to the values they would have had without this delay.
-* *Auto End Jams* - When active (default in CRG 5 - default will change in CRG 6) the jam will automatically be ended after the jam clock has reached 0. It is recommended to deactivate this unless you have to run the scoreboard (mostly) unattended.
-* *Auto End Team Timeouts* - When active ends team timeouts after the duration set in the ruleset. Like the other automation settings this is intended for running CRG (mostly) unattended. Default: Off
+* *Auto Start without 5s* and *Auto Start with 5s* - Should CRG automatically start a Jam or Timeout after the lineup has run for the duration set in the ruleset and the "Five Seconds" indicator is active/not active? This is primarily useful for eJT. Default: Off for both
+* *Auto 5s* - should the "5 seconds" indicator automatically turn on when 5 seconds of lineup time are left? Primarily useful for eJT in combination with Auto Start, where it allows the jam to start automatically in CRG while the JT focuses on giving verbal cues, whistle signal, and hand signal.
+* *Auto End Jams* - When active the jam will automatically be ended after the jam clock has reached 0. It is recommended to leave this disabled (default) unless you have to run the scoreboard (mostly) unattended because it can cuase the clocks to be significantly wrong when the jam is not actually called off at the corect time. This is espacially bad when using ePBT.
+* *Auto End Team Timeouts* - When active ends team timeouts after the duration set in the ruleset. Unlike jams, team timeouts end after the designated time even if the whistle is not blown at the exact time. Thus this is enabled by default.
 
 ## Main Display Settings
 
-The controls on this page are set up to allow you to preview changes to the scoreboard before you actually display them to the world.  When the page first loads, click both *Show Preview* buttons at the bottom of the page.  The left side of the page will now display what's currently visible on the scoreboard, and the right side will display a preview of what will be displayed next.
+This section controls all configurable aspects of teh main scoreboard display.
 
-If you want to live dangerously and apply changes directly to the scoreboard, you can switch the *Edit* dropdown to read "Live ScoreBoard".  Now any changes you make will be instantly visible to the entire venue.
+If you want to prepare a different view before displaying it, you can switch the *Edit* dropdown to read "Live ScoreBoard".  Now any changes you make will go to the preview to be applied with the *Appply Preview* button.
 
 When you edit the preview the usual work flow is as follows:
 
@@ -66,6 +67,7 @@ Details on customizing each type of screen are below.
 * *Hide Logos* - When active hides team logos from the main scoreboard view in favor of larger names. Logos will still appear on the overlay. Default: Off
 * *Swap Team Sides* - When active swaps which side the teams appear on the scoreboard.  This will not affect the operator controls. Default: Off
 * *Hide Penalty Clocks* - When active hides penalty clocks on the main display. (They will only be shown when CRG is used to time penalties.) Default: Off
+* *Clock After Timeout* - Which clock(s) to display between the end of a timeout and the start of the next jam. Default: Both (i.e. Timeout and Lineup)
 * *Box Style* - This dropdown changes the appearance of the boxes on the scoreboard. Default: *Flat & Bright*
 * *Side Padding* - This adds padding to the side of the scoreboard.  Useful if your projector isn't matching the aspect ratio of the screen well. Default: None
 * *Hide Sponsor Banners* - When active, no sponsor banners will be shown on the main display. Default: Off

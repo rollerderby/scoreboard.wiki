@@ -16,7 +16,7 @@
   * You can also use this section to upload a blank statsbook to be used for exporting games.
   * Instead of using the "Choose File" dialog you can also drag and drop files to the file selector area.
 
-## Games, Teams, Rulesets, and Operators sections
+## Games, Teams, Rulesets, Officials Crews, Officials, and Operators sections
 
 ![images/data-games-teams-rulesets.png](images/data-games-teams-rulesets.png)
 

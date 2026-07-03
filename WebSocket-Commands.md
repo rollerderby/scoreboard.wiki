@@ -17,16 +17,12 @@ Note that as JavaScript commands, all of the `WS.*` commands are case sensitive.
 
 ## Initialization
 
-To initialize a connection with the server, the script must contain the following two lines.  No parameters are required.  If these two commands are NOT called, any attempt to query the state will return "undefined".
-
-```javascript
-WS.Connect();
-WS.AutoRegister();
-```
+If `jquery.js` and `core.js` are included, initialization will happen automatically.
 
 ## Registering Channels
 
 The `WS.Register()` command is used to establish a listener for a given channel or set of channels. In order to access a value within the backend state, a corresponding `Register` command must be executed first.
+Note: For channels used in the HTML attributes from the [[Frontend Library]] this call is done automatically.
 
 ### WS.Register( "_channel_" );
 
@@ -141,7 +137,7 @@ Once a channel is registered, its value can be retrieved.  This includes from fu
 WS.state[ _channel_ ]
 ```
 
-This returns the value of a registered channel. It returns `undefined` for unregistered channels. It also returns `undefined` if the `WS.Connect()` and `WS.AutoRegister()` commands have not been issued.  Note the capitalization and use of square brackets rather than parentheses.
+This returns the value of a registered channel. It returns `undefined` for unregistered channels.  Note the capitalization and use of square brackets rather than parentheses.
 
 Example:
 

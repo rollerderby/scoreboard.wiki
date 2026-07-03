@@ -16,7 +16,10 @@ This gives an overview of all the channels/keys used in the WS communication bet
 - [Elements in `ScoreBoard.Period(*).Jam(*).TeamJam(*).ScoringTrip(*)`, `ScoreBoard.Game(*).Period(*).Jam(*).TeamJam(*).ScoringTrip(*)`, and `ScoreBoard.CurrentGame.Period(*).Jam(*).TeamJam(*).ScoringTrip(*)`](#elements-in-scoreboardperiodjamteamjamscoringtrip-scoreboardgameperiodjamteamjamscoringtrip-and-scoreboardcurrentgameperiodjamteamjamscoringtrip)
 - [Elements in `ScoreBoard.Period(*).Timeout(*)`, `ScoreBoard.Game(*).Period(*).Timeout(*)`, and `ScoreBoard.CurrentGame.Period(*).Timeout(*)`](#elements-in-scoreboardperiodtimeout-scoreboardgameperiodtimeout-and-scoreboardcurrentgameperiodtimeout)
 - [Elements in `ScoreBoard.Game(*).Nso(*)`, `ScoreBoard.Game(*).Ref(*)`, `ScoreBoard.CurrentGame.Nso(*)`, and `ScoreBoard.CurrentGame.Ref(*)`](#elements-in-scoreboardgamenso-scoreboardgameref-scoreboardcurrentgamenso-and-scoreboardcurrentgameref)
-- [Elements in `ScoreBoard.Game(*).Expulsion(*)`, and `ScoreBoard.CurrentGame.Expulsion(*)`](#elements-in-scoreboardgameexpulsion-and-scoreboardcurrentgameexpulsion)
+- [Elements in `ScoreBoard.Game(*).OffiaialPosition(*)` and `ScoreBoard.CurrentGame.OfficialPosition(*)`](#elements-in-scoreboardgameoffiaialposition-and-scoreboardcurrentgameofficialposition)
+- [Elements in `ScoreBoard.Game(*).Expulsion(*)` and `ScoreBoard.CurrentGame.Expulsion(*)`](#elements-in-scoreboardgameexpulsion-and-scoreboardcurrentgameexpulsion)
+- [Elements in `ScoreBoard.OffiaialsCrew(*)`](#elements-in-scoreboardoffiaialscrew)
+- [Elements in `ScoreBoard.OffiaialsCrew(*).Nso` and `ScoreBoard.OffiaialsCrew(*).Ref`](#elements-in-scoreboardoffiaialscrewnso-and-scoreboardoffiaialscrewref)
 - [Elements in `ScoreBoard.PenaltyCodes`](#elements-in-scoreboardpenaltycodes)
 - [Elements in `ScoreBoard.Rulesets`](#elements-in-scoreboardrulesets)
 - [Elements in `ScoreBoard.Rulesets.RuleDefinition(*)`](#elements-in-scoreboardrulesetsruledefinition)
@@ -82,6 +85,7 @@ Notes:
 | `Clients`                | Clients          | no             | from 4.1.1    |                                                                           |
 | `PreparedTeam(_id_)`     | PreparedTeam     | yes            |               |                                                                           |
 | `PreparedOfficial(_id_)` | PreparedOfficial | yes            | from 2025.0   |                                                                           |
+| `OfficialsCrew(_id_)`    | OfficialsCrew    | yes            | from 2027.0   |                                                                           |
 | `Version(_type_)`        | string           | no             |               | `Version(release)` is the version number of the running server            |
 | `Reset`                  | -                | -              | before 5.0    |                                                                           |
 | `StartJam`               | -                | -              | before 5.0    |                                                                           |
@@ -98,63 +102,70 @@ Notes:
 
 All values under `ScoreBoard.CurrentGame` are copies of the corresponding values of the game pointed to by `ScoreBoard.CurrentGame.Game`.
 
-| Name                         | Value Type   | Writable       | Versions    | Notes                                                                                  |
-| ---------------------------- | ------------ | -------------- | ----------- | -------------------------------------------------------------------------------------- |
-| `Id`                         | string       | no             |             |                                                                                        |
-| `Readonly`                   | bool         | no             |             |                                                                                        |
-| `Game`                       | GameId       | yes            |             | only in `CurrentGame`                                                                  |
-| `Name`                       | string       | no             |             | was not previously in `ScoreBoard`; overwrite `NameFormat` with a fixed string to set  |
-| `NameFormat`                 | string       | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `State`                      | State        | no             |             | was not previously in `ScoreBoard`. Possible values: `Prepared`, `Running`, `Finished` |
-| `CurrentPeriodNumber`        | number       | no             |             | copy of `CurrentPeriod->Running`                                                       |
-| `CurrentPeriod`              | PeriodId     | no             |             |                                                                                        |
-| `InPeriod`                   | bool         | no             |             | copy of `CurrentPeriod->Running`                                                       |
-| `UpcomingJam`                | JamId        | no             |             |                                                                                        |
-| `UpcomingJamNumber`          | number       | no             |             | copy of `UpcomingJam->Number`                                                          |
-| `InJam`                      | bool         | no             |             |                                                                                        |
-| `InOvertime`                 | bool         | no             |             |                                                                                        |
-| `InSuddenScoring`            | bool         | no             | from 5.0.10 | copy of `CurrentPeriod->SuddenScoring`                                                 |
-| `InjuryContinuationUpcoming` | bool         | no             | from 5.0.10 | copy of `UpcomingJam->InjuryContinuation`                                              |
-| `InhibitFinalScore`          | bool         | no             | from 2025.8 |                                                                                        |
-| `CurrentTimeout`             | TimeoutId    | no             |             |                                                                                        |
-| `TimeoutOwner`               | TimeoutOwner | during timeout |             | copy of `CurrentTimeout->Owner`                                                        |
-| `OfficialReview`             | bool         | during timeout |             | copy of `CurrentTimeout->Review`                                                       |
-| `ReviewIsTo`                 | bool         | yes            | from 2025.7 |                                                                                        |
-| `NoMoreJam`                  | bool         | yes            |             |                                                                                        |
-| `OfficialScore`              | bool         | yes            |             |                                                                                        |
-| `AbortReason`                | string       | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `Ruleset`                    | RulesetId    | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `RulesetName`                | string       | no             |             | was not previously in `ScoreBoard`; copy of `Ruleset->Name`                            |
-| `HeadNso`                    | OfficialId   | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `HeadRef`                    | OfficialId   | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `SuspensionsServed`          | string       | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `UpdateInProgress`           | bool         | no             | from 5.0.10 |                                                                                        |
-| `StatsbookExists`            | bool         | yes            | from 5.0.6  |                                                                                        |
-| `JsonExists`                 | bool         | yes            | from 5.0.6  |                                                                                        |
-| `ClockDuringFinalScore`      | bool         | yes            | from 5.0.10 |                                                                                        |
-| `ExportBlockedBy`            | string       | no             | from 2023.0 |                                                                                        |
-| `Clock(_clock_)`             | Clock        | no             |             |                                                                                        |
-| `Team(_number_)`             | Team         | no             |             |                                                                                        |
-| `Period(_number_)`           | Period       | no             |             | There is a `Period(0)` for technical reasons. Just ignore it.                          |
-| `Jam(_number_)`              | Jam          | no             |             | Should only hold one element at a time pointed to by `UpcomingJam`.                    |
-| `Rule(_id_)`                 | string       | yes            |             | was previously in `ScoreBoard.Rulesets.CurrentRule(_id_)`                              |
-| `PenaltyCode(_code_)`        | string       | yes            |             | list of verbal cues; was previously in `ScoreBoard.PenaltyCodes.Code(_code_)`          |
-| `Label(_id_)`                | string       | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `EventInfo(_id_)`            | string       | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `Nso(_id_)`                  | Official     | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `Ref(_id_)`                  | Official     | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `Expulsion(_id_)`            | Expulsion    | yes            |             | was not previously in `ScoreBoard`                                                     |
-| `StartJam`                   | -            | -              |             |                                                                                        |
-| `StopJam`                    | -            | -              |             | Also used to stop timeouts.                                                            |
-| `Timeout`                    | -            | -              |             |                                                                                        |
-| `ClockUndo`                  | -            | -              |             |                                                                                        |
-| `ClockReplace`               | -            | -              |             |                                                                                        |
-| `StartOvertime`              | -            | -              |             |                                                                                        |
-| `OfficialTimeout`            | -            | -              |             |                                                                                        |
-| `Export`                     | -            | -              |             | was not previously in `ScoreBoard`                                                     |
-| `StartBoxTrip`               | -            | -              | from 2025.0 |                                                                                        |
-| `StartJammerBoxTrip`         | -            | -              | from 2025.0 |                                                                                        |
-| `Copy`                       | -            | -              | from 2025.0 |                                                                                        |
+| Name                         | Value Type       | Writable       | Versions    | Notes                                                                                  |
+| ---------------------------- | ---------------- | -------------- | ----------- | -------------------------------------------------------------------------------------- |
+| `Id`                         | string           | no             |             |                                                                                        |
+| `Readonly`                   | bool             | no             |             |                                                                                        |
+| `Game`                       | GameId           | yes            |             | only in `CurrentGame`                                                                  |
+| `Name`                       | string           | no             |             | was not previously in `ScoreBoard`; overwrite `NameFormat` with a fixed string to set  |
+| `NameFormat`                 | string           | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `State`                      | State            | no             |             | was not previously in `ScoreBoard`. Possible values: `Prepared`, `Running`, `Finished` |
+| `CurrentPeriodNumber`        | number           | no             |             | copy of `CurrentPeriod->Running`                                                       |
+| `CurrentPeriod`              | PeriodId         | no             |             |                                                                                        |
+| `InPeriod`                   | bool             | no             |             | copy of `CurrentPeriod->Running`                                                       |
+| `UpcomingJam`                | JamId            | no             |             |                                                                                        |
+| `UpcomingJamNumber`          | number           | no             |             | copy of `UpcomingJam->Number`                                                          |
+| `InJam`                      | bool             | no             |             |                                                                                        |
+| `InOvertime`                 | bool             | no             |             |                                                                                        |
+| `InSuddenScoring`            | bool             | no             | from 5.0.10 | copy of `CurrentPeriod->SuddenScoring`                                                 |
+| `InjuryContinuationUpcoming` | bool             | no             | from 5.0.10 | copy of `UpcomingJam->InjuryContinuation`                                              |
+| `InhibitFinalScore`          | bool             | no             | from 2025.8 |                                                                                        |
+| `CurrentTimeout`             | TimeoutId        | no             |             |                                                                                        |
+| `TimeoutOwner`               | TimeoutOwner     | during timeout |             | copy of `CurrentTimeout->Owner`                                                        |
+| `OfficialReview`             | bool             | during timeout |             | copy of `CurrentTimeout->Review`                                                       |
+| `ReviewIsTo`                 | bool             | yes            | from 2025.7 |                                                                                        |
+| `NoMoreJam`                  | bool             | yes            |             |                                                                                        |
+| `OfficialScore`              | bool             | yes            |             |                                                                                        |
+| `AbortReason`                | string           | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `Ruleset`                    | RulesetId        | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `RulesetName`                | string           | no             |             | was not previously in `ScoreBoard`; copy of `Ruleset->Name`                            |
+| `HeadNso`                    | OfficialId       | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `HeadRef`                    | OfficialId       | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `SuspensionsServed`          | string           | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `UpdateInProgress`           | bool             | no             | from 5.0.10 |                                                                                        |
+| `StatsbookExists`            | bool             | yes            | from 5.0.6  |                                                                                        |
+| `JsonExists`                 | bool             | yes            | from 5.0.6  |                                                                                        |
+| `ClockDuringFinalScore`      | bool             | yes            | from 5.0.10 |                                                                                        |
+| `ExportBlockedBy`            | string           | no             | from 2023.0 |                                                                                        |
+| `FiveSeconds`                | bool             | yes            | from 2027.0 |                                                                                        |
+| `AutoFive`                   | bool             | yes            | from 2027.0 | reset at the start of lineup as per the corresponding setting                          |
+| `OfficialsCrew`              | OfficialsCrewId  | yes            | from 2027.0 | only evaluated when `StoreOfficialsCrew` is called                                     |
+| `Clock(_clock_)`             | Clock            | no             |             |                                                                                        |
+| `Team(_number_)`             | Team             | no             |             |                                                                                        |
+| `Period(_number_)`           | Period           | no             |             | There is a `Period(0)` for technical reasons. Just ignore it.                          |
+| `Jam(_number_)`              | Jam              | no             |             | Should only hold one element at a time pointed to by `UpcomingJam`.                    |
+| `Rule(_id_)`                 | string           | yes            |             | was previously in `ScoreBoard.Rulesets.CurrentRule(_id_)`                              |
+| `PenaltyCode(_code_)`        | string           | yes            |             | list of verbal cues; was previously in `ScoreBoard.PenaltyCodes.Code(_code_)`          |
+| `Label(_id_)`                | string           | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `EventInfo(_id_)`            | string           | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `Nso(_id_)`                  | Official         | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `Ref(_id_)`                  | Official         | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `OfficialPosition(_id_)`     | OfficialPosition | yes            | from 2027.0 |                                                                                        |
+| `Expulsion(_id_)`            | Expulsion        | yes            |             | was not previously in `ScoreBoard`                                                     |
+| `StartJam`                   | -                | -              |             |                                                                                        |
+| `StopJam`                    | -                | -              |             | Also used to stop timeouts.                                                            |
+| `Timeout`                    | -                | -              |             |                                                                                        |
+| `ClockUndo`                  | -                | -              |             |                                                                                        |
+| `ClockReplace`               | -                | -              |             |                                                                                        |
+| `StartOvertime`              | -                | -              |             |                                                                                        |
+| `OfficialTimeout`            | -                | -              |             |                                                                                        |
+| `Export`                     | -                | -              |             | was not previously in `ScoreBoard`                                                     |
+| `StartBoxTrip`               | -                | -              | from 2025.0 |                                                                                        |
+| `StartJammerBoxTrip`         | -                | -              | from 2025.0 |                                                                                        |
+| `Copy`                       | -                | -              | from 2025.0 |                                                                                        |
+| `Early5`                     | -                | -              | from 2027.0 |                                                                                        |
+| `LoadOfficialsCrew`          | -                | -              | from 2027.0 |                                                                                        |
+| `StoreOfficialsCrew`         | -                | -              | from 2027.0 |                                                                                        |
 
 ## Elements in `ScoreBoard.Clock(*)`, `ScoreBoard.Game(*).Clock(*)`,  and `ScoreBoard.CurrentGame.Clock(*)`
 
@@ -211,6 +222,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `RunningOrUpcomingTeamJam`    | TeamJamId       | no                                                     |              |                                                                                                                           |
 | `RunningOrEndedTeamJam`       | TeamJamId       | no                                                     |              |                                                                                                                           |
 | `LastEndedTeamJam`            | TeamJamId       | no                                                     | before 4.0.1 |                                                                                                                           |
+| `PltTeamJam`                  | TeamJamId       | no                                                     | from 2027.0  |                                                                                                                           |
 | `FieldingAdvancePending`      | bool            | no                                                     |              |                                                                                                                           |
 | `PreparedTeam`                | PreparedTeamId  | yes                                                    | from 5.0     |                                                                                                                           |
 | `PreparedTeamConnected`       | bool            | yes                                                    | from 5.0     |                                                                                                                           |
@@ -218,7 +230,8 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `ActiveScoreAdjustment`       | ScoreAdjustment | yes                                                    | from 2023.0  | clear to stash active score adjustment                                                                                    |
 | `ActiveScoreAdjustmentAmount` | number          | yes                                                    | from 2023.0  |                                                                                                                           |
 | `TotalPenalties`              | number          | no                                                     | from 2023.1  |                                                                                                                           |
-| `AllBlockersSet`              | bool            | no                                                     | from 2025.0  |                                                                                                                           |
+| `AllBlockersSet`              | bool            | no                                                     | from 2025.0  | copy of `PltTeamJam->AllBlockerSet` from 2027.0                                                                           |
+| `OnTrackCount`                | number          | no                                                     | from 2027.0  | copy of `PltTeamJam->OnTrackCount`                                                                                        |
 | `Skater(_id_)`                | Skater          | yes                                                    |              |                                                                                                                           |
 | `Position(_position_)`        | Position        | no                                                     |              |                                                                                                                           |
 | `TimeOut(_id_)`               | TimeoutId       | no                                                     |              | Capital O                                                                                                                 |
@@ -251,52 +264,56 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Team(*).Skater(*)`, `ScoreBoard.Game(*).Team(*).Skater(*)`, and `ScoreBoard.CurrentGame.Team(*).Skater(*)`
 
-| Name                | Value Type       | Writable             | Versions     | Notes                                                                                             |
-| ------------------- | ---------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------- |
-| `Id`                | string           | no                   |              |                                                                                                   |
-| `Readonly`          | bool             | no                   | from 4.1.1   |                                                                                                   |
-| `Name`              | string           | yes                  |              | copy of `PreparedSkater->Name` if `PreparedTeamConnected` is `true` in the parent element         |
-| `Number`            | string           | yes                  | before 4.1.1 |                                                                                                   |
-| `RosterNumber`      | string           | yes                  | from 4.1.1   | copy of `PreparedSkater->RosterNumber` if `PreparedTeamConnected` is `true` in the parent element |
-| `PenaltyBox`        | bool             | if currently fielded |              | copy of `CurrentFielding->PenaltyBox`                                                             |
-| `HasUnserved`       | bool             | no                   | from 2025.0  |                                                                                                   |
-| `CurrentBoxSymbols` | string           | no                   |              | copy of `CurrentFielding->CurrentBoxSymbols`                                                      |
-| `CurrentPenalties`  | string           | no                   | from 5.0     |                                                                                                   |
-| `PenaltyCount`      | number           | no                   | from 2025.0  |                                                                                                   |
-| `Position`          | PositionId       | no                   |              | copy of `CurrentFielding->Position`                                                               |
-| `CurrentFielding`   | FieldingId       | no                   |              | set `Role` to field the skater                                                                    |
-| `Role`              | string           | yes                  |              |                                                                                                   |
-| `BaseRole`          | string           | no                   |              |                                                                                                   |
-| `Flags`             | string           | yes                  |              | initially copied from `PreparedSkater->Flags` but not synced afterwards                           |
-| `PreparedSkater`    | PreparedSkaterId | no                   | from 5.0     |                                                                                                   |
-| `Pronouns`          | string           | yes                  | from 2023.0  |                                                                                                   |
-| `Color`             | string           | yes                  | from 2023.0  | only `Jammer` and `Pivot` currently have an effect                                                |
-| `PenaltyDetails`    | string           | no                   | from 2025.0  |                                                                                                   |
-| `ExtraPenaltyTime`  | number           | yes                  | from 2025.0  |                                                                                                   |
-| `Fielding(_id_)`    | FieldingId       | no                   |              |                                                                                                   |
-| `Penalty(_number_)` | Penalty          | yes                  |              | `Penalty(0)` is foul out or expulsion.                                                            |
-| `Pronouns`          | string           | yes                  | from 2023.0  |                                                                                                   |
-| `Color`             | string           | yes                  | from 2023.0  | only `Jammer` and `Pivot` currently have an effect                                                |
+| Name                 | Value Type       | Writable             | Versions     | Notes                                                                                             |
+| -------------------- | ---------------- | -------------------- | ------------ | ------------------------------------------------------------------------------------------------- |
+| `Id`                 | string           | no                   |              |                                                                                                   |
+| `Readonly`           | bool             | no                   | from 4.1.1   |                                                                                                   |
+| `Name`               | string           | yes                  |              | copy of `PreparedSkater->Name` if `PreparedTeamConnected` is `true` in the parent element         |
+| `Number`             | string           | yes                  | before 4.1.1 |                                                                                                   |
+| `RosterNumber`       | string           | yes                  | from 4.1.1   | copy of `PreparedSkater->RosterNumber` if `PreparedTeamConnected` is `true` in the parent element |
+| `PenaltyBox`         | bool             | if currently fielded |              | copy of `CurrentFielding->PenaltyBox`                                                             |
+| `HasUnserved`        | bool             | no                   | from 2025.0  |                                                                                                   |
+| `CurrentBoxSymbols`  | string           | no                   |              | copy of `CurrentFielding->CurrentBoxSymbols`                                                      |
+| `CurrentPenalties`   | string           | no                   | from 5.0     |                                                                                                   |
+| `PenaltyCount`       | number           | no                   | from 2025.0  |                                                                                                   |
+| `Position`           | PositionId       | no                   |              | copy of `CurrentFielding->Position`                                                               |
+| `CurrentFielding`    | FieldingId       | no                   |              | set `Role` to field the skater                                                                    |
+| `Role`               | string           | yes                  |              |                                                                                                   |
+| `BaseRole`           | string           | no                   |              |                                                                                                   |
+| `Flags`              | string           | yes                  |              | initially copied from `PreparedSkater->Flags` but not synced afterwards                           |
+| `PreparedSkater`     | PreparedSkaterId | no                   | from 5.0     |                                                                                                   |
+| `Pronouns`           | string           | yes                  | from 2023.0  |                                                                                                   |
+| `Color`              | string           | yes                  | from 2023.0  | only `Jammer` and `Pivot` currently have an effect                                                |
+| `PenaltyDetails`     | string           | no                   | from 2025.0  |                                                                                                   |
+| `ExtraPenaltyTime`   | number           | yes                  | from 2025.0  |                                                                                                   |
+| `Fielding(_id_)`     | FieldingId       | no                   |              |                                                                                                   |
+| `SubPenalties(_id_)` | PenaltyId        | no                   | from 2027.0  |                                                                                                   |
+| `Penalty(_number_)`  | Penalty          | yes                  |              | `Penalty(0)` is foul out or expulsion.                                                            |
+| `Pronouns`           | string           | yes                  | from 2023.0  |                                                                                                   |
+| `Color`              | string           | yes                  | from 2023.0  | only `Jammer` and `Pivot` currently have an effect                                                |
 
 ## Elements in `ScoreBoard.Team(*).Skater(*).Penalty(*)`, `ScoreBoard.Game(*).Team(*).Skater(*).Penalty(*)`, and `ScoreBoard.CurrentGame.Team(*).Skater(*).Penalty(*)`
 
-| Name           | Value Type | Writable | Versions   | Notes                                 |
-| -------------- | ---------- | -------- | ---------- | ------------------------------------- |
-| `Id`           | string     | no       |            |                                       |
-| `Readonly`     | bool       | no       | from 4.1.1 |                                       |
-| `Number`       | number     | no       |            |                                       |
-| `Previous`     | PenaltyId  | no       |            |                                       |
-| `Next`         | PenaltyId  | no       |            |                                       |
-| `Code`         | string     | yes      |            |                                       |
-| `Jam`          | JamId      | yes      |            |                                       |
-| `PeriodNumber` | number     | no       |            | copy of `Jam->PeriodNumber`           |
-| `JamNumber`    | number     | no       |            | copy of `Jam->Number`                 |
-| `Serving`      | bool       | no       |            | copy of `BoxTrip->IsCurrent`          |
-| `Served`       | bool       | no       |            |                                       |
-| `ForceServed`  | bool       | yes      |            |                                       |
-| `BoxTrip`      | BoxTripId  | yes      |            |                                       |
-| `Time`         | number     | no       |            | Walltime when the penalty was entered |
-| `Remove`       | -          | -        |            |                                       |
+| Name              | Value Type         | Writable | Versions    | Notes                                 |
+| ----------------- | ------------------ | -------- | ----------- | ------------------------------------- |
+| `Id`              | string             | no       |             |                                       |
+| `Readonly`        | bool               | no       | from 4.1.1  |                                       |
+| `Number`          | number             | no       |             |                                       |
+| `Previous`        | PenaltyId          | no       |             |                                       |
+| `Next`            | PenaltyId          | no       |             |                                       |
+| `Code`            | string             | yes      |             |                                       |
+| `Jam`             | JamId              | yes      |             |                                       |
+| `PeriodNumber`    | number             | no       |             | copy of `Jam->PeriodNumber`           |
+| `JamNumber`       | number             | no       |             | copy of `Jam->Number`                 |
+| `Serving`         | bool               | no       |             | copy of `BoxTrip->IsCurrent`          |
+| `Served`          | bool               | no       |             |                                       |
+| `ForceServed`     | bool               | yes      |             |                                       |
+| `BoxTrip`         | BoxTripId          | yes      |             |                                       |
+| `Time`            | number             | no       |             | Walltime when the penalty was entered |
+| `Annotation`      | string             | yes      | from 2027.0 |                                       |
+| `CallingOfficial` | OfficialId         | yes      | from 2027.0 |                                       |
+| `CallingPosition` | OfficialPositionId | yes      | from 2027.0 |                                       |
+| `Remove`          | -                  | -        |             |                                       |
 
 ## Elements in `ScoreBoard.Team(*).Position(*)`, `ScoreBoard.Game(*).Team(*).Position(*)`, and `ScoreBoard.CurrentGame.Team(*).Position(*)`
 
@@ -325,40 +342,41 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Team(*).BoxTrip(*)`, and `ScoreBoard.Game(*).Team(*).BoxTrip(*)`, and `ScoreBoard.CurrentGame.Team(*).BoxTrip(*)`
 
-| Name               | Value Type | Writable | Versions    | Notes                                   |
-| ------------------ | ---------- | -------- | ----------- | --------------------------------------- |
-| `Id`               | string     | no       |             |                                         |
-| `Readonly`         | bool       | no       | from 4.1.1  |                                         |
-| `IsCurrent`        | bool       | no       |             |                                         |
-| `CurrentFielding`  | FieldingId | no       |             |                                         |
-| `StartFielding`    | FieldingId | no       |             |                                         |
-| `StartJamNumber`   | number     | no       |             | copy of `StartFielding->Number`         |
-| `StartBetweenJams` | bool       | yes      |             |                                         |
-| `StartAfterSP`     | bool       | yes      |             |                                         |
-| `EndFielding`      | FieldingId | no       |             |                                         |
-| `EndJamNumber`     | number     | no       |             | copy of `EndFielding->Number`           |
-| `EndBetweenJams`   | bool       | yes      |             |                                         |
-| `EndAfterSP`       | bool       | yes      |             |                                         |
-| `WalltimeStart`    | number     | yes      |             |                                         |
-| `WalltimeEnd`      | number     | yes      |             |                                         |
-| `JamClockStart`    | number     | yes      |             |                                         |
-| `JamClockEnd`      | number     | yes      |             |                                         |
-| `CurrentSkater`    | SkaterId   | no       | from 2025.0 | copy of `CurrentFielding->Skater`       |
-| `RosterNumber`     | string     | no       | from 2025.0 | copy of `CurrentFielding->SkaterNumber` |
-| `PenaltyCodes`     | string     | no       | from 2025.0 |                                         |
-| `TotalPenalties`   | number     | no       | from 2025.0 | copy of `CurrentSkater.PenaltyCount`    |
-| `TimingStopped`    | bool       | yes      | from 2025.0 |                                         |
-| `Time`             | number     | no       | from 2025.0 | copy of `Clock->Time`                   |
-| `Shortened`        | number     | no       | from 2025.0 |                                         |
-| `PenaltyDetails`   | string     | no       | from 2025.0 |                                         |
-| `Fielding(_id_)`   | FieldingId | yes      |             |                                         |
-| `Penalty(_id_)`    | PenaltyId  | yes      |             |                                         |
-| `Clock`            | Clock      | yes      | from 2025.0 |                                         |
-| `StartEarlier`     | -          | -        |             |                                         |
-| `StartLater`       | -          | -        |             |                                         |
-| `EndEarlier`       | -          | -        |             |                                         |
-| `EndLater`         | -          | -        |             |                                         |
-| `Delete`           | -          | -        |             |                                         |
+| Name               | Value Type | Writable | Versions    | Notes                                                           |
+| ------------------ | ---------- | -------- | ----------- | --------------------------------------------------------------- |
+| `Id`               | string     | no       |             |                                                                 |
+| `Readonly`         | bool       | no       | from 4.1.1  |                                                                 |
+| `IsCurrent`        | bool       | no       |             |                                                                 |
+| `CurrentFielding`  | FieldingId | no       |             |                                                                 |
+| `StartFielding`    | FieldingId | no       |             |                                                                 |
+| `StartJamNumber`   | number     | no       |             | copy of `StartFielding->Number`                                 |
+| `StartBetweenJams` | bool       | yes      |             |                                                                 |
+| `StartAfterSP`     | bool       | yes      |             |                                                                 |
+| `EndFielding`      | FieldingId | no       |             |                                                                 |
+| `EndJamNumber`     | number     | no       |             | copy of `EndFielding->Number`                                   |
+| `EndBetweenJams`   | bool       | yes      |             |                                                                 |
+| `EndAfterSP`       | bool       | yes      |             |                                                                 |
+| `WalltimeStart`    | number     | yes      |             |                                                                 |
+| `WalltimeEnd`      | number     | yes      |             |                                                                 |
+| `JamClockStart`    | number     | yes      |             |                                                                 |
+| `JamClockEnd`      | number     | yes      |             |                                                                 |
+| `CurrentSkater`    | SkaterId   | no       | from 2025.0 | copy of `CurrentFielding->Skater`                               |
+| `RosterNumber`     | string     | no       | from 2025.0 | copy of `CurrentFielding->SkaterNumber`                         |
+| `PenaltyCodes`     | string     | no       | from 2025.0 |                                                                 |
+| `TotalPenalties`   | number     | no       | from 2025.0 | copy of `CurrentSkater.PenaltyCount`                            |
+| `TimingStopped`    | bool       | yes      | from 2025.0 |                                                                 |
+| `Time`             | number     | no       | from 2025.0 | copy of `Clock->Time`                                           |
+| `Shortened`        | number     | no       | from 2025.0 |                                                                 |
+| `PenaltyDetails`   | string     | no       | from 2025.0 |                                                                 |
+| `Jammer`           | bool       | no       | from 2027.0 | set based on button used to start clock if no skater associated |
+| `Fielding(_id_)`   | FieldingId | yes      |             |                                                                 |
+| `Penalty(_id_)`    | PenaltyId  | yes      |             |                                                                 |
+| `Clock`            | Clock      | yes      | from 2025.0 |                                                                 |
+| `StartEarlier`     | -          | -        |             |                                                                 |
+| `StartLater`       | -          | -        |             |                                                                 |
+| `EndEarlier`       | -          | -        |             |                                                                 |
+| `EndLater`         | -          | -        |             |                                                                 |
+| `Delete`           | -          | -        |             |                                                                 |
 
 ## Elements in `ScoreBoard.Period(*)`, `ScoreBoard.Game(*).Period(*)`, and `ScoreBoard.CurrentGame.Period(*)`
 
@@ -418,33 +436,37 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Period(*).Jam(*).TeamJam(*)`, `ScoreBoard.Game(*).Period(*).Jam(*).TeamJam(*)`, and `ScoreBoard.CurrentGame.Period(*).Jam(*).TeamJam(*)`
 
-| Name                    | Value Type    | Writable | Versions   | Notes                                            |
-| ----------------------- | ------------- | -------- | ---------- | ------------------------------------------------ |
-| `Id`                    | string        | no       |            | will be `jamId_teamnumber`                       |
-| `Readonly`              | bool          | no       | from 4.1.1 |                                                  |
-| `Number`                | number        | no       |            | jam number                                       |
-| `Previous`              | TeamJamId     | no       |            |                                                  |
-| `Next`                  | TeamJamId     | no       |            |                                                  |
-| `LastScore`             | number        | no       |            | copy of `Previous->TotalScore`                   |
-| `JamScore`              | number        | no       |            |                                                  |
-| `AfterSPScore`          | number        | no       |            |                                                  |
-| `TotalScore`            | number        | no       |            |                                                  |
-| `OsOffset`              | number        | yes      |            |                                                  |
-| `OsOffsetReason`        | string        | yes      | from 5.0   |                                                  |
-| `Lost`                  | bool          | yes      |            |                                                  |
-| `Lead`                  | bool          | yes      |            |                                                  |
-| `Calloff`               | bool          | yes      |            |                                                  |
-| `Injury`                | bool          | yes      |            | linked with `Injury` on the other team's TeamJam |
-| `NoInitial`             | bool          | no       |            |                                                  |
-| `DisplayLead`           | bool          | no       |            |                                                  |
-| `CurrentTrip`           | ScoringTripId | no       |            |                                                  |
-| `CurrentTripNumber`     | number        | no       |            | copy of `CurrentTrip->Number`                    |
-| `StarPass`              | bool          | yes      |            |                                                  |
-| `StarPassTrip`          | ScoringTripId | yes      |            |                                                  |
-| `NoPivot`               | bool          | yes      |            |                                                  |
-| `Fielding(_position_)`  | Fielding      | no       |            |                                                  |
-| `ScoringTrip(_number_)` | ScoringTrip   | no       |            |                                                  |
-| `CopyLineupToCurrent`   | -             | -        | from 5.0   |                                                  |
+| Name                    | Value Type    | Writable | Versions    | Notes                                            |
+| ----------------------- | ------------- | -------- | ----------- | ------------------------------------------------ |
+| `Id`                    | string        | no       |             | will be `jamId_teamnumber`                       |
+| `Readonly`              | bool          | no       | from 4.1.1  |                                                  |
+| `Number`                | number        | no       |             | jam number                                       |
+| `Previous`              | TeamJamId     | no       |             |                                                  |
+| `Next`                  | TeamJamId     | no       |             |                                                  |
+| `LastScore`             | number        | no       |             | copy of `Previous->TotalScore`                   |
+| `JamScore`              | number        | no       |             |                                                  |
+| `AfterSPScore`          | number        | no       |             |                                                  |
+| `TotalScore`            | number        | no       |             |                                                  |
+| `OsOffset`              | number        | yes      |             |                                                  |
+| `OsOffsetReason`        | string        | yes      | from 5.0    |                                                  |
+| `Lost`                  | bool          | yes      |             |                                                  |
+| `Lead`                  | bool          | yes      |             |                                                  |
+| `Calloff`               | bool          | yes      |             |                                                  |
+| `Injury`                | bool          | yes      |             | linked with `Injury` on the other team's TeamJam |
+| `NoInitial`             | bool          | no       |             |                                                  |
+| `DisplayLead`           | bool          | no       |             |                                                  |
+| `CurrentTrip`           | ScoringTripId | no       |             |                                                  |
+| `CurrentTripNumber`     | number        | no       |             | copy of `CurrentTrip->Number`                    |
+| `StarPass`              | bool          | yes      |             |                                                  |
+| `StarPassTrip`          | ScoringTripId | yes      |             |                                                  |
+| `NoPivot`               | bool          | yes      |             |                                                  |
+| `AllBlockersSet`        | bool          | no       | from 2027.0 |                                                  |
+| `OnTrackCount`          | number        | no       | from 2027.0 |                                                  |
+| `LtAnnotation`          | string        | yes      | from 2027.0 |                                                  |
+| `SkAnnotation`          | string        | yes      | from 2027.0 |                                                  |
+| `Fielding(_position_)`  | Fielding      | no       |             |                                                  |
+| `ScoringTrip(_number_)` | ScoringTrip   | no       |             |                                                  |
+| `CopyLineupToCurrent`   | -             | -        | from 5.0    |                                                  |
 
 ## Elements in `ScoreBoard.Period(*).Jam(*).TeamJam(*).Fielding(*)`, `ScoreBoard.Game(*).Period(*).Jam(*).TeamJam(*).Fielding(*)`, and `ScoreBoard.CurrentGame.Period(*).Jam(*).TeamJam(*).Fielding(*)`
 
@@ -461,6 +483,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `NotFielded`             | bool       | yes      |             |                                              |
 | `SitFor3`                | bool       | yes      |             |                                              |
 | `PenaltyBox`             | bool       | yes      |             |                                              |
+| `HasUnserved`            | bool       | no       | from 2027.0 | copy of `Skater->HasUnserved`                |
 | `CurrentBoxTrip`         | BoxTripId  | no       |             |                                              |
 | `BoxTripSymbols`         | string     | no       |             |                                              |
 | `BoxTripSymbolsBeforeSP` | string     | no       |             |                                              |
@@ -515,20 +538,35 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Game(*).Nso(*)`, `ScoreBoard.Game(*).Ref(*)`, `ScoreBoard.CurrentGame.Nso(*)`, and `ScoreBoard.CurrentGame.Ref(*)`
 
-| Name               | Value Type       | Writable | Versions    | Notes |
-| ------------------ | ---------------- | -------- | ----------- | ----- |
-| `Id`               | string           | no       |             |       |
-| `Readonly`         | bool             | no       |             |       |
-| `Role`             | string           | yes      |             |       |
-| `Name`             | string           | yes      |             |       |
-| `League`           | string           | yes      |             |       |
-| `Cert`             | string           | yes      |             |       |
-| `P1Team`           | TeamId           | yes      |             |       |
-| `Swap`             | bool             | yes      |             |       |
-| `PreparedOfficial` | PreparedOfficial | yes      | from 2025.0 |       |
-| `Store`            | -                | -        | from 2025.0 |       |
+| Name               | Value Type         | Writable | Versions    | Notes |
+| ------------------ | ------------------ | -------- | ----------- | ----- |
+| `Id`               | string             | no       |             |       |
+| `Readonly`         | bool               | no       |             |       |
+| `Role`             | string             | yes      |             |       |
+| `Name`             | string             | yes      |             |       |
+| `League`           | string             | yes      |             |       |
+| `Cert`             | string             | yes      |             |       |
+| `P1Team`           | TeamId             | yes      |             |       |
+| `Swap`             | bool               | yes      |             |       |
+| `CurrentPosition`  | OfficialPositionId | yes      | from 2027.0 |       |
+| `PreparedOfficial` | PreparedOfficial   | yes      | from 2025.0 |       |
+| `Store`            | -                  | -        | from 2025.0 |       |
 
-## Elements in `ScoreBoard.Game(*).Expulsion(*)`, and `ScoreBoard.CurrentGame.Expulsion(*)`
+## Elements in `ScoreBoard.Game(*).OffiaialPosition(*)` and `ScoreBoard.CurrentGame.OfficialPosition(*)`
+
+| Name                  | Value Type | Writable | Versions    | Notes                           |
+| --------------------- | ---------- | -------- | ----------- | ------------------------------- |
+| `Id`                  | string     | no       | from 2027.0 |                                 |
+| `Readonly`            | bool       | no       | from 2027.0 |                                 |
+| `Name`                | string     | no       | from 2027.0 |                                 |
+| `Team`                | TeamId     | no       | from 2027.0 |                                 |
+| `Removable`           | bool       | no       | from 2027.0 |                                 |
+| `CurrentOfficial`     | OfficialId | yes      | from 2027.0 |                                 |
+| `CurrentOfficialName` | string     | yes      | from 2027.0 | Copy of `CurrentOfficial->Name` |
+| `Penalties`           | PenaltyId  | no       | from 2027.0 |                                 |
+| `Remove`              | -          | -        | from 2027.0 |                                 |
+
+## Elements in `ScoreBoard.Game(*).Expulsion(*)` and `ScoreBoard.CurrentGame.Expulsion(*)`
 
 | Name         | Value Type | Writable | Versions | Notes |
 | ------------ | ---------- | -------- | -------- | ----- |
@@ -537,6 +575,30 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `Info`       | string     | yes      |          |       |
 | `ExtraInfo`  | string     | yes      |          |       |
 | `Suspension` | bool       | yes      |          |       |
+
+## Elements in `ScoreBoard.OffiaialsCrew(*)`
+
+| Name        | Value Type | Writable | Versions    | Notes |
+| ----------- | ---------- | -------- | ----------- | ----- |
+| `Id`        | string     | no       | from 2027.0 |       |
+| `Readonly`  | bool       | no       | from 2027.0 |       |
+| `Name`      | string     | no       | from 2027.0 |       |
+| `HNSO`      | MemberId   | yes      | from 2027.0 |       |
+| `HR`        | MemberId   | yes      | from 2027.0 |       |
+| `Nso(_id_)` | Member     | yes      | from 2027.0 |       |
+| `Ref(_id_)` | Member     | yes      | from 2027.0 |       |
+
+## Elements in `ScoreBoard.OffiaialsCrew(*).Nso` and `ScoreBoard.OffiaialsCrew(*).Ref`
+
+| Name               | Value Type         | Writable | Versions    | Notes                              |
+| ------------------ | ------------------ | -------- | ----------- | ---------------------------------- |
+| `Id`               | string             | no       | from 2027.0 |                                    |
+| `Readonly`         | bool               | no       | from 2027.0 |                                    |
+| `Role`             | string             | yes      | from 2027.0 |                                    |
+| `Name`             | string             | no       | from 2027.0 | copy of `PreparedOfficial->Name`   |
+| `League`           | string             | no       | from 2027.0 | copy of `PreparedOfficial->League` |
+| `Cert`             | string             | no       | from 2027.0 | copy of `PreparedOfficial->Cert`   |
+| `PreparedOfficial` | PreparedOfficialId | yes      | from 2027.0 |                                    |
 
 ## Elements in `ScoreBoard.PenaltyCodes`
 
@@ -549,16 +611,17 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.Rulesets`
 
-| Name                   | Value Type     | Writable | Versions   | Notes                              |
-| ---------------------- | -------------- | -------- | ---------- | ---------------------------------- |
-| `Id`                   | string         | no       | from 4.1.1 | always empty string                |
-| `Readonly`             | bool           | no       | from 4.1.1 |                                    |
-| `CurrentRuleset`       | RulesetId      | yes      | before 5.0 |                                    |
-| `CurrentRulesetId`     | string         | no       | before 5.0 | copied from `CurrentRuleset->Id`   |
-| `CurrentRulesetName`   | string         | no       | before 5.0 | copied from `CurrentRuleset->Name` |
-| `CurrentRule(_id_)`    | string         | no       | before 5.0 | copied from `CurrentRuleset->Rule` |
-| `RuleDefinition(_id_)` | RuleDefinition | no       |            |                                    |
-| `Ruleset(_id_)`        | Ruleset        | yes      |            |                                    |
+| Name                   | Value Type     | Writable | Versions    | Notes                              |
+| ---------------------- | -------------- | -------- | ----------- | ---------------------------------- |
+| `Id`                   | string         | no       | from 4.1.1  | always empty string                |
+| `Readonly`             | bool           | no       | from 4.1.1  |                                    |
+| `CurrentRuleset`       | RulesetId      | yes      | before 5.0  |                                    |
+| `CurrentRulesetId`     | string         | no       | before 5.0  | copied from `CurrentRuleset->Id`   |
+| `CurrentRulesetName`   | string         | no       | before 5.0  | copied from `CurrentRuleset->Name` |
+| `CurrentRule(_id_)`    | string         | no       | before 5.0  | copied from `CurrentRuleset->Rule` |
+| `Default`              | RulesetId      | yes      | from 2027.0 |                                    |
+| `RuleDefinition(_id_)` | RuleDefinition | no       |             |                                    |
+| `Ruleset(_id_)`        | Ruleset        | yes      |             |                                    |
 
 ## Elements in `ScoreBoard.Rulesets.RuleDefinition(*)`
 
@@ -610,8 +673,11 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `Overlay.Interactive.ShowAllNames`             | `On`, `Off`                                                                                             | from 5.0; before 2025.0    | default: `Off`                                                 |
 | `Overlay.Interactive.ShowNames`                | `true`, `false`                                                                                         | from 2025.0                | default: `false`                                               |
 | `Overlay.Interactive.ShowPenaltyClocks`        | `true`, `false`                                                                                         | from 2025.0                | default: `true`                                                |
-| `ScoreBoard.AutoStart`                         | empty, `Jam`, `Timeout`                                                                                 | from 5.0                   | default: empty                                                 |
-| `ScoreBoard.AutoStartBuffer`                   | time                                                                                                    | from 5.0                   | default: `0:02`                                                |
+| `ScoreBoard.AutoStart`                         | empty, `Jam`, `Timeout`                                                                                 | from 5.0                   | default: empty (`Timeout` in eJT defaults)                     |
+| `ScoreBoard.AutoStart5`                        | empty, `Jam`, `Timeout`                                                                                 | from 2027.0                | default: empty (`Jam` in eJT defaults)                         |
+| `ScoreBoard.AutoStartBuffer`                   | time                                                                                                    | from 5.0; before 2027.0    | default: `0:02`                                                |
+| `ScoreBoard.Auto5`                             | `true`, `false`                                                                                         | from 2027.0                | default: `false` (`true` in eJT defaults)                      |
+| `ScoreBoard.Early5Delay`                       | nonnegative integer                                                                                     | from 2027.0                | default: `1`                                                   |
 | `ScoreBoard.AutoEndJam`                        | `true`, `false`                                                                                         | from 5.0                   | default: `false` (changed in 2025.0)                           |
 | `ScoreBoard.AutoEndTTO`                        | `true`, `false`                                                                                         | from 5.0                   | default: `true` (changed in 2025.7)                            |
 | `ScoreBoard.ClockAfterTimeout`                 | `Lineup`, `Both`, `Timeout`                                                                             | before 2025.0; from 2025.7 | default: `Both`                                                |
@@ -644,7 +710,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `ScoreBoard.Preview_HideLogos`                 | `true`, `false`                                                                                         |                            | default: `false`                                               |
 | `ScoreBoard.Preview_HidePenaltyClocks`         | `true`, `false`                                                                                         | from 2025.0                | default: `false`                                               |
 | `ScoreBoard.Preview_SidePadding`               | empty or number (in %)                                                                                  |                            | default: empty                                                 |
-| `ScoreBoard.Preview_SponsorScaling`            | `fill`, `contain`, `cover`                                                                              | from 2025.8                | default: `fill` (scheduled to change to `contain` in 2027.0)   |
+| `ScoreBoard.Preview_SponsorScaling`            | `fill`, `contain`, `cover`                                                                              | from 2025.8                | default: `contain` (changed from `fill` in 2027.0)             |
 | `ScoreBoard.Preview_SwapTeams`                 | `true`, `false`                                                                                         |                            | default: `false`                                               |
 | `ScoreBoard.Preview_Video`                     | path                                                                                                    |                            | default: `/videos/fullscreen/test-video.webm` (changed in 5.0) |
 | `ScoreBoard.Preview_VideoScaling`              | `fill`, `contain`, `cover`                                                                              | from 5.0.5                 | default: `contain`                                             |
@@ -656,7 +722,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `ScoreBoard.View_Image`                        | path                                                                                                    |                            | default: `/images/fullscreen/test-image.png` (changed in 5.0)  |
 | `ScoreBoard.View_ImageScaling`                 | `fill`, `contain`, `cover`                                                                              | from 5.0.5                 | default: `contain`                                             |
 | `ScoreBoard.View_SidePadding`                  | empty or number (in %)                                                                                  |                            | default: empty                                                 |
-| `ScoreBoard.View_SponsorScaling`               | `fill`, `contain`, `cover`                                                                              | from 2025.8                | default: `fill` (scheduled to change to `contain` in 2027.0)   |
+| `ScoreBoard.View_SponsorScaling`               | `fill`, `contain`, `cover`                                                                              | from 2025.8                | default: `contain` (changed from `fill` in 2027.0)             |
 | `ScoreBoard.View_SwapTeams`                    | `true`, `false`                                                                                         |                            | default: `false`                                               |
 | `ScoreBoard.View_Video`                        | path                                                                                                    |                            | default: `/videos/fullscreen/test-video.webm` (changed in 5.0) |
 | `ScoreBoard.View_VideoScaling`                 | `fill`, `contain`, `cover`                                                                              | from 5.0.5                 | default: `contain`                                             |

@@ -17,4 +17,5 @@ The following pages and videos are not maintained by the CRG development team, a
 
 * A custom slideshow that will display the score and sponsorship banners at halftime is available from Thom Grimes [here](https://drive.google.com/drive/folders/1WEFFtFeMZK4jXdKGRT8gAMR1OqY1ILPT).
 * (Version 4.0) Official Sounding wrote an app that [plays jam timer signals](https://github.com/official-sounding/crg-jamtimer) based on the state of a CRG instance.
-* (Version 4.x & 5.x) [jamstats](https://github.com/dhmay/jamstats) is a tool by Damon May that visualizes game stats based on CRG data.
+* (Version 4.x - 2025.x) [jamstats](https://github.com/dhmay/jamstats) is a tool by Damon May that visualizes game stats based on CRG data.
+* 
