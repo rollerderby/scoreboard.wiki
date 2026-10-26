@@ -34,7 +34,7 @@ This has to be done only once. The blank statsbook file will then be reused for 
   - If the game is currently loaded in the operator screen, you can also use the IGRF tab there.
 - In the "Game Files" row near the top click "Update".
   - If there is no update button but a red text stating that the update is blocked for some reason, address the reason first.
-    - If the reason is that the statsbook needs more rows, amend a blank statsbook as per [WFTDA instructions for adding extra rwos to a statsbook](https://docs.google.com/document/d/1VkJ9E_DikCoRCBFza0OvPXjX8YD2ZznvQYOmbjeKaBI/edit?usp=sharing) and upload the modified file as blank statsbook per above.
+    - If the reason is that the statsbook needs more rows, amend a blank statsbook as per [WFTDA instructions for adding extra rows to a statsbook](https://docs.google.com/document/d/1VkJ9E_DikCoRCBFza0OvPXjX8YD2ZznvQYOmbjeKaBI/edit?usp=sharing) and upload the modified file as blank statsbook per above.
 - Wait for the software to process the file. (There will be a spinner indicating that processing is going on - depending on your computer this can take from a few seconds to a few minutes.)
 - Once processing is done, the "Last Updated" timestamp should be updated to the current date and time.
   - If it isn't, something went wrong. See [Getting Help](#getting-help) below.
