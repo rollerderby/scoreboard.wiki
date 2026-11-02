@@ -40,7 +40,9 @@ Once everything is installed, use your file manager to navigate to the scoreboar
 
 - Apple users: Run scoreboard.sh to start the script. (If clicking doesn't work, try pressing command+i (or right click on the file and select "Get info"). In the new info dialog in section "open with" select Terminal.app. (If it's not listed, choose other and navigate to /Applications/Utilities/Terminal.app.))
 
-- Linux users: Run scoreboard.sh to start the script. If you are unable to start it, you may have to allow script files to be executable as programs  (Right-click on the file > Properties > "Allow run as program").
+- Linux users: Run scoreboard.sh to start the script. If you are unable to start it, you may have to allow script files to be executable as programs  (Right-click on the file > Properties > "Allow run as program"). Other troubleshooting, if complains `Error: Unable to access jarfile lib/crg-scoreboard.jar` can try: `sudo apt install ant default-jdk   # if not already installed
+ant`
+
 
 Once it starts successfully, the scoreboard script will open a new window and display a series of status messages. You must keep this script running in order for the scoreboard to function, so do not close the window. You may minimize the window without effect. If there are errors during scoreboard operation, this window may contain output that can be useful for diagnosing tthe problem. So it's worth taking a snapshot.
 
