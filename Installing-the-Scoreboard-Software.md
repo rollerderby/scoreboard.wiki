@@ -28,7 +28,7 @@ Java is required for providing a Java Runtime Environment (JRE) version 8.0 or n
 
 ## Downloading the Scoreboard
 
-The project is currently hosted on GitHub, and ZIP files can be downloaded from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases). It is recommended that you use the version labeled "Latest release" (green box). The "Pre-release" (orange box) versions are currently in development and testing, and are not recommended for sanctioned games or tournaments.
+The project is currently hosted on GitHub, and ZIP files can be downloaded from the [GitHub Releases Page](https://github.com/rollerderby/scoreboard/releases). It is recommended that you use the version labeled "Latest release" (green box). The "Pre-release" (orange box) versions are currently in development and testing, and are not recommended for sanctioned games or tournaments. Make sure you download the file named crg-scoreboard_vYYYY.X.zip, not the "Source code" ones.
 
 After downloading, you have to extract the archive. Attempting to run from the zip file will not work.
 
@@ -40,10 +40,11 @@ Once everything is installed, use your file manager to navigate to the scoreboar
 
 - Apple users: Run scoreboard.sh to start the script. (If clicking doesn't work, try pressing command+i (or right click on the file and select "Get info"). In the new info dialog in section "open with" select Terminal.app. (If it's not listed, choose other and navigate to /Applications/Utilities/Terminal.app.))
 
-- Linux users: Run scoreboard.sh to start the script. If you are unable to start it, you may have to allow script files to be executable as programs  (Right-click on the file > Properties > "Allow run as program"). More troubleshooting: if complains `Error: Unable to access jarfile lib/crg-scoreboard.jar` can try: `sudo apt install ant default-jdk && ant`
+- Linux users: Run scoreboard.sh to start the script. If you are unable to start it, you may have to allow script files to be executable as programs  (Right-click on the file > Properties > "Allow run as program").
 
+If you get a message `Error: Unable to access jarfile lib/crg-scoreboard.jar` you most likely have downloaded the source code instead of the immediately usable scoreboard archive. See [Downloading the Scoreboard](#downloading-the-scoreboard) above.
 
-Once it starts successfully, the scoreboard script will open a new window and display a series of status messages. You must keep this script running in order for the scoreboard to function, so do not close the window. You may minimize the window without effect. If there are errors during scoreboard operation, this window may contain output that can be useful for diagnosing tthe problem. So it's worth taking a snapshot.
+Once it starts successfully, the scoreboard script will open a new window and display a series of status messages. You must keep this script running in order for the scoreboard to function, so do not close the window. You may minimize the window without effect. If there are errors during scoreboard operation, this window may contain output that can be useful for diagnosing the problem. So it's worth taking a snapshot.
 
 In your file manager, open start.html with the recommended browser. You may need to right-click on the file and choose the **Open With** option. The browser will open to localhost:8000 where several options are presented.
 
