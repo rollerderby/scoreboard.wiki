@@ -36,6 +36,11 @@ This gives an overview of all the channels/keys used in the WS communication bet
 - [Elements in `ScoreBoard.Clients`](#elements-in-scoreboardclients)
 - [Elements in `ScoreBoard.Clients.Client(*)` and `ScoreBoard.Clients.Device(*).Client(*)`](#elements-in-scoreboardclientsclient-and-scoreboardclientsdeviceclient)
 - [Elements in `ScoreBoard.Clients.Device(*)`](#elements-in-scoreboardclientsdevice)
+- [Elements in `ScoreBoard.Tracks`](#elements-in-scoreboardtracks)
+- [Elements in `ScoreBoard.Tracks.ServerGame(*)`](#elements-in-scoreboardtracksservergame)
+- [Elements in `ScoreBoard.Tracks.PulledGame(*)`](#elements-in-scoreboardtrackspulledgame)
+- [Elements in `ScoreBoard.Tracks.TrackGame(*)`](#elements-in-scoreboardtrackstrackgame)
+- [Elements in `ScoreBoard.Tracks.Track(*)`](#elements-in-scoreboardtrackstrack)
 - [Elements in `ScoreBoard.PreparedTeam(*)`](#elements-in-scoreboardpreparedteam)
 - [Elements in `ScoreBoard.PreparedTeam(*).Skater(*)`](#elements-in-scoreboardpreparedteamskater)
 - [Elements in `ScoreBaoad.PreparedOfficial(*)`](#elements-in-scorebaoadpreparedofficial)
@@ -83,6 +88,7 @@ Notes:
 | `Twitter`                | Twitter          | no             | before 5.0.10 |                                                                           |
 | `Media`                  | Media            | no             |               |                                                                           |
 | `Clients`                | Clients          | no             | from 4.1.1    |                                                                           |
+| `Tracks`                 | Tracks           | no             | from 2027.2   |                                                                           |
 | `PreparedTeam(_id_)`     | PreparedTeam     | yes            |               |                                                                           |
 | `PreparedOfficial(_id_)` | PreparedOfficial | yes            | from 2025.0   |                                                                           |
 | `OfficialsCrew(_id_)`    | OfficialsCrew    | yes            | from 2027.0   |                                                                           |
@@ -97,6 +103,7 @@ Notes:
 | `OfficialTimeout`        | -                | -              | before 5.0    |                                                                           |
 | `BlankStatsbookFound`    | string           | yes            | from 5.0.6    | bool before 2023.4. Possible values: `none`, `checking`, `broken`, `true` |
 | `ImportsInProgress`      | number           | yes            | from 5.0.10   |                                                                           |
+| `AttentionGrab`          | bool             | yes            | from 2027.2   |                                                                           |
 
 ## Elements in `ScoreBoard.Game(*)` and `ScoreBoard.CurrentGame`
 
@@ -290,6 +297,7 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `SubPenalties(_id_)` | PenaltyId        | no                   | from 2027.0  |                                                                                                   |
 | `Penalty(_number_)`  | Penalty          | yes                  |              | `Penalty(0)` is foul out or expulsion.                                                            |
 | `Pronouns`           | string           | yes                  | from 2023.0  |                                                                                                   |
+| `Pronunciation`      | string           | yes                  | from 2027.2  |                                                                                                   |
 | `Color`              | string           | yes                  | from 2023.0  | only `Jammer` and `Pivot` currently have an effect                                                |
 
 ## Elements in `ScoreBoard.Team(*).Skater(*).Penalty(*)`, `ScoreBoard.Game(*).Team(*).Skater(*).Penalty(*)`, and `ScoreBoard.CurrentGame.Team(*).Skater(*).Penalty(*)`
@@ -714,6 +722,9 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `ScoreBoard.Preview_SwapTeams`                 | `true`, `false`                                                                                         |                            | default: `false`                                               |
 | `ScoreBoard.Preview_Video`                     | path                                                                                                    |                            | default: `/videos/fullscreen/test-video.webm` (changed in 5.0) |
 | `ScoreBoard.Preview_VideoScaling`              | `fill`, `contain`, `cover`                                                                              | from 5.0.5                 | default: `contain`                                             |
+| `ScoreBoard.Tracks.TournamentServer`           | `true`, `false`                                                                                         | from 2027.2                | default: `false`                                               |
+| `ScoreBoard.Tracks.Server`                     | empty or IP address                                                                                     | from 2027.2                | default: empty                                                 |
+| `ScoreBoard.Tracks.Track`                      | text                                                                                                    | from 2027.2                | default: empty                                                 |
 | `ScoreBoard.View_BoxStyle`                     | empty, `box_flat`, `box_flat_bright`                                                                    |                            | default: `box_flat_bright`                                     |
 | `ScoreBoard.View_CurrentView`                  | `scoreboard`, `whiteboard`, `image`, `video`, `html`                                                    |                            | default: `scoreboard`                                          |
 | `ScoreBoard.View_CustomHtml`                   | path                                                                                                    |                            | default: `/customhtml/fullscreen/example.html`                 |
@@ -841,6 +852,105 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 | `NumClients`   | number     | no       | from 2025.0 |                                      |
 | `Client(_id_)` | Client     | no       |             | type changed from ClientId in 2025.0 |
 
+## Elements in `ScoreBoard.Tracks`
+
+| Name               | Value Type | Writable | Versions | Notes    |
+| ------------------ | ---------- | -------- | -------- | -------- |
+| `Id`               | string     | no       |          |          |
+| `Readonly`         | bool       | no       |          |          |
+| `ServerError`      | string     | no       |          |          |
+| `ServerContact`    | number     | no       |          | walltime |
+| `ServerConnected`  | boolean    | no       |          |          |
+| `ServerVersion`    | string     | no       |          |          |
+| `ServerGame(_id_)` | ServerGame | no       |          |          |
+| `PulledGame(_id_)` | PulledGame | no       |          |          |
+| `TrackGame(_id_)`  | TrackGame  | no       |          |          |
+| `Track(_id_)`      | Track      | no       |          |          |
+
+## Elements in `ScoreBoard.Tracks.ServerGame(*)`
+
+| Name         | Value Type | Writable | Versions | Notes |
+| ------------ | ---------- | -------- | -------- | ----- |
+| `Id`         | string     | no       |          |       |
+| `Readonly`   | bool       | no       |          |       |
+| `Name`       | string     | no       |          |       |
+| `GameNo`     | string     | no       |          |       |
+| `Date`       | string     | no       |          |       |
+| `StartTime`  | string     | no       |          |       |
+| `Track`      | string     | no       |          |       |
+| `State`      | string     | no       |          |       |
+| `RunsOn`     | string     | no       |          |       |
+| `HandedOver` | bool       | no       |          |       |
+| `Pull`       | -          | yes      |          |       |
+
+## Elements in `ScoreBoard.Tracks.PulledGame(*)`
+
+| Name         | Value Type | Writable | Versions | Notes    |
+| ------------ | ---------- | -------- | -------- | -------- |
+| `Id`         | string     | no       |          |          |
+| `Readonly`   | bool       | no       |          |          |
+| `Name`       | string     | no       |          |          |
+| `Server`     | string     | no       |          |          |
+| `Track`      | string     | no       |          |          |
+| `Pulled`     | number     | no       |          | walltime |
+| `Pushed`     | number     | no       |          | walltime |
+| `Error`      | string     | no       |          |          |
+| `HandedOver` | number     | no       |          | walltime |
+| `Push`       | -          | yes      |          |          |
+| `HandOver`   | -          | yes      |          |          |
+| `TakeBack`   | -          | yes      |          |          |
+| `Forget`     | -          | yes      |          |          |
+
+## Elements in `ScoreBoard.Tracks.TrackGame(*)`
+
+| Name            | Value Type | Writable | Versions | Notes    |
+| --------------- | ---------- | -------- | -------- | -------- |
+| `Id`            | string     | no       |          |          |
+| `Readonly`      | bool       | no       |          |          |
+| `Name`          | string     | no       |          |          |
+| `Track`         | string     | no       |          |          |
+| `Pulled`        | number     | no       |          | walltime |
+| `Pushed`        | number     | no       |          | walltime |
+| `HandedOver`    | number     | no       |          | walltime |
+| `HandOverError` | string     | no       |          |          |
+| `Release`       | -          | yes      |          |          |
+
+## Elements in `ScoreBoard.Tracks.Track(*)`
+
+| Name                      | Value Type | Writable | Versions | Notes    |
+| ------------------------- | ---------- | -------- | -------- | -------- |
+| `Id`                      | string     | no       |          |          |
+| `Readonly`                | bool       | no       |          |          |
+| `Name`                    | string     | no       |          |          |
+| `RemoteAddr`              | string     | no       |          |          |
+| `LastSeen`                | number     | no       |          | walltime |
+| `Version`                 | string     | no       |          |          |
+| `Refused`                 | bool       | no       |          |          |
+| `Game`                    | string     | no       |          |          |
+| `GameName`                | string     | no       |          |          |
+| `GameState`               | string     | no       |          |          |
+| `Period`                  | number     | no       |          |          |
+| `Jam`                     | number     | no       |          |          |
+| `InJam`                   | bool       | no       |          |          |
+| `Clock`                   | string     | no       |          |          |
+| `ClockTime`               | number     | no       |          |          |
+| `PeriodClock`             | number     | no       |          |          |
+| `Team1`                   | string     | no       |          |          |
+| `Team2`                   | string     | no       |          |          |
+| `Score1`                  | number     | no       |          |          |
+| `Score2`                  | number     | no       |          |          |
+| `Timeouts1`               | number     | no       |          |          |
+| `Timeouts2`               | number     | no       |          |          |
+| `OfficialReviews1`        | number     | no       |          |          |
+| `OfficialReviews2`        | number     | no       |          |          |
+| `RetainedOfficialReview1` | bool       | no       |          |          |
+| `RetainedOfficialReview2` | bool       | no       |          |          |
+| `Lead1`                   | bool       | no       |          |          |
+| `Lead2`                   | bool       | no       |          |          |
+| `TimeoutOwner`            | string     | no       |          |          |
+| `OfficialReview`          | bool       | no       |          |          |
+| `Remove`                  | -          | yes      |          |          |
+
 ## Elements in `ScoreBoard.PreparedTeam(*)`
 
 | Name                  | Value Type     | Writable | Versions   | Notes |
@@ -859,15 +969,16 @@ All values under `ScoreBoard.CurrentGame` are copies of the corresponding values
 
 ## Elements in `ScoreBoard.PreparedTeam(*).Skater(*)`
 
-| Name           | Value Type | Writable | Versions    | Notes |
-| -------------- | ---------- | -------- | ----------- | ----- |
-| `Id`           | string     | no       |             |       |
-| `Readonly`     | bool       | no       | from 4.1.1  |       |
-| `Name`         | string     | yes      |             |       |
-| `Number`       | string     | yes      | before 5.0  |       |
-| `RosterNumber` | string     | yes      | from 4.1.1  |       |
-| `Flags`        | string     | yes      |             |       |
-| `Pronouns`     | string     | yes      | from 2023.0 |       |
+| Name            | Value Type | Writable | Versions    | Notes |
+| --------------- | ---------- | -------- | ----------- | ----- |
+| `Id`            | string     | no       |             |       |
+| `Readonly`      | bool       | no       | from 4.1.1  |       |
+| `Name`          | string     | yes      |             |       |
+| `Number`        | string     | yes      | before 5.0  |       |
+| `RosterNumber`  | string     | yes      | from 4.1.1  |       |
+| `Flags`         | string     | yes      |             |       |
+| `Pronouns`      | string     | yes      | from 2023.0 |       |
+| `Pronunciation` | string     | yes      | from 2027.2 |       |
 
 ## Elements in `ScoreBaoad.PreparedOfficial(*)`
 

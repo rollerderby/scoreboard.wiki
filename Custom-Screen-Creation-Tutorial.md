@@ -257,7 +257,7 @@ To round things off, let's add a simple popup window to our example screen:
 
 ```javascript
 function openPopup(k, v, elem, event) {
-    WS.SetupDialog($('#ClockDialog'), k, {
+  WS.SetupDialog($('#ClockDialog'), k, {
     title: WS.state[k + '.Name'] + ' Clock',
     width: 400,
     buttons: {
