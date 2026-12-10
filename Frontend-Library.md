@@ -185,8 +185,8 @@ Arguments:
 | 2   | prefix   | prefix the character is to be replaced with                             |         |
 | 3   | suffix   | suffix that is to be apended to the channel when the prefix is inserted |         |
 
-In order to avoid surprising behaviour, characters that have a special meaning in CRG HTML attributes or at the start of channel names (`|`, `:`,`,`,`/`,`^`, `"`) must not be used as selector.
-Due to components in CRG channel names starting with capital letters, those should also be avoided in order to avoid surprises.
+**Prefixes must be a single character.** In order to avoid surprising behaviour, characters that have a special meaning in CRG HTML attributes or at the start of channel names (`|`, `:`,`,`,`/`,`^`, `"`) must not be used as selector.
+Due to components in CRG channel names starting with capital letters, those should also be avoided in order to avoid false matches.
 
 If there are multiple definitions for the same prefix in the current element and its ancestors, the definition closest to the current element will be used.
 
