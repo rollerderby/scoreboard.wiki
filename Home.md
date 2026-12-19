@@ -18,6 +18,7 @@ While this site provides documentation on how to set up and use the software, sc
 * **[[Scoreboard Operation]]**
 * **[[Configuring Hotkeys]]**
 * **[[Using the Scoreboard on a Network]]**
+* **[[Using the Scoreboard in a Server/Client mode (Tournament Server)]]**
 * **[[Penalty Tracking]]**
 * **[[Lineup Tracking]]**
 * The **Penalty Lineup Tracking** interface combines the PT and LT inputs for one team on a single screen. See those pages for info how to operate it.
